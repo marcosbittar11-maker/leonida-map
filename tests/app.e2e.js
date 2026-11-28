@@ -23,6 +23,20 @@ async function search(page,value) {
   await query(page).fill(value);
   await expect(page.getByRole('heading',{name:'Resultados'})).toBeVisible();
 }
+/** Recarrega como se a última visita tivesse sido há mais de 12 horas (envelhece a sessão antes de o app lê-la). */
+async function reloadExpired(page) {
+  await page.evaluate(()=>sessionStorage.setItem('test:expire-session','1'));
+  await page.reload();
+  await expect(map(page)).toHaveAttribute('data-points',/^\d+$/);
+}
+test.beforeEach(async({page})=>{
+  await page.addInitScript(()=>{
+    if(sessionStorage.getItem('test:expire-session')!=='1')return;
+    sessionStorage.removeItem('test:expire-session');
+    const key='leonida-map:session:v1', saved=JSON.parse(localStorage.getItem(key)||'null');
+    if(saved){saved.savedAt-=13*3600e3;localStorage.setItem(key,JSON.stringify(saved));}
+  });
+});
 async function settings(page, fn) {
   await page.locator('.chapter').click();
   await fn(page.locator('#dialog'));
@@ -297,7 +311,7 @@ test('pinos, resultados, legenda e ficha usam os mesmos símbolos',async({page})
 
 test('início limpo, Mostrar tudo, Ocultar tudo e contadores dinâmicos',async({page})=>{
   await ready(page);
-  await expect(page.locator('#app-version')).toHaveText('v1.9.0');
+  await expect(page.locator('#app-version')).toHaveText('v1.10.0');
   await filters(page);
   await expect(page.locator('[data-group]:checked')).toHaveCount(0);
   await expect(map(page)).toHaveAttribute('data-points','0');
@@ -326,7 +340,7 @@ test('início limpo, Mostrar tudo, Ocultar tudo e contadores dinâmicos',async({
   await expect(parachute.locator('.counter')).not.toHaveText('0/7');
 });
 
-test('filtros preservam a navegação interna e só são memorizados quando a preferência está ativa',async({page})=>{
+test('filtros preservam a navegação interna; depois que a sessão vence, só voltam com a preferência ativa',async({page})=>{
   await ready(page);
   await enableLayer(page,'Colecionáveis');
   const cards=Number(await map(page).getAttribute('data-points'));
@@ -336,15 +350,47 @@ test('filtros preservam a navegação interna e só são memorizados quando a pr
   await tap(page,'Mapa').click();
   await expect(map(page)).toHaveAttribute('data-points',String(cards));
   await page.reload();
+  await expect(map(page)).toHaveAttribute('data-points',String(cards));
+  await reloadExpired(page);
   await expect(map(page)).toHaveAttribute('data-points','0');
   await settings(page,async d=>{await d.getByRole('checkbox',{name:/Memorizar filtros/}).check();});
   await enableLayer(page,'Colecionáveis');
   await expect.poll(async()=>Number(await map(page).getAttribute('data-points'))).toBe(cards);
-  await page.reload();
+  await reloadExpired(page);
   await expect(map(page)).toHaveAttribute('data-points',String(cards));
   await settings(page,async d=>{await d.getByRole('checkbox',{name:/Memorizar filtros/}).uncheck();});
-  await page.reload();
+  await reloadExpired(page);
   await expect(map(page)).toHaveAttribute('data-points','0');
+});
+
+test('recarregar retoma mapa, busca, filtros, painel e ponto aberto; sessão vencida abre limpa',async({page},info)=>{
+  await ready(page);
+  await enableLayer(page,'Exploração');
+  await search(page,'caranguejo');
+  await page.locator('[data-point="safe-070"]').click();
+  await expect(detail(page)).toContainText('CLEAVES');
+  const zoom=await map(page).getAttribute('data-zoom');
+  const points=await map(page).getAttribute('data-points');
+  await page.reload();
+  await expect(map(page)).toHaveAttribute('data-points',points);
+  await expect(map(page)).toHaveAttribute('data-zoom',zoom);
+  await expect(detail(page)).toContainText('CLEAVES');
+  await filters(page);
+  await expect(query(page)).toHaveValue('caranguejo');
+  await expect(page.getByRole('checkbox',{name:'Exploração',exact:true})).toBeChecked();
+  // Minimizar no iPhone: a página fica oculta e é descartada; o estado gravado nesse momento é o que volta.
+  await tap(page,'Rankings').click();
+  await page.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'hidden',configurable:true});document.dispatchEvent(new Event('visibilitychange'));});
+  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('leonida-map:session:v1')));
+  expect(saved.panel).toBe('rank');
+  await page.reload();
+  await expect(page.locator('#panel-title')).toHaveText('Rankings');
+  await reloadExpired(page);
+  await expect(page.locator('#panel-title')).toHaveText('Explorar Leonida');
+  await expect(map(page)).toHaveAttribute('data-points','0');
+  await expect(detail(page)).toBeHidden();
+  await filters(page);
+  await expect(query(page)).toHaveValue('');
 });
 
 test('tamanho dos pinos: Pequeno, Normal e Grande',async({page})=>{

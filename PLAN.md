@@ -32,5 +32,6 @@
 4. [x] Remover a faixa de atribuição do mapa e levar os créditos para Configurações.
 5. [x] Validar com testes unitários, build e E2E direcionados em desktop e iPhone emulado; registrar medições e capturas.
 6. [x] Desempenho e carregamento (1.9.0): mapa antes do catálogo, service worker depois do primeiro mapa útil, pinos sem custo quadrático; medições antes/depois em PERFORMANCE.md.
-7. [ ] Pendente: conferir em iPhone físico (pinça, memória) e acompanhar novas revisões do GTADB com `npm run tiles:sync` após atualizar `src/tiles.js`.
+7. [x] Sessão temporária (1.10.0): recarregar ou voltar ao app em até 12 horas retoma o estado; filtro de classe do Car Finder só com classes que têm veículo pessoal listado.
+8. [ ] Pendente: conferir em iPhone físico (pinça, memória) e acompanhar novas revisões do GTADB com `npm run tiles:sync` após atualizar `src/tiles.js`.
 

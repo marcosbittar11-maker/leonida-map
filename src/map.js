@@ -63,7 +63,7 @@ function gameLayers(onDetailError) {
   return [overview, detail];
 }
 
-export function createMap({ labels, onSelect, onPlace, markerIcon, onDetailError = () => {} }) {
+export function createMap({ labels, onSelect, onPlace, markerIcon, onDetailError = () => {}, view = null, onMove = () => {} }) {
   const map = L.map('map', { crs:L.CRS.Simple, zoomControl:false, attributionControl:false, minZoom:-1, maxZoom:7,
     zoomSnap:0.25, zoomDelta:0.75, maxBounds:bounds.pad(0.25), maxBoundsViscosity:0.85, preferCanvas:true });
   let detailFailures = 0;
@@ -160,7 +160,11 @@ export function createMap({ labels, onSelect, onPlace, markerIcon, onDetailError
   map.on('moveend zoomend',() => { if (!drawQueued) { drawQueued = true; queueMicrotask(() => { if (drawQueued) draw(); }); } });
   map.on('click',event => { if (placing) place(event.latlng); });
   function home() { map.fitBounds(domain, { padding:[16,18], animate:false, maxZoom:1.25 }); }
-  home();
+  // Vista salva da sessão anterior (coordenadas do mapa, 0–1024); fora dos limites ou inválida, abre no enquadramento padrão.
+  const validView = v => v && [v.x, v.y, v.zoom].every(Number.isFinite) && bounds.contains([-v.y, v.x]);
+  if (validView(view)) map.setView([-view.y, view.x], Math.min(7, Math.max(-1, view.zoom)), { animate:false });
+  else home();
+  map.on('moveend', onMove);
   new ResizeObserver(() => map.invalidateSize({pan:false})).observe(container);
 
   return {
@@ -185,6 +189,11 @@ export function createMap({ labels, onSelect, onPlace, markerIcon, onDetailError
       pins.clearLayers(); rendered.clear(); draw();
     },
     home, zoomIn:() => map.zoomIn(), zoomOut:() => map.zoomOut(),
+    getView() {
+      const { lat, lng } = map.getCenter();
+      const round = value => Math.round(value * 100) / 100;
+      return { x:round(lng), y:round(-lat), zoom:map.getZoom() };
+    },
     placing(value) { placing=value; container.classList.toggle('placing',value); },
     previewVehicles(spots, name) {
       vehicleLayer.clearLayers();

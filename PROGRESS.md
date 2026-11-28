@@ -1,5 +1,18 @@
 # Progresso da entrega
 
+## Versão 1.10.0 · 28/11/2026 · sessão temporária e classes vendáveis
+
+**Mudanças**
+- **Retomar de onde parou.** Recarregar a página, ou voltar ao app depois de o iPhone descartá-lo em segundo plano, restaura posição e zoom do mapa, busca, filtros, categorias, grupos abertos, painel (Mapa, Rankings, Progresso, Veículos), ponto aberto e o Car Finder (busca, filtros, lista ou galeria, ficha aberta). O estado fica em `localStorage` (`leonida-map:session:v1`) e vence após 12 horas sem uso (`sessionTTL` em `src/session.js`); vencido, o mapa abre limpo como antes.
+- **Gravação no momento certo.** O estado é gravado com atraso curto a cada interação e na hora em que a página fica oculta (`visibilitychange`) ou é descarregada (`pagehide`). Esses são os eventos que o iOS dispara de fato. Antes do catálogo chegar nada é gravado, para não sobrescrever a sessão anterior com um estado incompleto. Valores restaurados são validados (categorias, equipamentos, disponibilidade, ponto existente e visível).
+- **"Memorizar filtros"** passou a significar manter as categorias ativas também depois das 12 horas. O texto da opção foi atualizado.
+- **Filtro de classe do Car Finder** lista só classes com ao menos um veículo pessoal listado (mesma regra de `canListVehicle`): carros, motos e "Classe não confirmada". Saem as vazias (Peruas, Compactos, Monopostos, Karts, Trens) e as de veículos fora do Car Finder (barcos, aeronaves, emergência, militares, utilitários, caminhões e outras). A lista é calculada dos dados, então toda opção traz resultado.
+
+**Testes**
+- `npm test`: 39 de 39 (1 novo: validade e expiração da sessão).
+- E2E em Chrome desktop e WebKit iPhone 15: 61 aprovados e 1 ignorado. Novos: recarregar retoma mapa, busca, filtros, painel e ponto aberto, o estado gravado ao ocultar a página volta, sessão vencida abre limpa, filtro de classe sem classes vazias. Ajustados: preferência "Memorizar filtros" (agora testada após a sessão vencer) e ficha de veículo restaurada offline.
+- Não testado em iPhone físico (app instalado descartado em segundo plano).
+
 ## Versão 1.9.0 · 24/11/2026 · desempenho e carregamento
 
 **Mudanças**

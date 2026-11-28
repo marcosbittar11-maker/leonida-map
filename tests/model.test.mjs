@@ -12,6 +12,7 @@ import safeCodes from '../src/data/safe-codes.js';
 import gameta from '../src/data/gameta.js';
 import clues from '../src/data/clues.js';
 import { flamingoIds } from '../src/curation.js';
+import { readSession, writeSession, sessionKey, sessionTTL } from '../src/session.js';
 
 const catalog=JSON.parse(await readFile(new URL('../public/data/catalog.json',import.meta.url)));
 const data=applyGuides(catalog);
@@ -305,4 +306,19 @@ test('mistérios mantêm IDs, âncoras e pistas sem coordenadas inventadas',()=>
     const p=byId.get(id); assert.equal(p.x,null); assert.equal(p.y,null); assert.ok(matches(p,{words:['misterios']},everything));
     assert.equal(onMap(p,{show:new Set(['mystery'])},everything),false);
   }
+});
+
+test('sessão: volta enquanto recente, expira depois do prazo e ignora dados inválidos',()=>{
+  const memory=new Map();
+  const storage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k)};
+  const now=Date.UTC(2026,10,28,12);
+  assert.equal(readSession(now,storage),null);
+  writeSession({panel:'rank'},now,storage);
+  assert.equal(readSession(now+sessionTTL-1000,storage).panel,'rank');
+  assert.equal(readSession(now+sessionTTL+1000,storage),null);
+  assert.equal(memory.has(sessionKey),false,'sessão vencida é apagada');
+  writeSession({panel:'rank'},now+3600e3,storage);
+  assert.equal(readSession(now,storage),null,'data no futuro é descartada');
+  memory.set(sessionKey,'{quebrado');
+  assert.equal(readSession(now,storage),null);
 });

@@ -83,14 +83,28 @@ test('sem capítulo, a ficha mostra os pontos e o catálogo funciona offline',as
   await expect.poll(()=>dialog(page).locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
   await context.setOffline(true);
   await page.reload();
-  await tab(page,'Veículos').click();
-  await finderSearch(page).fill('Grotti Cheetah');
-  await card(page,'grotti-cheetah-95').click();
+  // A ficha aberta antes de recarregar volta sozinha (sessão), também sem conexão.
+  await expect(dialog(page)).toContainText('Cheetah');
+  await expect(finderSearch(page)).toHaveValue('Grotti Cheetah');
   await expect.poll(()=>dialog(page).locator('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(0);
   await dialog(page).getByRole('button',{name:'Fechar ficha'}).click();
   await finderSearch(page).fill('Zorrusso');
   await card(page,'granforma-zorrusso').click();
   await expect(dialog(page)).toContainText('Revenda no modo livre');
+});
+
+test('filtro de classe lista só classes com veículos pessoais',async({page})=>{
+  await enter(page);
+  await catalog(page).getByText('Filtros',{exact:true}).click();
+  const classes=catalog(page).locator('select[name="class"]');
+  const labels=await classes.locator('option').allTextContents();
+  for (const name of ['Todas','Muscle','Supercarros','Motos','SUVs']) expect(labels).toContain(name);
+  for (const name of ['Peruas','Compactos','Karts','Trens','Monopostos','Embarcações','Aviões','Helicópteros','Militares','Emergência']) expect(labels).not.toContain(name);
+  // Nenhuma classe da lista fica vazia.
+  for (const value of await classes.locator('option').evaluateAll(list=>list.map(o=>o.value).filter(Boolean))) {
+    await classes.selectOption(value);
+    await expect(catalog(page).locator('.vf-count')).toHaveText(/^[1-9][\d.]* veículos?$/);
+  }
 });
 
 test('compatibilidade combina comprador, segurança e desbloqueios informados',async({page})=>{

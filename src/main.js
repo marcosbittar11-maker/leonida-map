@@ -11,6 +11,7 @@ import { configurable, configurableKeys, availabilityLabels, requirementLabel, u
 import { applyGuides, decodeProgress, mergeProgress, freshProgress, normalize, visible, availableOnMap, matches, onMap, remaining, rangeText, catalogAliases, availability, categoryCounts } from './model.js';
 import { createCarFinder } from './car-finder.js';
 import { mark } from './perf.js';
+import { readSession, writeSession } from './session.js';
 import './style.css';
 import './car-finder.css';
 
@@ -39,6 +40,49 @@ function loadPrefs() {
     }
   } catch {}
 }
+/** Sessão anterior ainda válida (ver session.js). Os filtros voltam antes do primeiro desenho; painel e ponto aberto, depois do catálogo. */
+let pendingSession=null, sessionTimer;
+const strings = (value, ok=()=>true) => (Array.isArray(value)?value:[]).filter(item => typeof item==='string' && ok(item));
+function restoreFilters(session) {
+  const f=session?.filters;
+  if (!f || typeof f!=='object') return;
+  filters.show=new Set(strings(f.show,key=>categoryByKey.has(key)));
+  filters.favoritePins=f.favoritePins===true;
+  if (['all','pending','done','favorite'].includes(f.status)) filters.status=f.status;
+  if (Object.hasOwn(availabilityLabels,f.availability)) filters.availability=f.availability;
+  filters.series=new Set(strings(f.series));
+  filters.equipment=new Set(strings(f.equipment,key=>configurableKeys.includes(key)));
+  for (const key of ['repeat','peace','guides']) filters[key]=f[key]===true;
+  if (typeof f.query==='string' && f.query.trim()) {
+    $('query').value=f.query.slice(0,200);
+    filters.words=normalize($('query').value).split(' ').filter(Boolean);
+  }
+  if (typeof session.categoryQuery==='string') $('category-query').value=categoryQuery=session.categoryQuery.slice(0,80);
+  for (const name of strings(session.openGroups,name=>groups.some(g=>g.name===name))) openGroups.add(name);
+  seriesOpen=session.seriesOpen===true;
+}
+function restoreSession(session) {
+  if (!session) return;
+  carFinder.setState(session.vehicles);
+  if (['rank','progress','vehicles'].includes(session.panel)) openPanel(session.panel);
+  // Como em selectPoint, mas sem mover o mapa: a vista salva já é a que a pessoa estava vendo.
+  const p=typeof session.selected==='string' ? lookup.get(session.selected) : null;
+  if (p && visible(p) && candidates.includes(p) && panel!=='vehicles' && !(mobile() && panel!=='map')) {
+    selected=p.id;
+    temporary=onMap(p,filters,progress,null)?new Set():new Set([p.id]);
+    applyMap();renderDetail();
+  }
+}
+function snapshot() {
+  return {view:map.getView(), panel, selected, categoryQuery, openGroups:[...openGroups], seriesOpen,
+    filters:{show:[...filters.show], favoritePins:filters.favoritePins, status:filters.status, availability:filters.availability,
+      series:[...filters.series], equipment:[...filters.equipment], repeat:filters.repeat, peace:filters.peace, guides:filters.guides,
+      query:$('query').value},
+    vehicles:carFinder.getState()};
+}
+/** Antes do catálogo não grava nada: a sessão anterior continua intacta se a página fechar no meio do carregamento. */
+function saveSession() {clearTimeout(sessionTimer);if(ready)writeSession(snapshot());}
+function scheduleSession() {if(!ready)return;clearTimeout(sessionTimer);sessionTimer=setTimeout(saveSession,400);}
 function savePrefs() {
   try {
     localStorage.setItem(prefsKey, JSON.stringify({remember:prefs.remember, pinSize:prefs.pinSize,
@@ -203,6 +247,7 @@ function renderPanel() {
   if (panel==='progress') renderProgress(available,completed);
   document.querySelectorAll('[data-group]').forEach(box=>{box.indeterminate=box.dataset.partial==='true';});
   $('panel-content').scrollTop=scroll;
+  scheduleSession();
   $('panel-footer').innerHTML='<div><strong>Progresso em Leonida</strong><b>'+pct+'%</b></div><progress value="'+completed.length+'" max="'+Math.max(available.length,1)+'"></progress><small>'+fmt.format(completed.length)+' / '+fmt.format(available.length)+' pontos visíveis</small>';
 }
 function renderRank() {
@@ -235,6 +280,7 @@ function renderProgress(available,completed) {
 const unknown='Desconhecido';
 function renderDetail() {
   const p=selected?lookup.get(selected):null, d=$('detail');
+  scheduleSession();
   if (!p || !visible(p)) {d.hidden=true;d.innerHTML='';return;}
   const complete=!!progress.completed[p.id], favorite=progress.favorites.includes(p.id);
   const level=p.official?'Local oficial · posição comunitária':p.guide&&!p.guide.summary?'Guia com fontes':({community:'Relato público',confirmed:'Confirmação da fonte',unknown:'Evidência incompleta',personal:'Seu ponto',single:'Fonte única · posição calibrada',approximate:'Posição aproximada',clue:'Pista sem posição'}[p.evidence]);
@@ -312,7 +358,7 @@ function openSettings() {
   dialog.innerHTML='<form method="dialog"><div class="dialog-head"><h2>Configurações</h2><button class="icon-button" value="cancel" aria-label="Fechar configurações">'+icon('x')+'</button></div>'+
     '<div class="dialog-scroll"><p class="muted">Marque o que você já tem no seu jogo. Pontos que exigem um item desmarcado recebem um cadeado, mas continuam no mapa.</p>'+
     group('Equipamentos','equipment')+group('Desbloqueios','unlock')+
-    '<fieldset><legend>Mapa</legend><label class="check"><input type="checkbox" name="remember" '+(prefs.remember?'checked':'')+'><span>Memorizar filtros ao reabrir o mapa<small>Restaura as categorias ativas na próxima visita. Desativado: o mapa abre limpo.</small></span></label>'+
+    '<fieldset><legend>Mapa</legend><label class="check"><input type="checkbox" name="remember" '+(prefs.remember?'checked':'')+'><span>Memorizar filtros ao reabrir o mapa<small>Recarregar a página ou voltar ao app em até 12 horas retoma de onde você parou. Ativado: as categorias ativas voltam também depois desse prazo.</small></span></label>'+
     '<div class="pin-size" role="radiogroup" aria-label="Tamanho dos pinos">'+Object.entries({small:'Pequeno',normal:'Normal',large:'Grande'}).map(([key,label])=>
       '<label class="chip-radio"><input type="radio" name="pinsize" value="'+key+'" '+(prefs.pinSize===key?'checked':'')+'><span>'+label+'</span></label>').join('')+'</div></fieldset>'+
     '<p class="muted small">Contatos, edições e outros requisitos aparecem nas fichas como informação e não bloqueiam pontos.</p>'+
@@ -524,6 +570,7 @@ async function loadData() {
   setReady(true);
   loadingData=false;
   refresh();
+  restoreSession(pendingSession);pendingSession=null;
   mark('refresh:first');
 }
 
@@ -532,10 +579,12 @@ async function init() {
   catalogLoad=fetchCatalog();
   catalogLoad.catch(()=>{});
   loadPrefs();
+  pendingSession=readSession();
+  restoreFilters(pendingSession);
   $('topbar').hidden=false;
   $('workspace').hidden=false;
   let detailWarned=false;
-  map=createMap({labels:[],onSelect:selectPoint,
+  map=createMap({labels:[],onSelect:selectPoint,view:pendingSession?.view,onMove:scheduleSession,
     onDetailError:()=>{
       if(detailWarned)return;detailWarned=true;
       toast(navigator.onLine===false?'Sem conexão: áreas fora do cache aparecem em resolução reduzida.':'Alguns detalhes do mapa não carregaram; mostrando a visão geral nessas áreas.');
@@ -550,6 +599,10 @@ async function init() {
       save();
     }});
   document.addEventListener('click',handleClick);
+  // Grava ao interagir (com atraso) e na hora em que a página some: o iOS dispara visibilitychange ao minimizar e pagehide ao recarregar.
+  for (const type of ['click','input','change','keyup']) document.addEventListener(type,scheduleSession,{passive:true});
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveSession();});
+  addEventListener('pagehide',saveSession);
   document.addEventListener('keydown',e=>{
     if(!ready)return;
     if(e.key==='/'&&!$('dialog').open&&!$('vehicle-dialog').open&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName)){

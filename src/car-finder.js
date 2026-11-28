@@ -3,7 +3,7 @@ import { icon, installIcons } from './icons.js';
 import { rangeText, moneyText } from './model.js';
 import { requirementLabel, configurable } from './requirements.js';
 import { classes, buyers, trackers, rarity, availability, confidence, unknown, selectVehicles, vehicleSearch,
-  exactMarkers, visibleSpawns, observed, buyerStatus, priceRange, randyPrice } from './vehicles.js';
+  exactMarkers, visibleSpawns, observed, buyerStatus, priceRange, randyPrice, canListVehicle } from './vehicles.js';
 
 const esc = value => String(value ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const fmt = new Intl.NumberFormat('pt-BR');
@@ -32,7 +32,7 @@ function photo(vehicle, base, large=false) {
 }
 
 export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,showMap}) {
-  let catalog, loading, loadError=false, detailId, listLimit=60, view='list';
+  let catalog, loading, loadError=false, detailId, pendingDetail, listLimit=60, view='list';
   let dialogReturn;
   const makeFilters = () => ({query:'',sort:'name',min:'',max:''});
   let filters=makeFilters();
@@ -104,6 +104,16 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
     content.scrollTop=previousPosition;
   }
 
+  /** Filtro de classe só com classes que têm veículo pessoal listado (carros, motos…), a mesma regra de canListVehicle.
+   * Barcos, aeronaves, viaturas e classes sem nenhum veículo ficam fora: toda opção da lista traz resultado. */
+  function fillClasses() {
+    const sellable=new Set(catalog.vehicles.filter(canListVehicle).map(v=>v.class||'unknown'));
+    const input=form.querySelector('[name="class"]');
+    input.innerHTML=option(['','Todas'])+Object.entries(classes).filter(([key])=>sellable.has(key)).map(option).join('');
+    input.value=filters.class||'';
+    // Classe restaurada de uma sessão que não existe mais na lista: volta para "Todas".
+    if (filters.class && input.value!==filters.class) filters.class='';
+  }
   function load() {
     if (catalog || loading) return;
     loadError=false;
@@ -114,7 +124,13 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
       if (data.schema!==1 || !Array.isArray(data.vehicles)) throw Error('Estrutura de catálogo incompatível');
       data.vehicles.forEach(v=>v.search=vehicleSearch(v));
       catalog=data;
-    }).catch(()=>{loadError=true;}).finally(()=>{loading=null;applyFilters();});
+      fillClasses();
+    }).catch(()=>{loadError=true;}).finally(()=>{
+      loading=null;applyFilters();
+      // Ficha que estava aberta na sessão anterior: só abre quando o catálogo chega e o painel ainda é o de veículos.
+      const id=pendingDetail;pendingDetail=null;
+      if (id && !root.hidden) openDetail(id);
+    });
   }
   function render() {
     root.hidden=false;
@@ -241,7 +257,23 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
 
   return {
     render, openDetail,
-    hide(){root.hidden=true;if(dialog.open)dialog.close();},
+    hide(){root.hidden=true;pendingDetail=null;if(dialog.open)dialog.close();},
+    getState(){return {filters:{...filters},view,detail:dialog.open?detailId:null};},
+    /** Restaura busca, filtros, visualização e ficha aberta. Valores que o formulário não aceita (opção inexistente) são descartados. */
+    setState(state){
+      if (!state || typeof state!=='object') return;
+      if (['list','gallery'].includes(state.view)) view=state.view;
+      const saved=state.filters && typeof state.filters==='object' ? state.filters : {};
+      const next={...makeFilters(),favorites:saved.favorites===true};
+      for (const [key,value] of Object.entries(saved)) {
+        const input=root.querySelector('[name="'+CSS.escape(key)+'"]');
+        if (!input) continue;
+        if (input.type==='checkbox') {input.checked=value===true;next[key]=input.checked;}
+        else if (typeof value==='string') {input.value=value.slice(0,120);next[key]=input.value;}
+      }
+      filters=next;
+      if (typeof state.detail==='string') pendingDetail=state.detail;
+    },
     focusSearch(){root.querySelector('[name="query"]').focus();},
     async ranking(){
       load();
