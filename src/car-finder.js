@@ -21,7 +21,7 @@ const source = (url,label) => {
   return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label||new URL(url).hostname.replace(/^www\./,''))+icon('arrow-up-right')+'</a>';
 };
 const noteKinds = {gtaplus:'Com bônus GTA+',randy:'Encomenda do Randy',destroyed:'Veículo destruído','map-card':'Cartão no mapa','owned-card':'Veículo próprio','info-card':'Cartão de menu',rejected:'Descartado','unclassified-scan':'Scan · escopo da venda não confirmado','normalized-scan':'Estimativa sem GTA+'};
-const ownGtaPlus = v => (v.valueNotes??[]).find(q=>q.gtaPlus===true && q.kind==='gtaplus' && q.id?.startsWith('leonida-scan:'))?.value;
+const gtaPlusHint = 'GTA+: +10% sobre o valor-base';
 const observation = q => '<div>'+esc(rangeText(q.value))+(noteKinds[q.kind]?' · '+esc(noteKinds[q.kind]):'')+(q.context?' · '+esc(q.context):'')+' · '+source(q.source,q.credit)+'</div>';
 const action = (label,attr,value='',glyph='',styles='') => '<button type="button" class="ui-button '+styles+'" data-'+attr+'="'+esc(value)+'">'+icon(glyph)+esc(label)+'</button>';
 const favoritesButton = (vehicle,favorite) => '<button type="button" class="icon-button vf-star '+(favorite?'is-fave':'')+'" data-vehicle-favorite="'+esc(vehicle.id)+'" aria-label="Favoritar '+esc(vehicle.name)+'" aria-pressed="'+favorite+'">'+icon('star')+'</button>';
@@ -54,7 +54,7 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
     '<label class="check vf-compatible"><input name="compatible" type="checkbox"> Apenas compatíveis com meus equipamentos</label>'+
     '<small class="vf-help">Usa o Slim Jim e o clonador de chaves marcados em Configurações e o rastreador observado nos scans. Compradores precisam estar liberados no seu jogo. A raridade indica variantes e edições especiais.</small>'+
     action('Limpar filtros','vehicle-reset')+'</form></details></header>'+
-    '<div class="vf-content"><p class="vf-count" role="status"></p><div class="vf-results"></div></div></div>';
+    '<div class="vf-content"><p class="vf-count" role="status"></p><p class="vf-bonus-hint" title="Algumas cotações de terceiros ainda têm bônus não identificado.">'+gtaPlusHint+'</p><div class="vf-results"></div></div></div>';
   const result=root.querySelector('.vf-results');
   const count=root.querySelector('.vf-count');
   const filterCount=root.querySelector('#vf-filter-count');
@@ -86,7 +86,7 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
       return '<article class="vf-card"><button type="button" class="vf-open" data-vehicle-detail="'+esc(v.id)+'">'+
         (view==='gallery'?photo(v,base):'<span class="vf-car-icon">'+icon('car')+'</span>')+
         '<span class="vf-card-copy"><strong>'+esc(v.name)+'</strong><small>'+esc(className(v)+(v.variant?' · Variante':''))+'</small>'+
-        '<span class="vf-price">'+esc(value?rangeText(value):'Revenda não confirmada')+'</span>'+(ownGtaPlus(v)?'<small>'+esc('GTA+ observado: '+rangeText(ownGtaPlus(v)))+'</small>':'')+(randyPrice(v)!=null?'<small>'+esc('Randy (1ª entrega): '+moneyText(randyPrice(v)))+'</small>':'')+'</span></button>'+favoritesButton(v,favoriteIds.has(v.id))+'</article>';
+        '<span class="vf-price">'+esc(value?rangeText(value):'Revenda não confirmada')+'</span>'+(randyPrice(v)!=null?'<small>'+esc('Randy (1ª entrega): '+moneyText(randyPrice(v)))+'</small>':'')+'</span></button>'+favoritesButton(v,favoriteIds.has(v.id))+'</article>';
     };
     const container=rows=>'<div class="vf-cards '+view+'">'+rows.map(card).join('')+'</div>';
     if (filters.sort==='name' && !filters.class && !filters.query && !filters.favorites) {
@@ -178,7 +178,7 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
       '<div class="vf-sheet-info"><span class="badge purple">'+esc(evidence(v))+'</span>'+
       (v.rarity?'<span class="badge">'+esc(rarity[v.rarity])+'</span>':'')+'</div>'+
       (v.variant || v.parentName || v.collection?fields([...(v.parentName?[['Modelo base',v.parentName]]:[]),...(v.collection?[['Coleção',v.collection]]:[])]):'')+
-      section('Revenda no modo livre','<strong class="vf-value">'+esc(value?rangeText(value):unknown)+'</strong>'+(ownGtaPlus(v)?'<p>GTA+ observado: '+esc(rangeText(ownGtaPlus(v)))+'</p>':'')+
+      section('Revenda no modo livre','<strong class="vf-value">'+esc(value?rangeText(value):unknown)+'</strong>'+(value?'<small class="vf-bonus-hint">'+gtaPlusHint+'</small>':'')+
         (value?'<p class="muted">Estimativa do WAiNK. O estado do veículo e o exemplar podem alterar a oferta.</p>':'')+
         (v.register!=null?fields([['Taxa de registro',moneyText(v.register)]]):'')+
         (value?'<details class="note"><summary>Scans e fontes de preço</summary>'+v.resale.observations.map(observation).join('')+'</details>':

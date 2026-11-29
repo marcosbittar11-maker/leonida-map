@@ -158,3 +158,16 @@ test('revenda separa scan observado, referência do modelo base e cotações de 
   await expect(dialog(page)).toContainText('Veículo destruído');
   expect(errors).toEqual([]);
 });
+
+
+test('GTA+ aparece como nota compacta sem duplicar a cotação principal',async({page})=>{
+  await enter(page);
+  await finderSearch(page).fill('Comet S2');
+  const comet=card(page,'pfister-comet-s2');
+  await expect(comet).toBeVisible();
+  await expect(catalog(page).locator('.vf-bonus-hint')).toHaveText('GTA+: +10% sobre o valor-base');
+  await expect(comet).not.toContainText('GTA+ observado');
+  await comet.click();
+  await expect(dialog(page).locator('.vf-bonus-hint')).toHaveText('GTA+: +10% sobre o valor-base');
+  await expect(dialog(page).getByText('Outras cotações (fora da faixa de revenda livre)')).toBeVisible();
+});

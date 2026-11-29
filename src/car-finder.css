@@ -68,6 +68,7 @@
 .vf-detail-section h3{font-size:15px;margin:0 0 7px}
 .vf-detail-section p{margin:5px 0}
 .vf-value{font-size:18px;color:var(--mint)}
+.vf-bonus-hint{display:block;color:var(--soft);font-size:11px;line-height:1.4;margin:2px 0 6px}
 .vf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:7px 0}
 .vf-fields div{display:block;padding:6px 7px;background:#161827;border-radius:6px;min-width:0}
 .vf-fields dt,.vf-spawn small{color:var(--soft);font-size:11px}
