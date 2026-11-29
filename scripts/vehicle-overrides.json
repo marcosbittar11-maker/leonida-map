@@ -769,10 +769,24 @@
             10835
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:piccia-furia:base",
+          "value": [
+            9850,
+            9850
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:piccia-furia"
         }
       ],
       "appendScans": [
@@ -899,10 +913,24 @@
             9735
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:albany-cavalcade-xl:base",
+          "value": [
+            8850,
+            8850
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:albany-cavalcade-xl"
         }
       ],
       "addRefs": [
@@ -1563,10 +1591,24 @@
             16500
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:pfister-comet-s2:base",
+          "value": [
+            15000,
+            15000
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:pfister-comet-s2"
         }
       ],
       "addRefs": [
@@ -2317,10 +2359,24 @@
             8855
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:pegassi-vitello:base",
+          "value": [
+            8050,
+            8050
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:pegassi-vitello"
         }
       ],
       "appendScans": [
@@ -2394,10 +2450,24 @@
             8580
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:grotti-itali-rsx:base",
+          "value": [
+            7800,
+            7800
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:grotti-itali-rsx"
         }
       ],
       "appendScans": [
@@ -2452,10 +2522,24 @@
             7810
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:buckingham-windsor-drop:base",
+          "value": [
+            7100,
+            7100
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:buckingham-windsor-drop"
         }
       ],
       "appendScans": [
@@ -2613,7 +2697,18 @@
             6215
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "note": "Scan próprio com selo RK; cotação da encomenda, não pagamento efetivo nem revenda livre. GTA+ não confirmado."
+          "note": "Scan próprio RK com GTA+ confirmado; cotação, não pagamento.",
+          "gtaPlus": true
+        },
+        {
+          "buyer": "randy",
+          "value": [
+            5650,
+            5650
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "note": "Cotação RK sem GTA+ estimada: scan próprio dividido por 1,10.",
+          "gtaPlus": false
         }
       ],
       "appendQuotes": [
@@ -2626,8 +2721,22 @@
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
           "kind": "randy",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; selo verde RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:benefactor-dubsta:base",
+          "value": [
+            5650,
+            5650
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "randy",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:benefactor-dubsta"
         }
       ],
       "appendScans": [
@@ -3250,10 +3359,24 @@
             4620
           ],
           "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
-          "kind": "waink-scan",
+          "kind": "gtaplus",
           "credit": "Leonida Map · scan próprio (PS5)",
-          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
-          "checked": "2026-11-28"
+          "context": "Foto do WAiNK em conta GTA+ confirmada pelo jogador; sem selo RK visível. Valor exibido, não pagamento efetivo; condição não confirmada.",
+          "checked": "2026-11-28",
+          "gtaPlus": true
+        },
+        {
+          "id": "leonida-scan:2026-11-28:pfister-astron:base",
+          "value": [
+            4200,
+            4200
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "normalized-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Estimativa sem GTA+: valor observado dividido por 1,10. Não é um segundo scan independente.",
+          "checked": "2026-11-28",
+          "derivedFrom": "leonida-scan:2026-11-28:pfister-astron"
         }
       ],
       "appendScans": [

@@ -89,7 +89,7 @@ export function canListVehicle(v) {
   return !nonPersonalClasses.has(v.class) || Number.isFinite(v.register);
 }
 export function randyPrice(v) {
-  const prices=(v.buyerPrices??[]).filter(q=>q.buyer==='randy').flatMap(q=>q.value);
+  const prices=(v.buyerPrices??[]).filter(q=>q.buyer==='randy' && q.gtaPlus!==true).flatMap(q=>q.value);
   return prices.length?Math.max(...prices):null;
 }
 
