@@ -137,7 +137,7 @@ test('revenda separa scan observado, referência do modelo base e cotações de 
   await finderSearch(page).fill('purple drank');
   await card(page,'variant-progen-purple-drank-emerus').click();
   await expect(dialog(page)).toContainText('Revenda no modo livre');
-  await dialog(page).getByText('Scans e fontes de preço').click();
+  await dialog(page).getByText('Scans de rua e fontes de preço').click();
   await expect(dialog(page)).toContainText('NiaDB');
   await expect(dialog(page).locator('a[href="https://meowdb.com/gta6/vehicles/progen-purple-drank-emerus"]').first()).toBeVisible();
   await dialog(page).getByRole('button',{name:'Fechar ficha'}).click();

@@ -5,7 +5,7 @@ import { readFile } from 'node:fs/promises';
 import { freshProgress } from '../src/model.js';
 import { configurableKeys } from '../src/requirements.js';
 import { compatible, exactMarkers, observed, selectVehicles, canListVehicle, randyPrice } from '../src/vehicles.js';
-import { consolidate, readFinderPrices } from '../scripts/vehicles-normalize.mjs';
+import { consolidate, readFinderPrices, isStreetQuote } from '../scripts/vehicles-normalize.mjs';
 
 const snapshot = JSON.parse(await readFile(new URL('../public/data/vehicles.json',import.meta.url),'utf8'));
 const byId = new Map(snapshot.vehicles.map(v=>[v.id,v]));
@@ -15,9 +15,9 @@ test('catálogo sem IDs duplicados mantém preços livres, compradores e pontos 
   assert.ok(snapshot.vehicles.length>500);
   assert.equal(byId.size,snapshot.vehicles.length);
   assert.equal(new Set(snapshot.vehicles.map(v=>v.name)).size,snapshot.vehicles.length);
-  assert.ok(snapshot.vehicles.filter(v=>v.resale).length>100);
+  assert.ok(snapshot.vehicles.filter(v=>v.resale).length>20);
   const schafter=byId.get('benefactor-schafter-s');
-  assert.equal(schafter.resale,undefined);
+  assert.deepEqual(schafter.resale.value,[1950,1950]);
   assert.equal(schafter.buyerPrices.find(v=>v.buyer==='randy').value[0],8357);
   for (const v of snapshot.vehicles) {
     if (v.photo) await readFile(new URL('../public/'+v.photo.file,import.meta.url));
@@ -72,7 +72,7 @@ test('atualização preserva correções manuais, observações ausentes e IDs e
 test('scans da mesma página coexistem, mas a reimportação da mesma tabela substitui o valor antigo',()=>{
   const lab={vehicles:Array.from({length:100},(_,i)=>({slug:'id-'+i,name:'Modelo '+i,status:'checked'})),vehicleDatabase:{prices:{}}};
   const page='https://exemplo.test/ficha';
-  const scans=[1,2,3].map(n=>({id:'fonte:id-0:'+n,value:[1000*n,1000*n],source:page,kind:'waink-scan'}));
+  const scans=[1,2,3].map(n=>({id:'fonte:id-0:'+n,value:[1000*n,1000*n],source:page,kind:'waink-scan',streetEvidence:'Teste: veículo de rua'}));
   const manual={overrides:{'id-0':{appendQuotes:scans}}};
   const first=consolidate({lab,pages:[],catalog:{points:[]},manual,previous:null,date:'2026-11-24'});
   const record=first.vehicles.find(v=>v.id==='id-0');
@@ -86,14 +86,14 @@ test('scans da mesma página coexistem, mas a reimportação da mesma tabela sub
   const old={vehicles:[{id:'id-0',name:'Modelo 0',resale:{value:[500,500],observations:[{value:[500,500],source:table}]}}]};
   const labWithPrice={...lab,vehicles:lab.vehicles.map(v=>v.slug==='id-0'?{...v,game:{sell:700}}:v),vehicleDatabase:{prices:{url:table}}};
   const next=consolidate({lab:labWithPrice,pages:[],catalog:{points:[]},manual:{},previous:old,date:'2026-11-25'});
-  assert.deepEqual(next.vehicles.find(v=>v.id==='id-0').resale.observations.map(q=>q.value[0]),[700]);
+  assert.deepEqual(next.vehicles.find(v=>v.id==='id-0').valueNotes.map(q=>q.value[0]),[700]);
 });
 
 test('GTA+, encomenda do Randy, veículo destruído e valor descartado ficam fora da faixa principal',()=>{
   const lab={vehicles:Array.from({length:100},(_,i)=>({slug:'id-'+i,name:'Modelo '+i,status:'checked'})),vehicleDatabase:{prices:{}}};
   const src='https://exemplo.test/x';
   const quotes=[['a',1000,'waink-scan'],['b',1100,'gtaplus'],['c',2500,'randy'],['d',400,'destroyed'],['e',9000,'rejected']]
-    .map(([n,v,kind])=>({id:'t:'+n,value:[v,v],source:src,kind}));
+    .map(([n,v,kind])=>({id:'t:'+n,value:[v,v],source:src,kind,streetEvidence:'Teste: veículo de rua'}));
   const output=consolidate({lab,pages:[],catalog:{points:[]},manual:{overrides:{'id-0':{appendQuotes:quotes}}},previous:null,date:'2026-11-24'});
   const record=output.vehicles.find(v=>v.id==='id-0');
   assert.deepEqual(record.resale.value,[1000,1000]);
@@ -113,9 +113,9 @@ test('revenda ampliada: valores com proveniência, escopos separados e filtro de
     if (v.resale) assert.ok(v.resale.observations.length && v.resale.value[0]===Math.min(...v.resale.observations.map(q=>q.value[0])),v.id);
     assert.ok(!(v.resale?.observations ?? []).some(q=>['gtaplus','randy','destroyed','rejected','owned-card','info-card','map-card','unclassified-scan'].includes(q.kind)),v.id);
   }
-  const niaDrank=byId.get('variant-progen-purple-drank-emerus').resale;
-  assert.deepEqual(niaDrank.observations.map(q=>q.value[0]),[33000,32205,27620]);
-  assert.ok(niaDrank.observations.every(q=>q.source==='https://meowdb.com/gta6/vehicles/progen-purple-drank-emerus'));
+  const niaDrank=byId.get('variant-progen-purple-drank-emerus');
+  assert.ok(niaDrank.valueNotes.filter(q=>q.source==='https://meowdb.com/gta6/vehicles/progen-purple-drank-emerus').length>=3);
+  assert.equal(niaDrank.resale,undefined);
   // Comet S2 destruído do Jason não entra na faixa do exemplar em circulação.
   const comet=byId.get('pfister-comet-s2');
   assert.ok(comet.resale.observations.every(q=>q.value[0]!==9710));
@@ -127,7 +127,7 @@ test('revenda ampliada: valores com proveniência, escopos separados e filtro de
   // A variante não herda o valor do modelo base.
   assert.equal(byId.get('variant-pegassi-gold-rope-infernus').resale,undefined);
   const known=selectVehicles(snapshot.vehicles,{priced:true,sort:'name'},progress);
-  assert.ok(known.length>120 && known.every(v=>v.resale));
+  assert.ok(known.length>20 && known.every(v=>v.resale));
 });
 
 
@@ -140,10 +140,12 @@ test('Car Finder exclui veículos não pessoais sem apagar catálogo e distingue
   assert.equal(canListVehicle({name:'Civilian SUV',class:'suv'}),true);
   assert.ok(!filtered.some(v=>['boat','plane','helicopter','emergency'].includes(v.class)&&v.register==null));
   const z=byId.get('granforma-zorrusso');
-  assert.deepEqual(z.resale.value,[10000,10000]);
+  assert.equal(z.resale,undefined);
+  assert.ok(z.valueNotes.some(q=>q.value[0]===10000));
   assert.equal(randyPrice(z),21250);
   const comet=byId.get('pfister-comet-s2');
-  assert.deepEqual(comet.resale.value,[8850,15000]);
+  assert.deepEqual(comet.resale.value,[15000,15000]);
+  assert.ok(comet.valueNotes.some(q=>q.value[0]===8850&&q.kind==='owned-card'));
   assert.ok(comet.valueNotes.some(q=>q.kind==='gtaplus'&&q.value[0]===16500));
   assert.ok(byId.get('bravado-bison-1800').resale);
   assert.equal(randyPrice(byId.get('buckingham-jubilee')),15650);
@@ -159,7 +161,20 @@ test('scans próprios de 28/11 preservam preço exibido, registro, segurança e 
     assert.ok(v.scans.some(s=>s.label==='Scan próprio · 2026-11-28'&&s.tracker===tracker&&s.entry==='cloner'&&s.alarm===true),id);
     const baseQuote=(rk?v.valueNotes:v.resale.observations).find(q=>q.id==='leonida-scan:2026-11-28:'+id+':base');
     assert.equal(baseQuote.value[0],Math.round(n/1.1),id);
-    assert.ok(!v.resale.observations.some(q=>q.id==='leonida-scan:2026-11-28:'+id));
+    assert.ok(!(v.resale?.observations??[]).some(q=>q.id==='leonida-scan:2026-11-28:'+id));
     if(rk)assert.equal(randyPrice(v),Math.round(n/1.1));
   }
+});
+
+
+test('Somente scans de rua com evidência positiva entram na revenda livre; tabelas e carros próprios não retornam após importação',()=>{
+  for(const v of snapshot.vehicles) for(const q of v.resale?.observations??[]) assert.ok(isStreetQuote(q),v.id);
+  const comet=byId.get('pfister-comet-s2'); assert.deepEqual(comet.resale.value,[15000,15000]);
+  assert.equal(byId.get('vapid-riata').resale,undefined);
+  assert.ok(byId.get('vapid-riata').valueNotes.some(q=>q.kind==='owned-card'));
+  assert.equal(isStreetQuote({kind:'waink-scan',value:[100,100]}),false);
+  assert.equal(isStreetQuote({kind:'sale',streetEvidence:'Pagamento'}),false);
+  assert.equal(isStreetQuote({kind:'randy',streetEvidence:'Rua'}),false);
+  assert.equal(isStreetQuote({kind:'waink-scan',streetEvidence:'Rua',gtaPlus:true}),false);
+  assert.equal(isStreetQuote({kind:'normalized-scan',streetEvidence:'Rua e bônus normalizado'}),true);
 });

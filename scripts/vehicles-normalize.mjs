@@ -145,13 +145,14 @@ export const observationKey = q => q.id ?? q.source;
 // Escopos que não entram na faixa principal de revenda livre: bônus GTA+, encomenda de Randy, cartão de oferta/mapa,
 // veículo próprio ou destruído e ficha de menu sem scan. O restante (scan WAiNK ou valor agregado sem contexto) compõe a faixa.
 export const sideScopes = new Set(['gtaplus','randy','map-card','owned-card','destroyed','info-card','rejected','unclassified-scan']);
+export const isStreetQuote = q => typeof q.streetEvidence==='string' && q.streetEvidence.trim().length>0 && ['waink-scan','normalized-scan'].includes(q.kind) && !sideScopes.has(q.kind) && q.gtaPlus!==true;
 const range = list => ({value:[Math.min(...list.map(q=>q.value[0])),Math.max(...list.map(q=>q.value[1]))],observations:list});
 const allObservations = record => [...record?.resale?.observations ?? [],...record?.valueNotes ?? []];
 /** Separa a faixa principal das cotações de outro escopo, sem descartar nenhuma evidência. */
 export function splitObservations(list) {
   const valid = list.filter(q=>q.value?.every(n=>Number.isFinite(n)&&n>=0));
-  const main = valid.filter(q=>!sideScopes.has(q.kind));
-  const side = valid.filter(q=>sideScopes.has(q.kind));
+  const main = valid.filter(q=>isStreetQuote(q));
+  const side = valid.filter(q=>!isStreetQuote(q));
   return {resale:main.length?range(main):undefined, valueNotes:side.length?side:undefined};
 }
 function withObservations(record, list) {
@@ -278,6 +279,8 @@ export function applyOverrides(byId, manual) {
         return {...existing,...spawn};
       }),s=>s.id??s.label)},observations));
   }
+  // Reclassify every vehicle, including unpatched records and newly imported aggregate tables.
+  for (const [id,record] of byId) byId.set(id,withObservations(record,allObservations(record)));
 }
 
 function mergeAlias(index,item,id) {

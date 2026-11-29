@@ -22,7 +22,7 @@ const source = (url,label) => {
 };
 const noteKinds = {gtaplus:'Com bônus GTA+',randy:'Encomenda do Randy',destroyed:'Veículo destruído','map-card':'Cartão no mapa','owned-card':'Veículo próprio','info-card':'Cartão de menu',rejected:'Descartado','unclassified-scan':'Scan · escopo da venda não confirmado','normalized-scan':'Estimativa sem GTA+'};
 const gtaPlusHint = 'GTA+: +10% sobre o valor-base';
-const observation = q => '<div>'+esc(rangeText(q.value))+(noteKinds[q.kind]?' · '+esc(noteKinds[q.kind]):'')+(q.context?' · '+esc(q.context):'')+' · '+source(q.source,q.credit)+'</div>';
+const observation = q => '<div>'+esc(rangeText(q.value))+(noteKinds[q.kind]?' · '+esc(noteKinds[q.kind]):!q.streetEvidence?' · Origem de rua não verificada':'')+(q.context?' · '+esc(q.context):'')+' · '+source(q.source,q.credit)+'</div>';
 const action = (label,attr,value='',glyph='',styles='') => '<button type="button" class="ui-button '+styles+'" data-'+attr+'="'+esc(value)+'">'+icon(glyph)+esc(label)+'</button>';
 const favoritesButton = (vehicle,favorite) => '<button type="button" class="icon-button vf-star '+(favorite?'is-fave':'')+'" data-vehicle-favorite="'+esc(vehicle.id)+'" aria-label="Favoritar '+esc(vehicle.name)+'" aria-pressed="'+favorite+'">'+icon('star')+'</button>';
 function photo(vehicle, base, large=false) {
@@ -86,7 +86,7 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
       return '<article class="vf-card"><button type="button" class="vf-open" data-vehicle-detail="'+esc(v.id)+'">'+
         (view==='gallery'?photo(v,base):'<span class="vf-car-icon">'+icon('car')+'</span>')+
         '<span class="vf-card-copy"><strong>'+esc(v.name)+'</strong><small>'+esc(className(v)+(v.variant?' · Variante':''))+'</small>'+
-        '<span class="vf-price">'+esc(value?rangeText(value):'Revenda não confirmada')+'</span>'+(randyPrice(v)!=null?'<small>'+esc('Randy (1ª entrega): '+moneyText(randyPrice(v)))+'</small>':'')+'</span></button>'+favoritesButton(v,favoriteIds.has(v.id))+'</article>';
+        '<span class="vf-price">'+esc(value?rangeText(value):'Sem scan de rua confirmado')+'</span>'+(randyPrice(v)!=null?'<small>'+esc('Randy (1ª entrega): '+moneyText(randyPrice(v)))+'</small>':'')+'</span></button>'+favoritesButton(v,favoriteIds.has(v.id))+'</article>';
     };
     const container=rows=>'<div class="vf-cards '+view+'">'+rows.map(card).join('')+'</div>';
     if (filters.sort==='name' && !filters.class && !filters.query && !filters.favorites) {
@@ -179,9 +179,9 @@ export function createCarFinder({root,dialog,base,getProgress,toggleFavorite,sho
       (v.rarity?'<span class="badge">'+esc(rarity[v.rarity])+'</span>':'')+'</div>'+
       (v.variant || v.parentName || v.collection?fields([...(v.parentName?[['Modelo base',v.parentName]]:[]),...(v.collection?[['Coleção',v.collection]]:[])]):'')+
       section('Revenda no modo livre','<strong class="vf-value">'+esc(value?rangeText(value):unknown)+'</strong>'+(value?'<small class="vf-bonus-hint">'+gtaPlusHint+'</small>':'')+
-        (value?'<p class="muted">Estimativa do WAiNK. O estado do veículo e o exemplar podem alterar a oferta.</p>':'')+
+        (value?'<p class="muted">Scans de rua sem RK documentados. A condição, o exemplar e o GTA+ podem alterar a oferta.</p>':'')+
         (v.register!=null?fields([['Taxa de registro',moneyText(v.register)]]):'')+
-        (value?'<details class="note"><summary>Scans e fontes de preço</summary>'+v.resale.observations.map(observation).join('')+'</details>':
+        (value?'<details class="note"><summary>Scans de rua e fontes de preço</summary>'+v.resale.observations.map(observation).join('')+'</details>':
           (reference?'<p class="muted">Sem cotação própria. Referência do modelo base ('+esc(v.parentName)+'): '+esc(rangeText(reference))+'. Não é cotação confirmada desta variante.</p>':''))+
         (v.valueNotes?.length?'<details class="note"><summary>Outras cotações (fora da faixa de revenda livre)</summary>'+v.valueNotes.map(observation).join('')+'</details>':''))+
       section('Compradores',fields(buyerRows)+
