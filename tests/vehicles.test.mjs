@@ -143,8 +143,20 @@ test('Car Finder exclui veículos não pessoais sem apagar catálogo e distingue
   assert.deepEqual(z.resale.value,[10000,10000]);
   assert.equal(randyPrice(z),21250);
   const comet=byId.get('pfister-comet-s2');
-  assert.deepEqual(comet.resale.value,[8850,15000]);
+  assert.deepEqual(comet.resale.value,[8850,16500]);
   assert.ok(comet.valueNotes.some(q=>q.kind==='gtaplus'&&q.value[0]===16500));
   assert.ok(byId.get('bravado-bison-1800').resale);
   assert.equal(randyPrice(byId.get('buckingham-jubilee')),15650);
+});
+
+
+test('scans próprios de 28/11 preservam preço exibido, registro, segurança e escopo RK',()=>{
+  const rows=[["pfister-comet-s2",16500,31250,"advanced",false],["pfister-astron",4620,15500,"standard",false],["buckingham-windsor-drop",7810,31650,"advanced",false],["albany-cavalcade-xl",9735,28250,"standard",false],["benefactor-dubsta",6215,20750,"standard",true],["pegassi-vitello",8855,43750,"advanced",false],["piccia-furia",10835,66250,"advanced",false],["grotti-itali-rsx",8580,40650,"advanced",false]];
+  for(const [id,n,fee,tracker,rk] of rows){
+    const v=byId.get(id); assert.equal(v.register,fee,id);
+    const quotes=rk?v.valueNotes:v.resale.observations;
+    assert.ok(quotes.some(q=>q.id==='leonida-scan:2026-11-28:'+id&&q.value[0]===n&&q.kind===(rk?'randy':'waink-scan')),id);
+    assert.ok(v.scans.some(s=>s.label==='Scan próprio · 2026-11-28'&&s.tracker===tracker&&s.entry==='cloner'&&s.alarm===true),id);
+    if(rk){assert.ok(!v.resale.observations.some(q=>q.id==='leonida-scan:2026-11-28:'+id));assert.equal(randyPrice(v),n);}
+  }
 });

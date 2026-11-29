@@ -761,6 +761,18 @@
           "context": "Scan PS5; a fonte não informa se a encomenda RK já foi concluída.",
           "credit": "GTA6Legit",
           "checked": "2026-11-27"
+        },
+        {
+          "id": "leonida-scan:2026-11-28:piccia-furia",
+          "value": [
+            10835,
+            10835
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
         }
       ],
       "appendScans": [
@@ -770,10 +782,19 @@
           "entry": "cloner",
           "cloner": true,
           "source": "https://www.gta6heists.com/money/sell-stolen-cars"
+        },
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "advanced",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
         }
       ],
       "addRefs": [
-        "https://www.gta6heists.com/money/sell-stolen-cars"
+        "https://www.gta6heists.com/money/sell-stolen-cars",
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
       ],
       "retagQuotes": [
         {
@@ -806,7 +827,8 @@
           "source": "https://www.gtabites.com/guides/gta-6-most-expensive-cars-to-sell",
           "note": "Primeira entrega da lista (RK); condição pode reduzir o preço; bônus separado. Não é revenda recorrente."
         }
-      ]
+      ],
+      "register": 66250
     },
     "vehicle-pegassi-gold-rush-tempesta": {
       "appendQuotes": [
@@ -869,11 +891,24 @@
           "credit": "Clutchbase",
           "context": "Cartão de menu de um carro (não scan WAiNK); contexto do exemplar não informado.",
           "checked": "2026-11-24"
+        },
+        {
+          "id": "leonida-scan:2026-11-28:albany-cavalcade-xl",
+          "value": [
+            9735,
+            9735
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
         }
       ],
       "addRefs": [
         "https://meowdb.com/gta6/vehicles/albany-cavalcade-xl",
-        "https://clutchbase.app/gta6/guides/gta-6-best-cars-to-steal"
+        "https://clutchbase.app/gta6/guides/gta-6-best-cars-to-steal",
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
       ],
       "register": 28250,
       "appendScans": [
@@ -891,6 +926,14 @@
           "cloner": true,
           "alarm": true,
           "source": "https://meowdb.com/gta6/vehicles/albany-cavalcade-xl"
+        },
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "standard",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
         }
       ]
     },
@@ -1512,10 +1555,23 @@
           "context": "Scan WAiNK PS5; condição do exemplar e configuração GTA+ podem afetar o valor.",
           "credit": "GTA6Legit",
           "checked": "2026-11-27"
+        },
+        {
+          "id": "leonida-scan:2026-11-28:pfister-comet-s2",
+          "value": [
+            16500,
+            16500
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
         }
       ],
       "addRefs": [
-        "https://meowdb.com/gta6/vehicles/pfister-comet-s2"
+        "https://meowdb.com/gta6/vehicles/pfister-comet-s2",
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
       ],
       "retagQuotes": [
         {
@@ -1527,7 +1583,18 @@
           "kind": "gtaplus",
           "context": "Scan da conta GTA+; US$ 16.500 é 110% de US$ 15.000. Não presumir bônus em toda venda."
         }
-      ]
+      ],
+      "appendScans": [
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "advanced",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+        }
+      ],
+      "register": 31250
     },
     "vehicle-fathom-fr36": {
       "appendQuotes": [
@@ -2242,8 +2309,34 @@
           "context": "Pagamento de entrega RK observado.",
           "credit": "Leonida Navigator",
           "checked": "2026-11-27"
+        },
+        {
+          "id": "leonida-scan:2026-11-28:pegassi-vitello",
+          "value": [
+            8855,
+            8855
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
         }
-      ]
+      ],
+      "appendScans": [
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "advanced",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+        }
+      ],
+      "addRefs": [
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+      ],
+      "register": 43750
     },
     "grotti-itali-rsx": {
       "randy": true,
@@ -2293,8 +2386,34 @@
           "context": "Scan PS5; a fonte não informa se a encomenda RK já foi concluída.",
           "credit": "GTA6Legit",
           "checked": "2026-11-27"
+        },
+        {
+          "id": "leonida-scan:2026-11-28:grotti-itali-rsx",
+          "value": [
+            8580,
+            8580
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
         }
-      ]
+      ],
+      "appendScans": [
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "advanced",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+        }
+      ],
+      "addRefs": [
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+      ],
+      "register": 40650
     },
     "buckingham-jubilee": {
       "randy": true,
@@ -2324,6 +2443,33 @@
           "source": "https://www.gtabites.com/guides/gta-6-most-expensive-cars-to-sell",
           "note": "Primeira entrega da lista (RK); condição pode reduzir o preço; bônus separado. Não é revenda recorrente."
         }
+      ],
+      "appendQuotes": [
+        {
+          "id": "leonida-scan:2026-11-28:buckingham-windsor-drop",
+          "value": [
+            7810,
+            7810
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
+        }
+      ],
+      "appendScans": [
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "advanced",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+        }
+      ],
+      "addRefs": [
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
       ]
     },
     "ascot-paragon": {
@@ -2459,8 +2605,45 @@
           ],
           "source": "https://www.gtabites.com/guides/gta-6-most-expensive-cars-to-sell",
           "note": "Primeira entrega da lista (RK); condição pode reduzir o preço; bônus separado. Não é revenda recorrente."
+        },
+        {
+          "buyer": "randy",
+          "value": [
+            6215,
+            6215
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "note": "Scan próprio com selo RK; cotação da encomenda, não pagamento efetivo nem revenda livre. GTA+ não confirmado."
         }
-      ]
+      ],
+      "appendQuotes": [
+        {
+          "id": "leonida-scan:2026-11-28:benefactor-dubsta",
+          "value": [
+            6215,
+            6215
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "randy",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; selo verde RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
+        }
+      ],
+      "appendScans": [
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "standard",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+        }
+      ],
+      "addRefs": [
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+      ],
+      "register": 20750
     },
     "invetero-coquette-d10": {
       "randy": true,
@@ -3057,6 +3240,36 @@
           "note": "Venda livre observada; não inclui bônus de encomenda."
         }
       ]
+    },
+    "pfister-astron": {
+      "appendQuotes": [
+        {
+          "id": "leonida-scan:2026-11-28:pfister-astron",
+          "value": [
+            4620,
+            4620
+          ],
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md",
+          "kind": "waink-scan",
+          "credit": "Leonida Map · scan próprio (PS5)",
+          "context": "Foto do WAiNK em gameplay própria; sem selo RK visível. GTA+ e condição do exemplar não confirmados; valor exibido, não pagamento efetivo.",
+          "checked": "2026-11-28"
+        }
+      ],
+      "appendScans": [
+        {
+          "label": "Scan próprio · 2026-11-28",
+          "tracker": "standard",
+          "entry": "cloner",
+          "cloner": true,
+          "alarm": true,
+          "source": "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+        }
+      ],
+      "addRefs": [
+        "https://github.com/marcosbittar11-maker/leonida-map/blob/main/docs/vehicle-scans-2026-11-28.md"
+      ],
+      "register": 15500
     }
   },
   "additions": [
