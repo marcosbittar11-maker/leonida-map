@@ -137,7 +137,8 @@ test('revenda separa scan observado, referência do modelo base e cotações de 
   await finderSearch(page).fill('purple drank');
   await card(page,'variant-progen-purple-drank-emerus').click();
   await expect(dialog(page)).toContainText('Revenda no modo livre');
-  await dialog(page).getByText('Scans de rua e fontes de preço').click();
+  await expect(dialog(page).getByText('Scans de rua e fontes de preço')).toHaveCount(0);
+  await dialog(page).getByText('Outras cotações (fora da faixa de revenda livre)').click();
   await expect(dialog(page)).toContainText('NiaDB');
   await expect(dialog(page).locator('a[href="https://meowdb.com/gta6/vehicles/progen-purple-drank-emerus"]').first()).toBeVisible();
   await dialog(page).getByRole('button',{name:'Fechar ficha'}).click();
@@ -149,8 +150,8 @@ test('revenda separa scan observado, referência do modelo base e cotações de 
   await expect(variant).toHaveCount(0);
   await catalog(page).getByLabel('Apenas com valor de revenda conhecido').uncheck();
   await variant.click();
-  await expect(dialog(page)).toContainText('Referência do modelo base');
-  await expect(dialog(page)).toContainText('Não é cotação confirmada desta variante');
+  await expect(dialog(page)).not.toContainText('Referência do modelo base');
+  await expect(dialog(page).getByText('Scans de rua e fontes de preço')).toHaveCount(0);
   await dialog(page).getByRole('button',{name:'Fechar ficha'}).click();
   await finderSearch(page).fill('comet s2');
   await card(page,'pfister-comet-s2').click();
