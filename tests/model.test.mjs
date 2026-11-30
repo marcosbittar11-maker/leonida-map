@@ -24,7 +24,7 @@ test('snapshot público mantém coordenadas, categorias e guias referenciáveis'
   assert.ok(catalog.stats.total>5000);
   assert.equal(new Set(data.map(p=>p.id)).size,data.length);
   const dups=Object.keys(duplicateAliases).filter(id=>catalog.points.some(p=>p.id===id)).length;
-  assert.equal(data.filter(p=>!['gameta','leonidalab','mystery'].includes(p.collection)&&Number.isFinite(p.x)&&Number.isFinite(p.y)).length,catalog.stats.positioned-dups);
+  assert.equal(data.filter(p=>!['gameta','leonidalab','mystery','dealership'].includes(p.collection)&&Number.isFinite(p.x)&&Number.isFinite(p.y)).length,catalog.stats.positioned-dups);
   assert.ok(data.every(p=>p.category && p.category.group));
   for(const [id,guide] of Object.entries(guides)) {
     assert.ok(byId.get(id)?.guide,id);

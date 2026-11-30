@@ -57,6 +57,6 @@ export function dealershipPoints(points) {
     const positioned=Number.isFinite(anchor?.x)&&Number.isFinite(anchor?.y);
     return {id:r.id,kind:'dealership',name:r.name,region:r.region,type:'Vehicle dealership',
       x:positioned?anchor.x:null,y:positioned?anchor.y:null,evidence:positioned?'community':'clue',
-      description:'',sources:r.refs};
+      description:'',collection:'dealership',sources:r.refs};
   });
 }
