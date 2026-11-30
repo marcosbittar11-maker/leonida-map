@@ -235,9 +235,9 @@ function renderPanel() {
   const pct=available.length?Math.round(completed.length/available.length*100):0;
   const scroll=$('panel-content').scrollTop;
   if (panel==='map') {
-    const mysteryOnly=filters.show.has('mystery')&&filters.show.size===1;
-    const showingList=mysteryOnly||filters.words.length || filters.status!=='all' || filters.repeat || filters.peace || filters.guides || filters.availability!=='all' || filters.equipment.size;
-    const list=mysteryOnly?candidates.filter(p=>p.kind==='mystery'):candidates;
+    const detailListKind=filters.show.size===1&&['mystery','dealership'].find(k=>filters.show.has(k));
+    const showingList=detailListKind||filters.words.length || filters.status!=='all' || filters.repeat || filters.peace || filters.guides || filters.availability!=='all' || filters.equipment.size;
+    const list=detailListKind?candidates.filter(p=>p.kind===detailListKind):candidates;
     const featured=['safe-070','L2453','liquor-store-002','standout-vehicle-101'].map(id=>lookup.get(id)).filter(p=>p && candidates.includes(p));
     $('panel-content').innerHTML=(showingList?
       '<div class="section-title"><h2>Resultados</h2><span>'+fmt.format(list.length)+'</span></div>'+listMarkup(list)

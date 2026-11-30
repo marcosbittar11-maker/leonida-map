@@ -49,6 +49,7 @@ export const categories = [
   c('tablet','Tablets','Itens e recursos','#92afff',{pending:'Sem pontos posicionados'}),
 
   c('vehicle','Veículos variantes','Veículos','#f72585'),
+  c('dealership','Concessionárias','Veículos','#e9b872',{symbol:'shop'}),
   c('workshop','Oficinas e preparação','Veículos','#72dcdf'),
   c('spray',"Pay 'n' Spray",'Veículos','#4cc9f0'),
   c('carservice','Outros serviços automotivos','Veículos','#5fa8d3'),

@@ -8,6 +8,7 @@ import safeCodes from './data/safe-codes.js';
 import gameta from './data/gameta.js';
 import clues from './data/clues.js';
 import { mysteryGuides, mysteryPoints } from './mysteries.js';
+import { dealershipGuides, dealershipPoints } from './dealerships.js';
 
 const lockNames = {safe:'Cofre', keypad:'Teclado', password:'Senha do computador'};
 const statusNames = {checked:'verificada (duas fontes ou teste)', reported:'relato de uma fonte'};
@@ -75,10 +76,10 @@ const shopItems = new Set(['safe','fence']);
 export function applyGuides(catalog) {
   const categories = categoryByKey;
   const original = [...catalog.points,...additionalVariants,...safeCodes.created,...gameta.created,...clues.created];
-  const points = [...original,...mysteryPoints(original)].filter(point => !duplicateAliases[point.id]).map(point => {
+  const points = [...original,...mysteryPoints(original),...dealershipPoints(original)].filter(point => !duplicateAliases[point.id]).map(point => {
     const kindKey = curatedKind(point);
     const rule = categoryRules[kindKey] || {};
-    const guide = mysteryGuides[point.id] || guides[point.id] || bankSummary(point);
+    const guide = dealershipGuides[point.id] || mysteryGuides[point.id] || guides[point.id] || bankSummary(point);
     const variant = isPersonalVariant(point);
     const excludedVehicle = point.kind==='vehicle' && !variant || /^vehicle-request-/.test(point.id);
     const notes = variantNotes[point.id];
@@ -128,6 +129,7 @@ export function applyGuides(catalog) {
       search:normalize([name, point.name, rename?.alias, region, category?.name, category?.group, point.type, series, gang?.gang,
         variant?'variante colecionável veículo carro':'', normalize(point.name).includes('fleeca')?'banco assalto':'',
         point.id==='L2453'?'armazém abandonado contrabando':'',
+        category?.key==='dealership' ? [guide?.fields?.['Marcas documentadas'],guide?.fields?.['Modelos documentados']].join(' ') : '',
         point.id==='safe-070'?'crabshack cofre armas caranguejo':''].join(' '))};
   });
   linkComplexes(points);
