@@ -1,0 +1,27 @@
+{
+  "checked": "2026-12-07",
+  "note": "Equivalências revisadas à mão entre registros do Open GTA 6 Map e pontos já publicados. O ID mais antigo fica; o novo vira alias. Duplicatas prováveis SEM evidência suficiente ficam só no relatório (audit/locations-delta-2026-12-07.json).",
+  "aliases": [
+    {"from":"gang-compound-003","to":"gang-operation-042","reason":"\"Gang Compound\" sem nome a 0,17 unidade da Watson Bay Safehouse (La Polilla Negra): mesmo complexo, mesma função."},
+    {"from":"car-dealership-001","to":"L702","reason":"Status Auto Imports: mesmo nome a 0,43 unidade do pino já curado em Concessionárias."},
+    {"from":"car-dealership-002","to":"dealer-ubermacht","reason":"Único showroom Übermacht documentado; fica no norte de Southside, a 4 unidades da Marlin Motors, como descrito na ficha sem pino. A ficha ganha a posição do registro."},
+    {"from":"garage-016","to":"safehouse-007","reason":"Del Rio Boulevard Garage: mesmo nome a 0,10 unidade."},
+    {"from":"landmark-058","to":"L2942","reason":"Farol: mesmo marco a 0,25 unidade (≈8 m)."},
+    {"from":"cocaine-flamingo-061","to":"hidden-package-029","reason":"Flamingo no canto da mesma casa, a 0,08 unidade (≈2,5 m)."},
+    {"from":"luxury-watch-041","to":"luxury-watch-005","reason":"Relógio ao lado do cofre na mesma sala, a 0,23 unidade; o registro novo dá o modelo (B&G Ark Royal Ashore), o mesmo citado pelo MapGenie para a Saber Shipping Facility."},
+    {"from":"underwater-004","to":"clue-wreck-ocio","reason":"Nuestra Señora del Ocio: a pista sem pino ganha a posição do registro de descoberta subaquática com o mesmo nome, a leste de Key Lento como na pista."},
+    {"from":"kitty-litter-lab-001","to":"clue-kitty-historia","reason":"Laboratório da história: trailer, primeiro laboratório enviado pelo Dook depois de Here, Kitty Kitty."},
+    {"from":"kitty-litter-lab-008","to":"clue-kitty-balsero-2","reason":"Balsero, garagem com teclado e código 1999 nas duas fontes."},
+    {"from":"kitty-litter-lab-006","to":"clue-kitty-balsero-3","reason":"Único laboratório em trailer de Balsero."},
+    {"from":"kitty-litter-lab-007","to":"clue-kitty-balsero-1","reason":"Por eliminação: único lockup restante em Balsero (os outros dois laboratórios de Balsero já correspondem às pistas 2 e 3)."},
+    {"from":"kitty-litter-lab-017","to":"clue-kitty-central-rockridge-1","reason":"Central Rockridge Lockup: mesma área e tipo (garagem)."},
+    {"from":"kitty-litter-lab-002","to":"clue-kitty-crosstown-1","reason":"Crosstown: apartamento no segundo andar com latas roxas na porta nas duas fontes."},
+    {"from":"kitty-litter-lab-016","to":"clue-kitty-crosstown-2","reason":"Crosstown: portão atrás do estúdio de tatuagem nas duas fontes."},
+    {"from":"kitty-litter-lab-020","to":"clue-kitty-crosstown-3","reason":"Por eliminação: lockup de Crosstown restante; a pista diz garagem no lado leste do prédio central."},
+    {"from":"kitty-litter-lab-009","to":"clue-kitty-decor-district-1","reason":"Único laboratório de Decor District."},
+    {"from":"kitty-litter-lab-010","to":"clue-kitty-little-cuba-1","reason":"Único laboratório de Little Cuba."},
+    {"from":"kitty-litter-lab-011","to":"clue-kitty-salton-1","reason":"Salton Condo: prédio de apartamentos com entrada pelos fundos nas duas fontes (o outro de Salton é lockup)."},
+    {"from":"kitty-litter-lab-013","to":"clue-kitty-tequesta-1","reason":"Único laboratório de Tequesta; andar de cima de prédio de apartamentos."},
+    {"from":"kitty-litter-lab-015","to":"clue-kitty-vice-dale-1","reason":"Vice-Dale Trailer: entrada pela janela nas duas fontes."}
+  ]
+}

@@ -45,6 +45,18 @@ export const reclassified = {
   'book-swap-010':'magazine'
 };
 
+// Tipos acrescentados pelo Open GTA 6 Map depois de 24/11/2026 que ganham categoria própria (antes caíam em
+// "Pontos de interesse especiais" ou numa categoria errada). Chave: tipo do snapshot, minúsculo. Revisado em 07/12/2026.
+// Parachuting: as 28 entradas são caixas de paraquedas ("Parachute (tower)"), não saltos BASE, como as 7 já reclassificadas.
+// Shipwreck: sítios de mergulho do Kenton. Os 5 galeões nomeados viram alias dos naufrágios do Gameta (scripts/reconcile.mjs);
+// os outros 2 (Bobcat Dive Site e Belpoint Strait) ficam em Tesouros, como os pinos treasure-001…005, e não inflam as descobertas subaquáticas.
+export const typeCategories = {
+  'yellow loot box':'lootbox', 'scoop container':'scoop', doubloon:'doubloon', 'kitty litter lab':'kitty', 'wyman car':'wyman',
+  'vice city portal':'mystery', 'clothing pickups':'outfit', 'clothing sportswear':'clothes', shipwreck:'treasure',
+  helipad:'transport', 'parking garage':'transport', 'car meet':'carmeet', 'armor spawn':'pickup', 'waink noflusher':'waink',
+  'car dealership':'dealership', 'hidden package':'package', parachuting:'parachute'
+};
+
 // Flamingos de cocaína. O snapshot os guarda como "Hidden package" na categoria Drogas, com o nome
 // "Cocaine Flamingo…". São 55 pinos, e alguns reúnem vários flamingos (dock: 3; "(2)"). Reclassificados em 24/11/2026.
 export const flamingoIds = ['hidden-package-019','hidden-package-020','hidden-package-024','hidden-package-032','hidden-package-034','hidden-package-035','hidden-package-029','hidden-package-036','hidden-package-041','hidden-package-042','hidden-package-044','hidden-package-050','hidden-package-051','hidden-package-054','hidden-package-057','hidden-package-055','hidden-package-062','hidden-package-063','hidden-package-060','hidden-package-065','hidden-package-069','hidden-package-070','hidden-package-068','hidden-package-071','hidden-package-073','hidden-package-074','hidden-package-081','hidden-package-084','hidden-package-092','hidden-package-094','hidden-package-096','hidden-package-100','hidden-package-102','hidden-package-103','hidden-package-108','hidden-package-110','hidden-package-111','hidden-package-113','hidden-package-114','hidden-package-120','hidden-package-121','hidden-package-125','hidden-package-133','hidden-package-137','hidden-package-142','hidden-package-143','hidden-package-135','hidden-package-149','hidden-package-150','hidden-package-155','hidden-package-156','hidden-package-157','hidden-package-162','hidden-package-163','hidden-package-164'];
@@ -107,6 +119,30 @@ const gangGroups = {
   'Outros criminosos':['gang-operation-025','gang-operation-041','gang-operation-038','gang-operation-026','gang-operation-028','gang-operation-029',
     'gang-operation-027','gang-operation-037','gang-operation-036','gang-operation-030','gang-operation-033','gang-operation-031','gang-operation-032']
 };
+// Subfiltros de gangue. `key` é estável: fica salvo na sessão e nas preferências; não renomeie. A ordem é a do menu do jogo.
+// Aliases normalizados ligam a grafia de outras fontes (campo "Gang:" do snapshot) à mesma chave. Revisado em 07/12/2026.
+export const gangList = [
+  {key:'kingfishers', name:'Kingfishers', aliases:['kingfisher']},
+  {key:'kolts', name:'Kolts & Associates', aliases:['kolts and associates','kolts associates','kolt associates','kolt and associates']},
+  {key:'m7', name:'M7', aliases:['m 7']},
+  {key:'polilla', name:'La Polilla Negra', aliases:['polilla negra']},
+  {key:'final-chapter', name:'Final Chapter', aliases:['final chapter mc']},
+  {key:'san4san', name:'San4San', aliases:['san 4 san','sound4sound']},
+  {key:'ptt', name:'PTT Youngin$', aliases:['ptt youngins','ptt youngin']},
+  {key:'guardia', name:'The Guardia Brothers', aliases:['guardia brothers']},
+  {key:'criminals', name:'Outros criminosos', aliases:['other criminals','criminals']},
+  {key:'drumboyz', name:'Drumboyz', aliases:['drum boyz']},
+  {key:'independent', name:'Independente', aliases:['independent']},
+  {key:'none', name:'Sem gangue publicada', aliases:[]}
+];
+const gangNorm = value => (value ?? '').toString().normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[$&]/g, s => s === '&' ? ' and ' : 's').replace(/[^a-z0-9]+/g, ' ').trim();
+const gangIndex = new Map(gangList.flatMap(g => [g.name, g.key, ...g.aliases].map(alias => [gangNorm(alias), g.key])));
+/** Chave estável da gangue. Nome desconhecido vira uma chave própria (sem atribuir a outra gangue); vazio vira "none". */
+export function gangKey(name) {
+  const key = gangNorm(name);
+  if (!key) return 'none';
+  return gangIndex.get(key) ?? gangIndex.get(key.replace(/^the /, '')) ?? 'gang-' + key.replace(/ /g, '-').slice(0, 40);
+}
 export const gangOperations = {};
 for (const [gang, ids] of Object.entries(gangGroups)) for (const id of ids) gangOperations[id] = {gang, checklist:true};
 gangOperations['gang-operation-039'] = {gang:'PTT Youngin$', checklist:false, edition:'ultimate',

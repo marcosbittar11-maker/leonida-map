@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { prepareCatalog } from '../scripts/normalize.mjs';
 import { guides } from '../src/guides.js';
-import { applyGuides, decodeProgress, mergeProgress, freshProgress, visible, matches, onMap, remaining, catalogAliases, availability, categoryCounts } from '../src/model.js';
+import { applyGuides, decodeProgress, mergeProgress, freshProgress, visible, matches, onMap, remaining, catalogAliases, availability, categoryCounts, absorbedAliases } from '../src/model.js';
 import { duplicateAliases } from '../src/curation.js';
 import { configurableKeys, requirementState } from '../src/requirements.js';
 import { groups, categories, categoryByKey, symbolKey, inkFor } from '../src/registry.js';
@@ -23,8 +23,8 @@ const kind=key=>data.filter(p=>p.kind===key);
 test('snapshot público mantém coordenadas, categorias e guias referenciáveis',()=>{
   assert.ok(catalog.stats.total>5000);
   assert.equal(new Set(data.map(p=>p.id)).size,data.length);
-  const dups=Object.keys(duplicateAliases).filter(id=>catalog.points.some(p=>p.id===id)).length;
-  assert.equal(data.filter(p=>!['gameta','leonidalab','mystery','dealership'].includes(p.collection)&&Number.isFinite(p.x)&&Number.isFinite(p.y)).length,catalog.stats.positioned-dups);
+  const dups=Object.keys(absorbedAliases).filter(id=>catalog.points.some(p=>p.id===id)).length;
+  assert.equal(data.filter(p=>!['gameta','leonidalab','mystery','dealership','clue'].includes(p.collection)&&Number.isFinite(p.x)&&Number.isFinite(p.y)).length,catalog.stats.positioned-dups);
   assert.ok(data.every(p=>p.category && p.category.group));
   for(const [id,guide] of Object.entries(guides)) {
     assert.ok(byId.get(id)?.guide,id);
@@ -124,7 +124,9 @@ test('complementação do MapGenie: Saber identificada, paraquedas e livro fora 
   assert.ok(byId.get('gang-operation-022').refs.includes('https://mapgenie.io/grand-theft-auto-6/maps/leonida'));
   const count=kind=>data.filter(p=>p.kind===kind).length;
   assert.equal(count('basejump'),25);
-  assert.equal(count('parachute'),7);
+  // 7 reclassificadas em 24/11 + 21 caixas "Parachuting" do snapshot 670dc19: nenhuma vira salto BASE.
+  assert.equal(count('parachute'),catalog.points.filter(p=>p.type==='Parachuting').length);
+  assert.ok(data.filter(p=>p.kind==='basejump').every(p=>p.type!=='Parachuting'));
   assert.equal(count('bookswap'),7);
   assert.equal(byId.get('book-swap-010').kind,'magazine');
 });
@@ -199,7 +201,9 @@ test('subtipos de lugar têm símbolo específico e divisão em categorias',()=>
   const sym=(kind,type)=>symbolKey({kind,type});
   assert.notEqual(sym('gas','Gas station'),sym('atm','ATM'));
   assert.equal(kind('gas').length,57);
-  assert.equal(kind('atm').length,160+gameta.created.filter(p=>p.id.startsWith('gameta-atm-')).length);
+  const atms=catalog.points.filter(p=>/^atm$/i.test(p.type)&&!absorbedAliases[p.id]).length;
+  assert.equal(kind('atm').length,atms+gameta.created.filter(p=>p.id.startsWith('gameta-atm-')).length);
+  assert.ok(kind('bank').every(p=>!/^atm$/i.test(p.type)),'ATM não entra como banco');
   assert.ok(kind('spray').length>=19&&kind('workshop').every(p=>!/pay 'n' spray/i.test(p.type)));
   assert.ok(kind('bar').length>=143);
   assert.equal(symbolKey({kind:'other',type:'Yellow loot box'}),'crate');
@@ -235,7 +239,7 @@ test('nenhum ponto novo duplica um ponto existente do mesmo tipo',()=>{
   const tag=p=>(p.type||'').toLowerCase();
   const types={'gameta-atm':p=>tag(p)==='atm',  'gameta-towatm':p=>p.kind==='towatm','gameta-ev':p=>tag(p)==='ev charger','gameta-bus':p=>tag(p)==='bus stop'};
   for(const [prefix,same] of Object.entries(types)) {
-    const existing=catalog.points.filter(p=>p.x!=null&&same(p));
+    const existing=catalog.points.filter(p=>p.x!=null&&same(p)&&!absorbedAliases[p.id]);
     for(const p of gameta.created.filter(q=>q.id.startsWith(prefix+'-'))) {
       const d=Math.min(...existing.map(q=>Math.hypot(p.x-q.x,p.y-q.y)));
       assert.ok(d>=0.5,p.id+' a '+d.toFixed(2)+' de um ponto existente');
@@ -258,19 +262,27 @@ test('Tesouros do Kenton: 41 itens em 7 locais, marcáveis individualmente',()=>
   assert.ok(categoryByKey.get('kenton').name.includes('Kenton'));
 });
 test('naufrágios aparecem como posição aproximada, sem se passar por exatos; pistas não têm pino',()=>{
-  const wrecks=kind('underwater').filter(p=>p.x!=null);
+  const wrecks=kind('underwater').filter(p=>p.collection==='gameta');
   assert.equal(wrecks.length,5);
   for(const p of wrecks) {
     assert.equal(p.evidence,'approximate');
     assert.equal(p.approx,true);
     assert.match(p.fields['Precisão da posição'],/Aproximada/);
   }
-  const ocio=byId.get('clue-wreck-ocio');
-  assert.equal(ocio.x,null);
-  assert.equal(onMap(ocio,{show:new Set(['underwater'])},freshProgress()),false);
+  // Pistas só ganham pino quando um registro real da fonte é associado (ID antigo preservado; nada de centro de bairro).
+  const ocio=byId.get('clue-wreck-ocio'), discovery=catalog.points.find(p=>p.id==='underwater-004');
+  assert.deepEqual([ocio.x,ocio.y],[discovery.x,discovery.y]);
+  assert.equal(byId.has('underwater-004'),false);
+  for(const p of data.filter(p=>p.collection==='clue')) {
+    if(p.x==null) { assert.equal(onMap(p,{show:new Set([p.kind])},freshProgress()),false); continue; }
+    const source=catalog.points.find(q=>q.id===p.absorbed?.[0]);
+    assert.ok(source,p.id+' sem registro de origem'); assert.deepEqual([p.x,p.y],[source.x,source.y]);
+    assert.match(p.fields['Precisão da posição'],/Posição do registro/);
+  }
   const kitty=kind('kitty');
-  assert.equal(kitty.length,13);
-  for(const p of kitty) { assert.equal(p.x,null); assert.match(p.fields['Precisão da posição'],/sem pino/i); }
+  assert.equal(kitty.length,20,'13 pistas da PowerPyx com posição + 7 laboratórios só no snapshot');
+  assert.equal(kitty.filter(p=>p.id.startsWith('clue-kitty-')).length,13);
+  assert.ok(kitty.every(p=>p.x!=null));
   assert.ok(clues.created.every(p=>p.sources.every(s=>s.startsWith("https://"))));
 });
 test('flamingos reclassificados preservam IDs, conclusões e favoritos',()=>{
@@ -280,7 +292,7 @@ test('flamingos reclassificados preservam IDs, conclusões e favoritos',()=>{
     assert.equal(byId.get(id)?.kind,'flamingo',id);
     assert.ok(catalog.points.some(p=>p.id===id),id+' veio do snapshot');
   }
-  assert.equal(kind('drug').length,71-55);
+  assert.equal(kind('drug').length,catalog.points.filter(p=>p.kind==='drug').length);
   const saved=decodeProgress({version:1,custom:[],favorites:[flamingoIds[0]],completed:{[flamingoIds[1]]:'2026-11-24T10:00:00.000Z'}},catalogAliases(catalog));
   assert.deepEqual(saved.favorites,[flamingoIds[0]]);
   assert.ok(saved.completed[flamingoIds[1]]);
@@ -293,7 +305,8 @@ test('IDs do snapshot continuam todos no catálogo consultável (nenhuma renumer
 
 test('mistérios mantêm IDs, âncoras e pistas sem coordenadas inventadas',()=>{
   const mysteries=kind('mystery');
-  assert.equal(mysteries.length,12);
+  assert.equal(mysteries.filter(p=>p.type!=='Vice City Portal').length,12);
+  assert.equal(mysteries.filter(p=>p.type==='Vice City Portal').length,14,'etapas do portal do snapshot 670dc19');
   for(const id of ['random-event-074','random-event-089','random-event-093','random-event-063','random-event-186']) {
     const p=byId.get(id), original=catalog.points.find(q=>q.id===id);
     assert.ok(original,id); assert.equal(p.kind,'mystery'); assert.equal(p.x,original.x); assert.equal(p.y,original.y); assert.ok(p.refs.length);

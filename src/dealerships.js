@@ -37,8 +37,9 @@ const records = [
    where:'Pátio de usados e receptador do Randy. Compra veículos do jogador; não vende carros no modo história. O pino de receptador original continua disponível.',
    refs:[sources.list,sources.showrooms]},
   {id:'dealer-ubermacht',name:'Übermacht Dealership',region:'Norte de Southside · Vice City',
-   brands:'Übermacht',models:'Cypher',where:'Showroom no norte de Southside, próximo às outras concessionárias. Consulte o mapa vinculado na fonte.',
-   refs:[sources.list,sources.wishlist,'https://gta6karte.de/en/?m=M379']},
+   brands:'Übermacht',models:'Cypher; Sentinel \'85 em exposição segundo o Open GTA 6 Map',where:'Showroom no prédio redondo de vidro, no norte de Southside, próximo às outras concessionárias.',
+   precision:'Posição do registro car-dealership-002 (Übermacht Showroom) do Open GTA 6 Map, revisão 670dc19 (07/12/2026). Associação pela marca e pela área; não aferida no jogo.',
+   refs:[sources.list,sources.wishlist,'https://gta6karte.de/en/?m=M379','https://github.com/fbritoferreira/gta6']},
   {id:'dealer-karin',name:'Vice City Karin',region:'Southside · Vice City',
    brands:'Karin',models:'Modelos específicos não confirmados',where:'Ao lado do viaduto da I-97; fachada vermelha e cinza e totem Karin. Consulte o mapa vinculado na fonte.',
    refs:['https://gtaculture.com/map?p=car-dealerships-vice-city-karin',sources.showrooms]}

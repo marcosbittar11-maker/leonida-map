@@ -1,0 +1,1421 @@
+{
+ "checked": "2026-12-07",
+ "revision": "670dc19f8178ce6590ea9966b48f90c1c239465e",
+ "stats": {
+  "automatic": 97,
+  "manual": 21,
+  "review": 50
+ },
+ "aliases": {
+  "bus-stop-277": "gameta-bus-19735-13285",
+  "bus-stop-278": "gameta-bus-18763-14337",
+  "bus-stop-279": "gameta-bus-19735-13304",
+  "bus-stop-280": "gameta-bus-15066-20510",
+  "bus-stop-281": "gameta-bus-15994-9977",
+  "bus-stop-282": "gameta-bus-13685-16666",
+  "bus-stop-284": "gameta-bus-17402-13022",
+  "bus-stop-285": "gameta-bus-18716-10824",
+  "bus-stop-286": "gameta-bus-14724-10363",
+  "bus-stop-287": "gameta-bus-16020-10040",
+  "car-dealership-001": "L702",
+  "car-dealership-002": "dealer-ubermacht",
+  "cocaine-flamingo-061": "hidden-package-029",
+  "ev-charger-091": "gameta-ev-13173-16935",
+  "ev-charger-092": "gameta-ev-19097-11859",
+  "ev-charger-093": "gameta-ev-13350-16753",
+  "ev-charger-094": "gameta-ev-13624-17353",
+  "ev-charger-095": "gameta-ev-16184-16470",
+  "ev-charger-096": "gameta-ev-17399-12578",
+  "ev-charger-097": "gameta-ev-13165-17149",
+  "ev-charger-098": "gameta-ev-18100-9854",
+  "ev-charger-099": "gameta-ev-13014-16961",
+  "ev-charger-100": "gameta-ev-19604-12253",
+  "ev-charger-101": "gameta-ev-17521-13012",
+  "ev-charger-102": "gameta-ev-18898-10885",
+  "ev-charger-103": "gameta-ev-17259-12847",
+  "ev-charger-104": "gameta-ev-14323-11879",
+  "ev-charger-105": "gameta-ev-17234-12799",
+  "ev-charger-106": "gameta-ev-17954-13415",
+  "ev-charger-107": "gameta-ev-13846-16916",
+  "ev-charger-108": "gameta-ev-18740-14659",
+  "ev-charger-109": "gameta-ev-18892-14576",
+  "ev-charger-110": "gameta-ev-15162-20624",
+  "ev-charger-111": "gameta-ev-17557-11112",
+  "ev-charger-112": "gameta-ev-13177-17207",
+  "ev-charger-114": "gameta-ev-19676-12393",
+  "ev-charger-115": "gameta-ev-17298-12631",
+  "ev-charger-116": "gameta-ev-13006-17100",
+  "ev-charger-117": "gameta-ev-18394-14463",
+  "ev-charger-118": "gameta-ev-15986-10021",
+  "ev-charger-119": "gameta-ev-19403-10961",
+  "ev-charger-120": "gameta-ev-17020-12894",
+  "ev-charger-121": "gameta-ev-13082-17012",
+  "ev-charger-122": "gameta-ev-18878-14300",
+  "ev-charger-123": "gameta-ev-20034-13046",
+  "ev-charger-124": "gameta-ev-17186-12743",
+  "ev-charger-125": "gameta-ev-20488-13630",
+  "ev-charger-126": "gameta-ev-13680-17022",
+  "gang-compound-003": "gang-operation-042",
+  "garage-016": "safehouse-007",
+  "kitty-litter-lab-001": "clue-kitty-historia",
+  "kitty-litter-lab-002": "clue-kitty-crosstown-1",
+  "kitty-litter-lab-006": "clue-kitty-balsero-3",
+  "kitty-litter-lab-007": "clue-kitty-balsero-1",
+  "kitty-litter-lab-008": "clue-kitty-balsero-2",
+  "kitty-litter-lab-009": "clue-kitty-decor-district-1",
+  "kitty-litter-lab-010": "clue-kitty-little-cuba-1",
+  "kitty-litter-lab-011": "clue-kitty-salton-1",
+  "kitty-litter-lab-013": "clue-kitty-tequesta-1",
+  "kitty-litter-lab-015": "clue-kitty-vice-dale-1",
+  "kitty-litter-lab-016": "clue-kitty-crosstown-2",
+  "kitty-litter-lab-017": "clue-kitty-central-rockridge-1",
+  "kitty-litter-lab-020": "clue-kitty-crosstown-3",
+  "landmark-058": "L2942",
+  "luxury-watch-041": "luxury-watch-005",
+  "safe-039": "leonidalab-sunrise-rv-park-dock",
+  "shipwreck-001": "gameta-wreck-etica-laxa",
+  "shipwreck-002": "gameta-wreck-noche",
+  "shipwreck-004": "gameta-wreck-cinco-torres",
+  "shipwreck-005": "gameta-wreck-lujuriosa",
+  "shipwreck-006": "gameta-wreck-santa-sierra",
+  "treasure-010": "gameta-kenton-2695",
+  "treasure-011": "gameta-kenton-2696",
+  "treasure-012": "gameta-kenton-2697",
+  "treasure-013": "gameta-kenton-2698",
+  "treasure-014": "gameta-kenton-2699",
+  "treasure-015": "gameta-kenton-2700",
+  "treasure-016": "gameta-kenton-2701",
+  "treasure-017": "gameta-kenton-2702",
+  "treasure-018": "gameta-kenton-2703",
+  "treasure-019": "gameta-kenton-2704",
+  "treasure-020": "gameta-kenton-2705",
+  "treasure-021": "gameta-kenton-2706",
+  "treasure-022": "gameta-kenton-2707",
+  "treasure-023": "gameta-kenton-2708",
+  "treasure-024": "gameta-kenton-2709",
+  "treasure-025": "gameta-kenton-2710",
+  "treasure-026": "gameta-kenton-2711",
+  "treasure-027": "gameta-kenton-2712",
+  "treasure-028": "gameta-kenton-2713",
+  "treasure-029": "gameta-kenton-2714",
+  "treasure-030": "gameta-kenton-2715",
+  "treasure-031": "gameta-kenton-2716",
+  "treasure-032": "gameta-kenton-2717",
+  "treasure-033": "gameta-kenton-2718",
+  "treasure-034": "gameta-kenton-2719",
+  "treasure-035": "gameta-kenton-2720",
+  "treasure-036": "gameta-kenton-2721",
+  "treasure-037": "gameta-kenton-2722",
+  "treasure-038": "gameta-kenton-2723",
+  "treasure-039": "gameta-kenton-2724",
+  "treasure-040": "gameta-kenton-2725",
+  "treasure-041": "gameta-kenton-2726",
+  "treasure-042": "gameta-kenton-2727",
+  "treasure-043": "gameta-kenton-2728",
+  "treasure-044": "gameta-kenton-2729",
+  "treasure-045": "gameta-kenton-2730",
+  "treasure-046": "gameta-kenton-2731",
+  "treasure-047": "gameta-kenton-2732",
+  "treasure-048": "gameta-kenton-2733",
+  "treasure-049": "gameta-kenton-2734",
+  "treasure-050": "gameta-kenton-2735",
+  "underwater-002": "gameta-wreck-cinco-torres",
+  "underwater-004": "clue-wreck-ocio",
+  "underwater-008": "gameta-wreck-santa-sierra",
+  "underwater-011": "gameta-wreck-noche",
+  "underwater-015": "gameta-wreck-lujuriosa",
+  "underwater-023": "gameta-wreck-etica-laxa"
+ },
+ "reasons": {
+  "bus-stop-277": "Mesmo tipo a 0,03 unidade do ponto gameta-bus-19735-13285 (gameta).",
+  "bus-stop-278": "Mesmo tipo a 0,03 unidade do ponto gameta-bus-18763-14337 (gameta).",
+  "bus-stop-279": "Mesmo tipo a 0,02 unidade do ponto gameta-bus-19735-13304 (gameta).",
+  "bus-stop-280": "Mesmo tipo a 0,02 unidade do ponto gameta-bus-15066-20510 (gameta).",
+  "bus-stop-281": "Mesmo tipo a 0,03 unidade do ponto gameta-bus-15994-9977 (gameta).",
+  "bus-stop-282": "Mesmo tipo a 0,04 unidade do ponto gameta-bus-13685-16666 (gameta).",
+  "bus-stop-284": "Mesmo tipo a 0,02 unidade do ponto gameta-bus-17402-13022 (gameta).",
+  "bus-stop-285": "Mesmo tipo a 0,03 unidade do ponto gameta-bus-18716-10824 (gameta).",
+  "bus-stop-286": "Mesmo tipo a 0,03 unidade do ponto gameta-bus-14724-10363 (gameta).",
+  "bus-stop-287": "Mesmo tipo a 0,01 unidade do ponto gameta-bus-16020-10040 (gameta).",
+  "car-dealership-001": "Status Auto Imports: mesmo nome a 0,43 unidade do pino já curado em Concessionárias.",
+  "car-dealership-002": "Único showroom Übermacht documentado; fica no norte de Southside, a 4 unidades da Marlin Motors, como descrito na ficha sem pino. A ficha ganha a posição do registro.",
+  "cocaine-flamingo-061": "Flamingo no canto da mesma casa, a 0,08 unidade (≈2,5 m).",
+  "ev-charger-091": "Mesmo tipo a 0,07 unidade do ponto gameta-ev-13173-16935 (gameta).",
+  "ev-charger-092": "Mesmo tipo a 0,01 unidade do ponto gameta-ev-19097-11859 (gameta).",
+  "ev-charger-093": "Mesmo tipo a 0,05 unidade do ponto gameta-ev-13350-16753 (gameta).",
+  "ev-charger-094": "Mesmo tipo a 0,06 unidade do ponto gameta-ev-13624-17353 (gameta).",
+  "ev-charger-095": "Mesmo tipo a 0,01 unidade do ponto gameta-ev-16184-16470 (gameta).",
+  "ev-charger-096": "Mesmo tipo a 0,01 unidade do ponto gameta-ev-17399-12578 (gameta).",
+  "ev-charger-097": "Mesmo tipo a 0,05 unidade do ponto gameta-ev-13165-17149 (gameta).",
+  "ev-charger-098": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-18100-9854 (gameta).",
+  "ev-charger-099": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-13014-16961 (gameta).",
+  "ev-charger-100": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-19604-12253 (gameta).",
+  "ev-charger-101": "Mesmo tipo a 0,02 unidade do ponto gameta-ev-17521-13012 (gameta).",
+  "ev-charger-102": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-18898-10885 (gameta).",
+  "ev-charger-103": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-17259-12847 (gameta).",
+  "ev-charger-104": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-14323-11879 (gameta).",
+  "ev-charger-105": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-17234-12799 (gameta).",
+  "ev-charger-106": "Mesmo tipo a 0,01 unidade do ponto gameta-ev-17954-13415 (gameta).",
+  "ev-charger-107": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-13846-16916 (gameta).",
+  "ev-charger-108": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-18740-14659 (gameta).",
+  "ev-charger-109": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-18892-14576 (gameta).",
+  "ev-charger-110": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-15162-20624 (gameta).",
+  "ev-charger-111": "Mesmo tipo a 0,06 unidade do ponto gameta-ev-17557-11112 (gameta).",
+  "ev-charger-112": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-13177-17207 (gameta).",
+  "ev-charger-114": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-19676-12393 (gameta).",
+  "ev-charger-115": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-17298-12631 (gameta).",
+  "ev-charger-116": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-13006-17100 (gameta).",
+  "ev-charger-117": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-18394-14463 (gameta).",
+  "ev-charger-118": "Mesmo tipo a 0,05 unidade do ponto gameta-ev-15986-10021 (gameta).",
+  "ev-charger-119": "Mesmo tipo a 0,21 unidade do ponto gameta-ev-19403-10961 (gameta).",
+  "ev-charger-120": "Mesmo tipo a 0,02 unidade do ponto gameta-ev-17020-12894 (gameta).",
+  "ev-charger-121": "Mesmo tipo a 0,03 unidade do ponto gameta-ev-13082-17012 (gameta).",
+  "ev-charger-122": "Mesmo tipo a 0,02 unidade do ponto gameta-ev-18878-14300 (gameta).",
+  "ev-charger-123": "Mesmo tipo a 0,02 unidade do ponto gameta-ev-20034-13046 (gameta).",
+  "ev-charger-124": "Mesmo tipo a 0,04 unidade do ponto gameta-ev-17186-12743 (gameta).",
+  "ev-charger-125": "Mesmo tipo a 0,02 unidade do ponto gameta-ev-20488-13630 (gameta).",
+  "ev-charger-126": "Mesmo tipo a 0,07 unidade do ponto gameta-ev-13680-17022 (gameta).",
+  "gang-compound-003": "\"Gang Compound\" sem nome a 0,17 unidade da Watson Bay Safehouse (La Polilla Negra): mesmo complexo, mesma função.",
+  "garage-016": "Del Rio Boulevard Garage: mesmo nome a 0,10 unidade.",
+  "kitty-litter-lab-001": "Laboratório da história: trailer, primeiro laboratório enviado pelo Dook depois de Here, Kitty Kitty.",
+  "kitty-litter-lab-002": "Crosstown: apartamento no segundo andar com latas roxas na porta nas duas fontes.",
+  "kitty-litter-lab-006": "Único laboratório em trailer de Balsero.",
+  "kitty-litter-lab-007": "Por eliminação: único lockup restante em Balsero (os outros dois laboratórios de Balsero já correspondem às pistas 2 e 3).",
+  "kitty-litter-lab-008": "Balsero, garagem com teclado e código 1999 nas duas fontes.",
+  "kitty-litter-lab-009": "Único laboratório de Decor District.",
+  "kitty-litter-lab-010": "Único laboratório de Little Cuba.",
+  "kitty-litter-lab-011": "Salton Condo: prédio de apartamentos com entrada pelos fundos nas duas fontes (o outro de Salton é lockup).",
+  "kitty-litter-lab-013": "Único laboratório de Tequesta; andar de cima de prédio de apartamentos.",
+  "kitty-litter-lab-015": "Vice-Dale Trailer: entrada pela janela nas duas fontes.",
+  "kitty-litter-lab-016": "Crosstown: portão atrás do estúdio de tatuagem nas duas fontes.",
+  "kitty-litter-lab-017": "Central Rockridge Lockup: mesma área e tipo (garagem).",
+  "kitty-litter-lab-020": "Por eliminação: lockup de Crosstown restante; a pista diz garagem no lado leste do prédio central.",
+  "landmark-058": "Farol: mesmo marco a 0,25 unidade (≈8 m).",
+  "luxury-watch-041": "Relógio ao lado do cofre na mesma sala, a 0,23 unidade; o registro novo dá o modelo (B&G Ark Royal Ashore), o mesmo citado pelo MapGenie para a Saber Shipping Facility.",
+  "safe-039": "Mesmo tipo a 0,25 unidade do ponto leonidalab-sunrise-rv-park-dock (leonidalab).",
+  "shipwreck-001": "Mesmo nome e tipo a 0,65 unidade do ponto gameta-wreck-etica-laxa (gameta).",
+  "shipwreck-002": "Mesmo nome e tipo a 0,37 unidade do ponto gameta-wreck-noche (gameta).",
+  "shipwreck-004": "Mesmo nome e tipo a 0,15 unidade do ponto gameta-wreck-cinco-torres (gameta).",
+  "shipwreck-005": "Mesmo nome e tipo a 0,76 unidade do ponto gameta-wreck-lujuriosa (gameta).",
+  "shipwreck-006": "Mesmo nome e tipo a 0,63 unidade do ponto gameta-wreck-santa-sierra (gameta).",
+  "treasure-010": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2695 (gameta).",
+  "treasure-011": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2696 (gameta).",
+  "treasure-012": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2697 (gameta).",
+  "treasure-013": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2698 (gameta).",
+  "treasure-014": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2699 (gameta).",
+  "treasure-015": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2700 (gameta).",
+  "treasure-016": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2701 (gameta).",
+  "treasure-017": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2702 (gameta).",
+  "treasure-018": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2703 (gameta).",
+  "treasure-019": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2704 (gameta).",
+  "treasure-020": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2705 (gameta).",
+  "treasure-021": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2706 (gameta).",
+  "treasure-022": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2707 (gameta).",
+  "treasure-023": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2708 (gameta).",
+  "treasure-024": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2709 (gameta).",
+  "treasure-025": "Mesmo nome e tipo a 0,04 unidade do ponto gameta-kenton-2710 (gameta).",
+  "treasure-026": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2711 (gameta).",
+  "treasure-027": "Mesmo nome e tipo a 0,05 unidade do ponto gameta-kenton-2712 (gameta).",
+  "treasure-028": "Mesmo nome e tipo a 0,05 unidade do ponto gameta-kenton-2713 (gameta).",
+  "treasure-029": "Mesmo nome e tipo a 0,05 unidade do ponto gameta-kenton-2714 (gameta).",
+  "treasure-030": "Mesmo nome e tipo a 0,05 unidade do ponto gameta-kenton-2715 (gameta).",
+  "treasure-031": "Mesmo nome e tipo a 0,05 unidade do ponto gameta-kenton-2716 (gameta).",
+  "treasure-032": "Mesmo nome e tipo a 0,05 unidade do ponto gameta-kenton-2717 (gameta).",
+  "treasure-033": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2718 (gameta).",
+  "treasure-034": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2719 (gameta).",
+  "treasure-035": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2720 (gameta).",
+  "treasure-036": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2721 (gameta).",
+  "treasure-037": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2722 (gameta).",
+  "treasure-038": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2723 (gameta).",
+  "treasure-039": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2724 (gameta).",
+  "treasure-040": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2725 (gameta).",
+  "treasure-041": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2726 (gameta).",
+  "treasure-042": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2727 (gameta).",
+  "treasure-043": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2728 (gameta).",
+  "treasure-044": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2729 (gameta).",
+  "treasure-045": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2730 (gameta).",
+  "treasure-046": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2731 (gameta).",
+  "treasure-047": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2732 (gameta).",
+  "treasure-048": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2733 (gameta).",
+  "treasure-049": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2734 (gameta).",
+  "treasure-050": "Mesmo nome e tipo a 0,03 unidade do ponto gameta-kenton-2735 (gameta).",
+  "underwater-002": "Mesmo nome e tipo a 0,40 unidade do ponto gameta-wreck-cinco-torres (gameta).",
+  "underwater-004": "Nuestra Señora del Ocio: a pista sem pino ganha a posição do registro de descoberta subaquática com o mesmo nome, a leste de Key Lento como na pista.",
+  "underwater-008": "Mesmo nome e tipo a 0,97 unidade do ponto gameta-wreck-santa-sierra (gameta).",
+  "underwater-011": "Mesmo nome e tipo a 0,12 unidade do ponto gameta-wreck-noche (gameta).",
+  "underwater-015": "Mesmo nome e tipo a 0,36 unidade do ponto gameta-wreck-lujuriosa (gameta).",
+  "underwater-023": "Mesmo nome e tipo a 0,35 unidade do ponto gameta-wreck-etica-laxa (gameta)."
+ },
+ "automatic": [
+  {
+   "from": "treasure-042",
+   "to": "gameta-kenton-2727",
+   "distance": 0.029,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-050",
+   "to": "gameta-kenton-2735",
+   "distance": 0.029,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-045",
+   "to": "gameta-kenton-2730",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-048",
+   "to": "gameta-kenton-2733",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-039",
+   "to": "gameta-kenton-2724",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-040",
+   "to": "gameta-kenton-2725",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-047",
+   "to": "gameta-kenton-2732",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-043",
+   "to": "gameta-kenton-2728",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-046",
+   "to": "gameta-kenton-2731",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-044",
+   "to": "gameta-kenton-2729",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-036",
+   "to": "gameta-kenton-2721",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-049",
+   "to": "gameta-kenton-2734",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-035",
+   "to": "gameta-kenton-2720",
+   "distance": 0.03,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-041",
+   "to": "gameta-kenton-2726",
+   "distance": 0.031,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-038",
+   "to": "gameta-kenton-2723",
+   "distance": 0.031,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-034",
+   "to": "gameta-kenton-2719",
+   "distance": 0.031,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-037",
+   "to": "gameta-kenton-2722",
+   "distance": 0.031,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-033",
+   "to": "gameta-kenton-2718",
+   "distance": 0.031,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-023",
+   "to": "gameta-kenton-2708",
+   "distance": 0.035,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-024",
+   "to": "gameta-kenton-2709",
+   "distance": 0.035,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-026",
+   "to": "gameta-kenton-2711",
+   "distance": 0.035,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-021",
+   "to": "gameta-kenton-2706",
+   "distance": 0.035,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-025",
+   "to": "gameta-kenton-2710",
+   "distance": 0.035,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-022",
+   "to": "gameta-kenton-2707",
+   "distance": 0.036,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-018",
+   "to": "gameta-kenton-2703",
+   "distance": 0.039,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-015",
+   "to": "gameta-kenton-2700",
+   "distance": 0.04,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-020",
+   "to": "gameta-kenton-2705",
+   "distance": 0.041,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-019",
+   "to": "gameta-kenton-2704",
+   "distance": 0.041,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-016",
+   "to": "gameta-kenton-2701",
+   "distance": 0.041,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-017",
+   "to": "gameta-kenton-2702",
+   "distance": 0.041,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-010",
+   "to": "gameta-kenton-2695",
+   "distance": 0.042,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-011",
+   "to": "gameta-kenton-2696",
+   "distance": 0.042,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-014",
+   "to": "gameta-kenton-2699",
+   "distance": 0.042,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-012",
+   "to": "gameta-kenton-2697",
+   "distance": 0.042,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-013",
+   "to": "gameta-kenton-2698",
+   "distance": 0.043,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-028",
+   "to": "gameta-kenton-2713",
+   "distance": 0.047,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-030",
+   "to": "gameta-kenton-2715",
+   "distance": 0.048,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-031",
+   "to": "gameta-kenton-2716",
+   "distance": 0.048,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-029",
+   "to": "gameta-kenton-2714",
+   "distance": 0.048,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-027",
+   "to": "gameta-kenton-2712",
+   "distance": 0.049,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "treasure-032",
+   "to": "gameta-kenton-2717",
+   "distance": 0.049,
+   "rule": "gameta-kenton"
+  },
+  {
+   "from": "underwater-011",
+   "to": "gameta-wreck-noche",
+   "distance": 0.122,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "shipwreck-004",
+   "to": "gameta-wreck-cinco-torres",
+   "distance": 0.153,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "underwater-023",
+   "to": "gameta-wreck-etica-laxa",
+   "distance": 0.347,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "underwater-015",
+   "to": "gameta-wreck-lujuriosa",
+   "distance": 0.363,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "shipwreck-002",
+   "to": "gameta-wreck-noche",
+   "distance": 0.367,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "underwater-002",
+   "to": "gameta-wreck-cinco-torres",
+   "distance": 0.399,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "shipwreck-006",
+   "to": "gameta-wreck-santa-sierra",
+   "distance": 0.632,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "shipwreck-001",
+   "to": "gameta-wreck-etica-laxa",
+   "distance": 0.653,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "shipwreck-005",
+   "to": "gameta-wreck-lujuriosa",
+   "distance": 0.764,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "underwater-008",
+   "to": "gameta-wreck-santa-sierra",
+   "distance": 0.965,
+   "rule": "gameta-wreck"
+  },
+  {
+   "from": "ev-charger-095",
+   "to": "gameta-ev-16184-16470",
+   "distance": 0.011,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-096",
+   "to": "gameta-ev-17399-12578",
+   "distance": 0.012,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-092",
+   "to": "gameta-ev-19097-11859",
+   "distance": 0.014,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-106",
+   "to": "gameta-ev-17954-13415",
+   "distance": 0.014,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-123",
+   "to": "gameta-ev-20034-13046",
+   "distance": 0.019,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-120",
+   "to": "gameta-ev-17020-12894",
+   "distance": 0.022,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-125",
+   "to": "gameta-ev-20488-13630",
+   "distance": 0.023,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-122",
+   "to": "gameta-ev-18878-14300",
+   "distance": 0.024,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-101",
+   "to": "gameta-ev-17521-13012",
+   "distance": 0.025,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-110",
+   "to": "gameta-ev-15162-20624",
+   "distance": 0.025,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-102",
+   "to": "gameta-ev-18898-10885",
+   "distance": 0.027,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-108",
+   "to": "gameta-ev-18740-14659",
+   "distance": 0.028,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-112",
+   "to": "gameta-ev-13177-17207",
+   "distance": 0.031,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-117",
+   "to": "gameta-ev-18394-14463",
+   "distance": 0.034,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-103",
+   "to": "gameta-ev-17259-12847",
+   "distance": 0.034,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-116",
+   "to": "gameta-ev-13006-17100",
+   "distance": 0.035,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-114",
+   "to": "gameta-ev-19676-12393",
+   "distance": 0.035,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-121",
+   "to": "gameta-ev-13082-17012",
+   "distance": 0.035,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-107",
+   "to": "gameta-ev-13846-16916",
+   "distance": 0.035,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-115",
+   "to": "gameta-ev-17298-12631",
+   "distance": 0.035,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-099",
+   "to": "gameta-ev-13014-16961",
+   "distance": 0.036,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-105",
+   "to": "gameta-ev-17234-12799",
+   "distance": 0.036,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-098",
+   "to": "gameta-ev-18100-9854",
+   "distance": 0.037,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-100",
+   "to": "gameta-ev-19604-12253",
+   "distance": 0.037,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-109",
+   "to": "gameta-ev-18892-14576",
+   "distance": 0.038,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-124",
+   "to": "gameta-ev-17186-12743",
+   "distance": 0.038,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-104",
+   "to": "gameta-ev-14323-11879",
+   "distance": 0.041,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-093",
+   "to": "gameta-ev-13350-16753",
+   "distance": 0.047,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-097",
+   "to": "gameta-ev-13165-17149",
+   "distance": 0.049,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-118",
+   "to": "gameta-ev-15986-10021",
+   "distance": 0.054,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-111",
+   "to": "gameta-ev-17557-11112",
+   "distance": 0.063,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-094",
+   "to": "gameta-ev-13624-17353",
+   "distance": 0.063,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-126",
+   "to": "gameta-ev-13680-17022",
+   "distance": 0.066,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-091",
+   "to": "gameta-ev-13173-16935",
+   "distance": 0.067,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "ev-charger-119",
+   "to": "gameta-ev-19403-10961",
+   "distance": 0.21,
+   "rule": "gameta-ev"
+  },
+  {
+   "from": "bus-stop-287",
+   "to": "gameta-bus-16020-10040",
+   "distance": 0.013,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-280",
+   "to": "gameta-bus-15066-20510",
+   "distance": 0.019,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-284",
+   "to": "gameta-bus-17402-13022",
+   "distance": 0.024,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-279",
+   "to": "gameta-bus-19735-13304",
+   "distance": 0.025,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-277",
+   "to": "gameta-bus-19735-13285",
+   "distance": 0.025,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-286",
+   "to": "gameta-bus-14724-10363",
+   "distance": 0.026,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-278",
+   "to": "gameta-bus-18763-14337",
+   "distance": 0.028,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-281",
+   "to": "gameta-bus-15994-9977",
+   "distance": 0.032,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-285",
+   "to": "gameta-bus-18716-10824",
+   "distance": 0.033,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "bus-stop-282",
+   "to": "gameta-bus-13685-16666",
+   "distance": 0.04,
+   "rule": "gameta-bus"
+  },
+  {
+   "from": "safe-039",
+   "to": "leonidalab-sunrise-rv-park-dock",
+   "distance": 0.252,
+   "rule": "leonidalab"
+  }
+ ],
+ "manual": [
+  {
+   "from": "gang-compound-003",
+   "to": "gang-operation-042"
+  },
+  {
+   "from": "car-dealership-001",
+   "to": "L702"
+  },
+  {
+   "from": "car-dealership-002",
+   "to": "dealer-ubermacht"
+  },
+  {
+   "from": "garage-016",
+   "to": "safehouse-007"
+  },
+  {
+   "from": "landmark-058",
+   "to": "L2942"
+  },
+  {
+   "from": "cocaine-flamingo-061",
+   "to": "hidden-package-029"
+  },
+  {
+   "from": "luxury-watch-041",
+   "to": "luxury-watch-005"
+  },
+  {
+   "from": "underwater-004",
+   "to": "clue-wreck-ocio"
+  },
+  {
+   "from": "kitty-litter-lab-001",
+   "to": "clue-kitty-historia"
+  },
+  {
+   "from": "kitty-litter-lab-008",
+   "to": "clue-kitty-balsero-2"
+  },
+  {
+   "from": "kitty-litter-lab-006",
+   "to": "clue-kitty-balsero-3"
+  },
+  {
+   "from": "kitty-litter-lab-007",
+   "to": "clue-kitty-balsero-1"
+  },
+  {
+   "from": "kitty-litter-lab-017",
+   "to": "clue-kitty-central-rockridge-1"
+  },
+  {
+   "from": "kitty-litter-lab-002",
+   "to": "clue-kitty-crosstown-1"
+  },
+  {
+   "from": "kitty-litter-lab-016",
+   "to": "clue-kitty-crosstown-2"
+  },
+  {
+   "from": "kitty-litter-lab-020",
+   "to": "clue-kitty-crosstown-3"
+  },
+  {
+   "from": "kitty-litter-lab-009",
+   "to": "clue-kitty-decor-district-1"
+  },
+  {
+   "from": "kitty-litter-lab-010",
+   "to": "clue-kitty-little-cuba-1"
+  },
+  {
+   "from": "kitty-litter-lab-011",
+   "to": "clue-kitty-salton-1"
+  },
+  {
+   "from": "kitty-litter-lab-013",
+   "to": "clue-kitty-tequesta-1"
+  },
+  {
+   "from": "kitty-litter-lab-015",
+   "to": "clue-kitty-vice-dale-1"
+  }
+ ],
+ "review": [
+  {
+   "a": "bar-053",
+   "b": "bar-060",
+   "kind": "bar",
+   "names": [
+    "The Banana Hole Main Bar",
+    "The Banana Hole"
+   ],
+   "distance": 0.283
+  },
+  {
+   "a": "L1362",
+   "b": "landmark-024",
+   "kind": "building",
+   "names": [
+    "Lighthouse",
+    "Catalan Key Lighthouse"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L208",
+   "b": "landmark-012",
+   "kind": "building",
+   "names": [
+    "Megamundo",
+    "Megamundo Building"
+   ],
+   "distance": 0.224
+  },
+  {
+   "a": "L1017",
+   "b": "L1018",
+   "kind": "building",
+   "names": [
+    "Yellow House",
+    "Mandy's House"
+   ],
+   "distance": 0.447
+  },
+  {
+   "a": "L1383",
+   "b": "landmark-039",
+   "kind": "building",
+   "names": [
+    "Gellhorn Roadhouse",
+    "Gellhorn Roadhouse Sign"
+   ],
+   "distance": 0.5
+  },
+  {
+   "a": "card-americas-next-top-hooker-011",
+   "b": "card-americas-next-top-hooker-036",
+   "kind": "card",
+   "names": [
+    "Chastity",
+    "America's Next Top Hooker card: Chastity (Standard)"
+   ],
+   "distance": 0.159
+  },
+  {
+   "a": "card-legends-of-ratface-011",
+   "b": "card-legends-of-ratface-019",
+   "kind": "card",
+   "names": [
+    "Legends of Ratface card: Wokester",
+    "Legends of Ratface card: Wokester (Purple)"
+   ],
+   "distance": 0.252
+  },
+  {
+   "a": "card-vice-city-narcos-001",
+   "b": "card-vice-city-narcos-029",
+   "kind": "card",
+   "names": [
+    "Vice City Narcos card: Bryson Powers",
+    "Vice City Narcos card: Bryson Powers (Standard)"
+   ],
+   "distance": 0.326
+  },
+  {
+   "a": "card-americas-next-top-hooker-009",
+   "b": "card-americas-next-top-hooker-024",
+   "kind": "card",
+   "names": [
+    "America's Next Top Hooker card: Kalvyn (Standard)",
+    "America's Next Top Hooker card: Kalvyn (Underdog)"
+   ],
+   "distance": 0.376
+  },
+  {
+   "a": "card-los-santos-corkers-033",
+   "b": "collectible-card-092",
+   "kind": "card",
+   "names": [
+    "Los Santos Corkers card: Victor Maravilla (Standard)",
+    "Los Santos Corkers card: Victor Maravilla"
+   ],
+   "distance": 0.398
+  },
+  {
+   "a": "L96",
+   "b": "hospital-001",
+   "kind": "civic",
+   "names": [
+    "Hospital",
+    "Vice Beach Hospital"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1954",
+   "b": "police-station-004",
+   "kind": "civic",
+   "names": [
+    "Police station",
+    "Tequesta Police Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L290",
+   "b": "police-station-003",
+   "kind": "civic",
+   "names": [
+    "Police station",
+    "Port Gellhorn Police Station"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L1587",
+   "b": "hospital-002",
+   "kind": "civic",
+   "names": [
+    "Hospital",
+    "Southside Hospital"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L2718",
+   "b": "L2719",
+   "kind": "civic",
+   "names": [
+    "Prison Building",
+    "Prison Building"
+   ],
+   "distance": 0.412
+  },
+  {
+   "a": "L2719",
+   "b": "L2720",
+   "kind": "civic",
+   "names": [
+    "Prison Building",
+    "Prison Building"
+   ],
+   "distance": 0.412
+  },
+  {
+   "a": "L2717",
+   "b": "L2720",
+   "kind": "civic",
+   "names": [
+    "Prison Building",
+    "Prison Building"
+   ],
+   "distance": 0.5
+  },
+  {
+   "a": "treasure-052",
+   "b": "treasure-054",
+   "kind": "doubloon",
+   "names": [
+    "Gold Doubloon (Nuestra Señora del Ocio)",
+    "Gold Doubloon (Nuestra Señora del Ocio) #3"
+   ],
+   "distance": 0.133
+  },
+  {
+   "a": "treasure-051",
+   "b": "treasure-052",
+   "kind": "doubloon",
+   "names": [
+    "Gold Doubloons (Nuestra Señora del Ocio)",
+    "Gold Doubloon (Nuestra Señora del Ocio)"
+   ],
+   "distance": 0.407
+  },
+  {
+   "a": "random-event-315",
+   "b": "random-event-632",
+   "kind": "event",
+   "names": [
+    "Scarlet Sun",
+    "Scarlet Sun (Sunshine Aura Reader)"
+   ],
+   "distance": 0.313
+  },
+  {
+   "a": "L2440",
+   "b": "cafe-takeout-003",
+   "kind": "food",
+   "names": [
+    "Food",
+    "Reggie's Family Soul Food"
+   ],
+   "distance": 0.2
+  },
+  {
+   "a": "safe-020",
+   "b": "safe-021",
+   "kind": "safe",
+   "names": [
+    "Armory Safe - Vespucci Mansion",
+    "Armory Safe 2 - Vespucci Mansion"
+   ],
+   "distance": 0.2
+  },
+  {
+   "a": "L120",
+   "b": "marina-003",
+   "kind": "transport",
+   "names": [
+    "Vice Beach Marina",
+    "Vice Beach Marina (Ocean Beach)"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L333",
+   "b": "marina-005",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Key Lento Marina"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L567",
+   "b": "marina-006",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Shoreline Marina"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1391",
+   "b": "public-transport-011",
+   "kind": "transport",
+   "names": [
+    "Airfield",
+    "Ambrosia Airfield"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1542",
+   "b": "public-transport-012",
+   "kind": "transport",
+   "names": [
+    "Airfield",
+    "Kelly County Airfield"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1554",
+   "b": "public-transport-013",
+   "kind": "transport",
+   "names": [
+    "Airfield",
+    "Port Gellhorn Airfield"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1560",
+   "b": "public-transport-014",
+   "kind": "transport",
+   "names": [
+    "Airfield",
+    "Lummox County Airfield"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1565",
+   "b": "public-transport-017",
+   "kind": "transport",
+   "names": [
+    "Airfield",
+    "Leonard County Airfield"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1568",
+   "b": "public-transport-019",
+   "kind": "transport",
+   "names": [
+    "Airfield",
+    "Mariana County Airfield"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1878",
+   "b": "public-transport-020",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Capri Train Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1915",
+   "b": "public-transport-021",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Waning Sands Train Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L2028",
+   "b": "public-transport-024",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Belville Train Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L2029",
+   "b": "public-transport-025",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Vice-Dale County Train Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L2104",
+   "b": "public-transport-026",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Lummox County Train Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L2884",
+   "b": "marina-010",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Goose Key Marina"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L2995",
+   "b": "marina-011",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Vice Beach Marina"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L3149",
+   "b": "public-transport-032",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Draper Island Train Station"
+   ],
+   "distance": 0
+  },
+  {
+   "a": "L1149",
+   "b": "marina-007",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Bayside Marina"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L1782",
+   "b": "marina-008",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Buckskin Marina"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L1917",
+   "b": "public-transport-023",
+   "kind": "transport",
+   "names": [
+    "Train Station",
+    "Redhill Train Station"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L2525",
+   "b": "marina-009",
+   "kind": "transport",
+   "names": [
+    "Marina",
+    "Peacock Bay Marina"
+   ],
+   "distance": 0.1
+  },
+  {
+   "a": "L1279",
+   "b": "public-transport-010",
+   "kind": "transport",
+   "names": [
+    "Metro station",
+    "Downtown Metro Station (North)"
+   ],
+   "distance": 0.2
+  },
+  {
+   "a": "L1274",
+   "b": "public-transport-009",
+   "kind": "transport",
+   "names": [
+    "Metromover station",
+    "Vice City International Airport Metromover Station"
+   ],
+   "distance": 0.316
+  },
+  {
+   "a": "bus-stop-177",
+   "b": "bus-stop-180",
+   "kind": "transport",
+   "names": [
+    "NW 20th St - B",
+    "NW 20th St - A"
+   ],
+   "distance": 0.412
+  },
+  {
+   "a": "standout-vehicle-001",
+   "b": "vehicle-spawn-023",
+   "kind": "vehicle",
+   "names": [
+    "Declasse Martha's Vamos",
+    "Martha's Declasse"
+   ],
+   "distance": 0.139
+  },
+  {
+   "a": "standout-vehicle-038",
+   "b": "vehicle-spawn-082",
+   "kind": "vehicle",
+   "names": [
+    "Ocelot Bloodless Jugular",
+    "Ocelot Jugular"
+   ],
+   "distance": 0.144
+  },
+  {
+   "a": "standout-vehicle-075",
+   "b": "vehicle-spawn-266",
+   "kind": "vehicle",
+   "names": [
+    "LCC Midnight Sun Avarus",
+    "LCC Avarus"
+   ],
+   "distance": 0.215
+  },
+  {
+   "a": "unique-weapon-077",
+   "b": "weapon-spawn-066",
+   "kind": "weapon",
+   "names": [
+    "Deadringer 1922",
+    "Money Bag & Deadringer 1922 Pistols"
+   ],
+   "distance": 0.406
+  }
+ ]
+}

@@ -25,7 +25,7 @@ export const categories = [
   c('store','Lojas assaltáveis (Stick Ups)','Operações','#8ecae6'),
   c('towatm','Caixas eletrônicos rebocáveis','Operações','#2ec4b6'),
   c('fence','Receptadores','Operações','#9a8c98'),
-  c('kitty','Laboratórios de Kitty Litter','Operações','#e56b9f',{pending:'Só pistas por área, sem pino', cluesOnly:true}),
+  c('kitty','Laboratórios de Kitty Litter','Operações','#e56b9f'),
 
   c('card','Cartas colecionáveis','Colecionáveis','#ffd166'),
   c('flamingo','Flamingos de cocaína','Colecionáveis','#ff6fae'),
@@ -38,14 +38,20 @@ export const categories = [
   c('bottle','Mensagens na garrafa','Colecionáveis','#48cae4'),
   c('bookswap','Troca de livros','Colecionáveis','#9d4edd'),
   c('kenton','Tesouros do Kenton','Colecionáveis','#f4a261'),
+  c('doubloon','Dobrões','Colecionáveis','#ffbe0b'),
+  c('wyman','Peças de carros do Wyman','Colecionáveis','#a68a64'),
 
   c('weapon','Armas especiais','Itens e recursos','#8d99ae'),
-  c('pickup','Armas no chão','Itens e recursos','#adb5c7'),
+  c('pickup','Armas e coletes no chão','Itens e recursos','#adb5c7'),
   c('safe','Cofres','Itens e recursos','#c9a227'),
   c('drug','Drogas e contrabando','Itens e recursos','#abde8c'),
   c('watch','Relógios de luxo','Itens e recursos','#f4d077'),
   c('treasure','Tesouros','Itens e recursos','#e0a100'),
   c('parachute','Caixas de paraquedas','Itens e recursos','#5aa9e6'),
+  c('lootbox','Caixas de loot amarelas','Itens e recursos','#ffe066',{symbol:'crate'}),
+  c('scoop','Contêineres SCOOP','Itens e recursos','#ffb703',{symbol:'container'}),
+  c('package','Pacotes escondidos','Itens e recursos','#cdb4db'),
+  c('outfit','Roupas para coletar','Itens e recursos','#d0a2f7'),
   c('tablet','Tablets','Itens e recursos','#92afff',{pending:'Sem pontos posicionados'}),
 
   c('vehicle','Veículos variantes','Veículos','#f72585'),
@@ -53,6 +59,7 @@ export const categories = [
   c('workshop','Oficinas e preparação','Veículos','#72dcdf'),
   c('spray',"Pay 'n' Spray",'Veículos','#4cc9f0'),
   c('carservice','Outros serviços automotivos','Veículos','#5fa8d3'),
+  c('carmeet','Encontros de carros','Veículos','#ff8fab'),
 
   c('gym','Academias','Atividades','#99db72'),
   c('race','Corridas','Atividades','#06d6a0'),
