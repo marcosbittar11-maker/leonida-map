@@ -1,7 +1,12 @@
 import { test, expect } from '@playwright/test';
 import { readFile } from 'node:fs/promises';
-import gameta from '../src/data/gameta.js';
-const added=prefix=>gameta.created.filter(p=>p.id.startsWith(prefix)).length;
+import { applyGuides, visible } from '../src/model.js';
+// Contagens esperadas calculadas dos dados publicados: novas sincronizações não exigem números fixos nos testes.
+const catalog=JSON.parse(await readFile(new URL('../public/data/catalog.json',import.meta.url),'utf8'));
+const { version }=JSON.parse(await readFile(new URL('../package.json',import.meta.url),'utf8'));
+const consultable=applyGuides(catalog).filter(visible);
+const total=kind=>consultable.filter(p=>p.kind===kind).length;
+const pinned=(kind,filter=()=>true)=>consultable.filter(p=>p.kind===kind&&p.x!=null&&filter(p)).length;
 
 const map = page => page.locator('#map');
 const detail = page => page.locator('#detail');
@@ -205,7 +210,7 @@ test('catálogo completo de milhares, pinos independentes e busca responsiva',as
   await ready(page);
   await filters(page);
   await tap(page,'Mostrar tudo').click();
-  await expect.poll(async()=>Number(await map(page).getAttribute('data-points'))).toBeGreaterThan(5000);
+  await expect.poll(async()=>Number(await map(page).getAttribute('data-points'))).toBeGreaterThan(8000);
   expect(Number(await map(page).getAttribute('data-drawn'))).toBeGreaterThan(1000);
   await expect(map(page).locator('.map-cluster')).toHaveCount(0);
   await filters(page);
@@ -311,7 +316,7 @@ test('pinos, resultados, legenda e ficha usam os mesmos símbolos',async({page})
 
 test('início limpo, Mostrar tudo, Ocultar tudo e contadores dinâmicos',async({page})=>{
   await ready(page);
-  await expect(page.locator('#app-version')).toHaveText('v1.10.0');
+  await expect(page.locator('#app-version')).toHaveText('v'+version);
   await filters(page);
   await expect(page.locator('[data-group]:checked')).toHaveCount(0);
   await expect(map(page)).toHaveAttribute('data-points','0');
@@ -327,8 +332,8 @@ test('início limpo, Mostrar tudo, Ocultar tudo e contadores dinâmicos',async({
   await expect(page.locator('.category-row').filter({hasText:'Alvos do Bret'}).getByRole('checkbox')).toBeDisabled();
   await page.getByRole('button',{name:/^Colecionáveis/}).click();
   await page.locator('.category-row').filter({hasText:'Cartas colecionáveis'}).getByRole('checkbox').check();
-  await expect(page.locator('.category-row').filter({hasText:'Cartas colecionáveis'}).locator('.counter')).toHaveText(/^\d+\/447$/);
-  await expect(page.locator('.category-row').filter({hasText:'Cartas colecionáveis'}).locator('.counter')).not.toHaveText('0/447');
+  await expect(page.locator('.category-row').filter({hasText:'Cartas colecionáveis'}).locator('.counter')).toHaveText(new RegExp('^\\d+/'+total('card')+'$'));
+  await expect(page.locator('.category-row').filter({hasText:'Cartas colecionáveis'}).locator('.counter')).not.toHaveText('0/'+total('card'));
   await page.getByRole('searchbox',{name:'Buscar categoria'}).fill('flamingo');
   await expect(page.locator('.category-row')).toHaveCount(1);
   // Categoria nova da 1.5.0: caixas de paraquedas saíram dos BASE jumps (25 no checklist e no MapGenie).
@@ -336,8 +341,7 @@ test('início limpo, Mostrar tudo, Ocultar tudo e contadores dinâmicos',async({
   const parachute=page.locator('.category-row').filter({hasText:'Caixas de paraquedas'});
   await expect(page.locator('.category-row')).toHaveCount(1);
   await parachute.getByRole('checkbox').check();
-  await expect(parachute.locator('.counter')).toHaveText(/^\d+\/7$/);
-  await expect(parachute.locator('.counter')).not.toHaveText('0/7');
+  await expect(parachute.locator('.counter')).toHaveText(total('parachute')+'/'+total('parachute'));
 });
 
 test('filtros preservam a navegação interna; depois que a sessão vence, só voltam com a preferência ativa',async({page})=>{
@@ -497,7 +501,7 @@ test('Tesouros do Kenton: filtro, 41 pinos, conclusão individual persistente e 
   await page.locator('[data-point="gameta-kenton-2716"]').click();
   await expect(detail(page).locator('h2')).toContainText('Golden Llama');
   await expect(detail(page)).toContainText('Nuestra Señora Lujuriosa');
-  await expect(detail(page)).toContainText('Fonte única');
+  await expect(detail(page)).toContainText('Também catalogado como');
   await expect(detail(page).locator('.point-icon use')).toHaveAttribute('href','#g-kenton');
   await tap(page,'Concluir ponto').click();
   await expect(tap(page,'Reabrir ponto')).toBeVisible();
@@ -508,18 +512,17 @@ test('Tesouros do Kenton: filtro, 41 pinos, conclusão individual persistente e 
   await expect(tap(page,'Reabrir ponto')).toBeVisible();
 });
 
-test('naufrágios aproximados e pistas dos laboratórios aparecem com todas as categorias desligadas',async({page})=>{
+test('naufrágios aproximados e laboratórios (pistas com posição da fonte) aparecem com todas as categorias desligadas',async({page})=>{
   await ready(page);
   await filters(page);
   await expect(map(page)).toHaveAttribute('data-points','0');
-  // Pista sem pino: encontrada pela busca global, sem nenhum filtro ativo e sem pino no mapa
+  // A pista antiga mantém o ID e ganhou a posição do registro equivalente do Open GTA 6 Map: pino temporário pela busca.
   await search(page,'Kitty Litter Balsero');
   await expect(page.locator('[data-point="clue-kitty-balsero-2"]')).toBeVisible();
   await page.locator('[data-point="clue-kitty-balsero-2"]').click();
-  await expect(detail(page)).toContainText('Sem coordenadas');
-  await expect(detail(page)).toContainText('Pista sem pino');
-  await expect(tap(page,'Mostrar categoria')).toHaveCount(0);
-  await expect(map(page)).toHaveAttribute('data-points','0');
+  await expect(detail(page)).toContainText('Posição do registro kitty-litter-lab-008');
+  await expect(tap(page,'Mostrar categoria')).toBeVisible();
+  await expect(map(page)).toHaveAttribute('data-points','1');
   // Naufrágio aproximado: não se apresenta como exato
   await tap(page,'Fechar detalhes').click();
   await page.waitForTimeout(400); // fim da animação do painel no celular
@@ -529,15 +532,15 @@ test('naufrágios aproximados e pistas dos laboratórios aparecem com todas as c
   await expect(detail(page)).toContainText('Precisão da posição');
 });
 
-test('flamingos de cocaína: 55 pinos que antes ficavam em Drogas',async({page})=>{
+test('flamingos de cocaína: categoria própria, contagem dos dados',async({page})=>{
   await ready(page);
   await filters(page);
   await query(page).fill('');
   await page.getByRole('searchbox',{name:'Buscar categoria'}).fill('flamingos');
   const row=page.locator('.category-row').filter({hasText:'Flamingos de cocaína'});
-  await expect(row.locator('.counter')).toHaveText('0/55');
+  await expect(row.locator('.counter')).toHaveText('0/'+total('flamingo'));
   await row.getByRole('checkbox').check();
-  await expect(map(page)).toHaveAttribute('data-points','55');
+  await expect(map(page)).toHaveAttribute('data-points',String(pinned('flamingo')));
 });
 
 test('ATMs, carregadores e pontos de ônibus do Gameta usam as categorias e símbolos existentes',async({page})=>{
@@ -545,17 +548,17 @@ test('ATMs, carregadores e pontos de ônibus do Gameta usam as categorias e sím
   await filters(page);
   await page.getByRole('button',{name:/^Locais e serviços/}).click();
   const ev=page.locator('.category-row').filter({hasText:'Carregadores elétricos'});
-  await expect(ev.locator('.counter')).toHaveText('0/'+(88+added('gameta-ev-')));
+  await expect(ev.locator('.counter')).toHaveText('0/'+total('ev'));
   await ev.getByRole('checkbox').check();
-  await expect.poll(async()=>Number(await map(page).getAttribute('data-points'))).toBe(88+added('gameta-ev-'));
+  await expect.poll(async()=>Number(await map(page).getAttribute('data-points'))).toBe(pinned('ev'));
   const atm=page.locator('.category-row').filter({hasText:'Caixas eletrônicos (ATMs)'});
-  await expect(atm.locator('.counter')).toHaveText('0/'+(160+added('gameta-atm-')));
+  await expect(atm.locator('.counter')).toHaveText('0/'+total('atm'));
   await expect(page.locator('.category-row').filter({hasText:'Contatos'}).locator('.counter')).toHaveText('0/10');
-  // Pistas sem pino não impedem o botão do grupo de marcar tudo
+  // Kitty Litter deixou de ser só pista: 13 pistas da PowerPyx ganharam posição e o snapshot trouxe mais laboratórios.
   await page.getByRole('button',{name:/^Operações/}).click();
   const kitty=page.locator('.category-row').filter({hasText:'Kitty Litter'});
-  await expect(kitty.locator('.counter')).toHaveText('0/13');
-  await expect(kitty.getByRole('checkbox')).toBeDisabled();
+  await expect(kitty.locator('.counter')).toHaveText('0/'+total('kitty'));
+  await expect(kitty.getByRole('checkbox')).toBeEnabled();
 });
 
 // Versão 1.9.0: o mapa abre antes do catálogo.
@@ -603,4 +606,51 @@ test.describe('inicialização com o mapa antes do catálogo',()=>{
     await tap(page,'Reabrir ponto').click();
     await expect(tap(page,'Concluir ponto')).toBeVisible();
   });
+});
+
+test('subfiltros por gangue: M7, San4San, pai indeterminado, busca de categoria, ficha e sessão',async({page})=>{
+  await ready(page);
+  await filters(page);
+  await page.getByRole('button',{name:/^Operações/}).click();
+  const parent=page.locator('.subgroup-head input[data-kind="gang"]');
+  await expect(parent).not.toBeChecked();
+  await page.getByRole('button',{name:'Expandir gangues'}).click();
+  const gang=name=>page.locator('#gang-list .category-row').filter({hasText:name});
+  await expect(page.locator('#gang-list')).toContainText('39 no checklist do 100%');
+  await expect(page.locator('#gang-list')).toContainText('1 da Ultimate Edition');
+  await expect(gang('M7').locator('.counter')).toHaveText('0/2');
+  await gang('M7').getByRole('checkbox').check();
+  await expect(map(page)).toHaveAttribute('data-points','2');
+  await expect(gang('M7').locator('.counter')).toHaveText('2/2');
+  expect(await parent.evaluate(box=>box.indeterminate)).toBe(true);
+  await gang('San4San').getByRole('checkbox').check();
+  await expect(map(page)).toHaveAttribute('data-points','7');
+  // Filtro cumulativo: só pendentes (nada concluído ainda) mantém os 7.
+  await page.reload();
+  await expect(map(page)).toHaveAttribute('data-points','7');
+  await filters(page);
+  await expect(gang('M7').getByRole('checkbox')).toBeChecked();
+  await expect(gang('Kingfishers').getByRole('checkbox')).not.toBeChecked();
+  // Pai marcado seleciona todas; desmarcado, nenhuma.
+  await parent.check();
+  await expect(map(page)).toHaveAttribute('data-points',String(pinned('gang')));
+  expect(await parent.evaluate(box=>box.indeterminate)).toBe(false);
+  await parent.uncheck();
+  await expect(map(page)).toHaveAttribute('data-points','0');
+  // Recolhida, a busca de categoria acha a gangue.
+  await page.getByRole('button',{name:'Recolher gangues'}).click();
+  await expect(page.locator('#gang-list')).toHaveCount(0);
+  await page.getByRole('searchbox',{name:'Buscar categoria'}).fill('san4san');
+  await expect(page.locator('#gang-list .category-row')).toHaveCount(1);
+  await page.getByRole('searchbox',{name:'Buscar categoria'}).fill('');
+  // Mostrar tudo inclui todas as gangues; a ficha liga a gangue do ponto.
+  await tap(page,'Mostrar tudo').click();
+  await expect(parent).toBeChecked();
+  await tap(page,'Ocultar tudo').click();
+  await search(page,'San4San');
+  await page.locator('[data-point="gang-operation-015"]').click();
+  await tap(page,'Mostrar categoria').click();
+  // A busca 'San4San' continua ativa; com a gangue ligada, os 5 pinos dela ficam no mapa.
+  await expect(map(page)).toHaveAttribute('data-points','5');
+  await expect(tap(page,'Mostrar categoria')).toHaveCount(0);
 });

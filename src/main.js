@@ -8,7 +8,8 @@ import { version } from '../package.json';
 import { checked, leads } from './guides.js';
 import { curationChecked } from './curation.js';
 import { configurable, configurableKeys, availabilityLabels, requirementLabel, usesEquipment } from './requirements.js';
-import { applyGuides, decodeProgress, mergeProgress, freshProgress, normalize, visible, availableOnMap, matches, onMap, remaining, rangeText, catalogAliases, availability, categoryCounts } from './model.js';
+import { applyGuides, decodeProgress, mergeProgress, freshProgress, normalize, visible, availableOnMap, matches, onMap, remaining, rangeText, catalogAliases, availability, categoryCounts,
+  categoryShown, gangGroups, gangState, toggleGang, setGangs, revealCategory } from './model.js';
 import { createCarFinder } from './car-finder.js';
 import { mark } from './perf.js';
 import { readSession, writeSession } from './session.js';
@@ -22,8 +23,18 @@ const base = import.meta.env.BASE_URL;
 const storageKey = 'leonida-map:progress:v1';
 const mobile = () => matchMedia('(max-width: 760px)').matches;
 const freshFilters = () => ({status:'all',series:new Set(),words:[],repeat:false,peace:false,guides:false,availability:'all',equipment:new Set()});
-/** `show`: categorias com pinos visíveis (vazio ao abrir). `favoritePins`: exibe favoritos de qualquer categoria. */
-const filters = {...freshFilters(), show:new Set(), favoritePins:false};
+/** `show`: categorias com pinos visíveis (vazio ao abrir). `favoritePins`: exibe favoritos de qualquer categoria.
+ * `gangs`: gangues OCULTAS dentro de Operações ilegais (exclusões; vazio = todas, se 'gang' estiver em `show`). */
+const filters = {...freshFilters(), show:new Set(), favoritePins:false, gangs:new Set()};
+// Versão do conjunto de categorias salvo. 2 (v1.12.0): caixas de loot, SCOOP, dobrões, pacotes, peças do Wyman, roupas e
+// encontros de carros saíram de "Pontos de interesse especiais"; quem tinha essa categoria ativa continua vendo esses pinos.
+const kindsVersion = 2;
+const splitFromOther = ['lootbox','scoop','doubloon','package','wyman','outfit','carmeet'];
+const gangKeyPattern = /^[a-z0-9-]{1,48}$/;
+function migrateKinds(saved) {
+  if (saved?.kindsVersion >= kindsVersion || !filters.show.has('other')) return;
+  for (const key of splitFromOther) filters.show.add(key);
+}
 const prefsKey = 'leonida-map:prefs:v1';
 const pinSizes = {small:24, normal:30, large:38};
 const prefs = {remember:false, pinSize:'normal'};
@@ -37,6 +48,9 @@ function loadPrefs() {
     if (prefs.remember) {
       filters.show = new Set((Array.isArray(saved.visible) ? saved.visible : []).filter(key => categoryByKey.has(key)));
       filters.favoritePins = saved.favorites === true;
+      filters.gangs = new Set((Array.isArray(saved.gangs) ? saved.gangs : []).filter(key => typeof key === 'string' && gangKeyPattern.test(key)));
+      gangsOpen = saved.gangsOpen === true;
+      migrateKinds(saved);
     }
   } catch {}
 }
@@ -48,6 +62,9 @@ function restoreFilters(session) {
   if (!f || typeof f!=='object') return;
   filters.show=new Set(strings(f.show,key=>categoryByKey.has(key)));
   filters.favoritePins=f.favoritePins===true;
+  // Sessões anteriores à 1.12.0 não têm `gangs`: gang ativa = todas as gangues, como antes.
+  filters.gangs=new Set(strings(f.gangs,key=>gangKeyPattern.test(key)));
+  migrateKinds(f);
   if (['all','pending','done','favorite'].includes(f.status)) filters.status=f.status;
   if (Object.hasOwn(availabilityLabels,f.availability)) filters.availability=f.availability;
   filters.series=new Set(strings(f.series));
@@ -60,6 +77,7 @@ function restoreFilters(session) {
   if (typeof session.categoryQuery==='string') $('category-query').value=categoryQuery=session.categoryQuery.slice(0,80);
   for (const name of strings(session.openGroups,name=>groups.some(g=>g.name===name))) openGroups.add(name);
   seriesOpen=session.seriesOpen===true;
+  if (typeof session.gangsOpen==='boolean') gangsOpen=session.gangsOpen;
 }
 function restoreSession(session) {
   if (!session) return;
@@ -74,8 +92,8 @@ function restoreSession(session) {
   }
 }
 function snapshot() {
-  return {view:map.getView(), panel, selected, categoryQuery, openGroups:[...openGroups], seriesOpen,
-    filters:{show:[...filters.show], favoritePins:filters.favoritePins, status:filters.status, availability:filters.availability,
+  return {view:map.getView(), panel, selected, categoryQuery, openGroups:[...openGroups], seriesOpen, gangsOpen,
+    filters:{show:[...filters.show], gangs:[...filters.gangs], kindsVersion, favoritePins:filters.favoritePins, status:filters.status, availability:filters.availability,
       series:[...filters.series], equipment:[...filters.equipment], repeat:filters.repeat, peace:filters.peace, guides:filters.guides,
       query:$('query').value},
     vehicles:carFinder.getState()};
@@ -85,14 +103,15 @@ function saveSession() {clearTimeout(sessionTimer);if(ready)writeSession(snapsho
 function scheduleSession() {if(!ready)return;clearTimeout(sessionTimer);sessionTimer=setTimeout(saveSession,400);}
 function savePrefs() {
   try {
-    localStorage.setItem(prefsKey, JSON.stringify({remember:prefs.remember, pinSize:prefs.pinSize,
-      visible:prefs.remember ? [...filters.show] : [], favorites:prefs.remember && filters.favoritePins}));
+    localStorage.setItem(prefsKey, JSON.stringify({remember:prefs.remember, pinSize:prefs.pinSize, kindsVersion,
+      visible:prefs.remember ? [...filters.show] : [], favorites:prefs.remember && filters.favoritePins,
+      gangs:prefs.remember ? [...filters.gangs] : [], gangsOpen:prefs.remember && gangsOpen}));
   } catch {}
 }
 const pinGlyph = (point, completed = false) => glyph(completed ? 'check' : symbolKey(point));
 const symbolChip = (category, point) => '<span class="category-symbol" style="--pin:'+esc(category.colour)+';--ink:'+esc(category.ink)+'">'+glyph(point ? symbolKey(point) : category.symbol)+'</span>';
 let panel='map', selected=null, placeMode=false, progress, catalog, aliases, map, staticPoints, data, filtered, candidates, lookup;
-let seriesOpen=false, flashTimer, listLimit=50, carFinder, previewVehicle;
+let seriesOpen=false, gangsOpen=false, gangRows=[], gangKeys=[], flashTimer, listLimit=50, carFinder, previewVehicle;
 const openGroups=new Set();
 const badge = (text,tone='') => '<span class="badge '+tone+'">'+esc(text)+'</span>';
 const button = (label, action, image, extra='') => '<button type="button" class="ui-button '+extra+'" data-action="'+action+'">'+(image?icon(image):'')+esc(label)+'</button>';
@@ -147,8 +166,8 @@ function deselect() {
   renderDetail();
 }
 const ratio = (shown,total) => '<small class="counter" title="Visíveis com os filtros atuais / total catalogado">'+fmt.format(shown)+'/'+fmt.format(total)+'</small>';
-function filterRow(key, name, shown, total, {enabled=true, on=true, attribute='kind', marker='', note=''}={}) {
-  return '<label class="category-row'+(on&&enabled?' on':' off')+(total?'':' empty')+'"><input type="checkbox" data-'+attribute+'="'+esc(key)+'" '+(on?'checked ':'')+
+function filterRow(key, name, shown, total, {enabled=true, on=true, attribute='kind', marker='', note='', partial=false}={}) {
+  return '<label class="category-row'+(on&&enabled?' on':' off')+(total?'':' empty')+'"><input type="checkbox" data-'+attribute+'="'+esc(key)+'" '+(on?'checked ':'')+(partial?'data-partial="true" ':'')+
     (!enabled?'disabled ':'')+'>'+marker+'<span class="cat-name">'+esc(name)+(note?'<em>'+esc(note)+'</em>':'')+'</span>'+ratio(shown,total)+'</label>';
 }
 function activeFilters() {
@@ -184,15 +203,19 @@ function groupMarkup(counts, allowed) {
   }
   for(const p of filtered) if(p.variant&&series.has(p.series))series.get(p.series).shown++;
   const query=normalize(categoryQuery);
+  // A busca de categoria também encontra gangues, mesmo com a lista recolhida.
+  const gangHits=query?gangRows.filter(g=>normalize(g.name).includes(query)):[];
+  const gangPartial=gangState(filters,gangKeys)==='partial';
   const sections=groups.map(({name:group,symbol})=>{
     const all=registry.filter(c=>c.group===group);
-    const matching=query?(normalize(group).includes(query)?all:all.filter(c=>normalize(c.name).includes(query))):all;
+    const matching=query?(normalize(group).includes(query)?all:all.filter(c=>normalize(c.name).includes(query)||c.key==='gang'&&gangHits.length)):all;
     if(!matching.length) return '';
     const members=memberKinds(group,counts), active=members.filter(key=>filters.show.has(key)).length;
     const total=all.reduce((sum,c)=>sum+counts.get(c.key).total,0), shown=all.reduce((sum,c)=>sum+counts.get(c.key).shown,0);
-    const partial=active>0&&active<members.length, expanded=openGroups.has(group)||!!query;
+    const partial=active>0&&(active<members.length||members.includes('gang')&&gangPartial), expanded=openGroups.has(group)||!!query;
     const rows=matching.map(c=>{
       const row=counts.get(c.key), pending=!row.total&&c.key!=='custom';
+      if(c.key==='gang'&&gangRows.length) return gangMarkup(c,row,query&&!normalize(c.name).includes(query)&&!normalize(group).includes(query)?gangHits:gangRows,!!gangHits.length);
       return filterRow(c.key,c.name,row.shown,row.total,{enabled:!pending&&!c.cluesOnly,on:filters.show.has(c.key),marker:symbolChip(c),
         note:pending?c.pending||'Sem pontos posicionados':c.cluesOnly?c.pending:''});
     });
@@ -206,13 +229,30 @@ function groupMarkup(counts, allowed) {
         attribute:'series',enabled:filters.show.has('vehicle'),on:filters.show.has('vehicle')&&!filters.series.has(key)
       })).join('')+'</details>' : '';
     return '<section class="category-group'+(active?' has-active':'')+'"><div class="category-head"><input type="checkbox" aria-label="'+group+
-      '" data-group="'+group+'" data-partial="'+partial+'" '+(members.length&&active===members.length?'checked':'')+'><button data-toggle-group="'+group+'" aria-expanded="'+expanded+'">'+
+      '" data-group="'+group+'" data-partial="'+partial+'" '+(members.length&&active===members.length&&!(members.includes('gang')&&gangPartial)?'checked':'')+'><button data-toggle-group="'+group+'" aria-expanded="'+expanded+'">'+
       '<span class="group-symbol">'+glyph(symbol)+'</span><strong>'+group+'</strong>'+ratio(shown,total)+icon('chevron-down')+'</button></div>'+
       (expanded?'<div class="group-actions"><button type="button" class="ui-button text-button" data-group-all="'+group+'">Mostrar todas</button><button type="button" class="ui-button text-button" data-group-none="'+group+'">Ocultar todas</button></div>'+
         '<div class="category-list">'+rows.join('')+'</div>'+variants:'')+'</section>';
   }).join('');
   return '<div class="section-title"><h2>Categorias</h2>'+(filters.show.size||filters.favoritePins?'<span>'+fmt.format(filters.show.size)+' ativas</span>':'<span>nenhuma ativa</span>')+'</div>'+
     (sections||'<p class="empty">Nenhuma categoria corresponde à busca.</p>');
+}
+/** Operações ilegais com subfiltros por gangue: o pai marca todas ou nenhuma e fica indeterminado quando parcial. */
+function gangMarkup(c,row,list,searchHit) {
+  const state=gangState(filters,gangKeys), open=gangsOpen||searchHit;
+  const shown=new Map();
+  for(const p of filtered) if(p.kind==='gang'&&p.gangKey) shown.set(p.gangKey,(shown.get(p.gangKey)||0)+1);
+  const sum=key=>gangRows.reduce((n,g)=>n+g[key],0);
+  const parts=[fmt.format(sum('checklist'))+' no checklist do 100%'];
+  if(sum('ultimate')) parts.push(fmt.format(sum('ultimate'))+' da Ultimate Edition');
+  if(sum('extra')) parts.push(fmt.format(sum('extra'))+' fora do checklist');
+  const note=g=>g.ultimate&&g.checklist?g.checklist+' no checklist + '+g.ultimate+' Ultimate Edition':g.ultimate?'Ultimate Edition':g.extra&&!g.checklist?'fora do checklist':'';
+  return '<div class="subgroup'+(open?' open':'')+'"><div class="subgroup-head">'+
+    filterRow(c.key,c.name,row.shown,row.total,{on:state==='all',partial:state==='partial',marker:symbolChip(c)})+
+    '<button type="button" class="subgroup-toggle" data-toggle-gangs aria-expanded="'+open+'" aria-controls="gang-list" aria-label="'+(open?'Recolher':'Expandir')+' gangues">'+icon('chevron-down')+'</button></div>'+
+    (open?'<div class="subgroup-list" id="gang-list" role="group" aria-label="Gangues"><p class="muted small subgroup-note">'+esc(parts.join(' · '))+'</p>'+
+      list.map(g=>filterRow(g.key,g.name,shown.get(g.key)||0,g.total,{attribute:'gang',on:filters.show.has('gang')&&!filters.gangs.has(g.key),
+        marker:symbolChip(c),note:note(g)})).join('')+'</div>':'')+'</div>';
 }
 function listMarkup(points) {
   if (!points.length) return '<p class="empty">Nenhum ponto corresponde aos filtros atuais.</p>';
@@ -245,7 +285,7 @@ function renderPanel() {
   }
   if (panel==='rank') renderRank();
   if (panel==='progress') renderProgress(available,completed);
-  document.querySelectorAll('[data-group]').forEach(box=>{box.indeterminate=box.dataset.partial==='true';});
+  document.querySelectorAll('[data-partial]').forEach(box=>{box.indeterminate=box.dataset.partial==='true';});
   $('panel-content').scrollTop=scroll;
   scheduleSession();
   $('panel-footer').innerHTML='<div><strong>Progresso em Leonida</strong><b>'+pct+'%</b></div><progress value="'+completed.length+'" max="'+Math.max(available.length,1)+'"></progress><small>'+fmt.format(completed.length)+' / '+fmt.format(available.length)+' pontos visíveis</small>';
@@ -335,7 +375,7 @@ function renderDetail() {
       sourceLinks.map((ref,i)=>external(ref,sourceName(ref,i))).join('')+(['gameta','clue','mystery'].includes(p.collection)?'':external(sourceURL(p.collection,catalog.metadata.revision),'Open GTA 6 Map · coordenadas'))+
       (p.variant?external(registrationGuide,'Como guardar a variante na garagem'):'')+'</details>')+
     '</div><div class="detail-actions">'+button(complete?'Reabrir ponto':'Concluir ponto','done','check',complete?'':'primary')+
-      (p.x!=null&&!filters.show.has(p.kind)?button('Mostrar categoria','enable-kind','eye'):'')+
+      (p.x!=null&&!categoryShown(p,filters)?button(p.gangKey&&filters.show.has('gang')?'Mostrar gangue':'Mostrar categoria','enable-kind','eye'):'')+
       (p.evidence==='personal'?button('Editar','edit','settings-2'):'')+'</div>';
 }
 function selectPoint(id,focus=false) {
@@ -471,8 +511,10 @@ function handleClick(event) {
   if(d.groupAll||d.groupNone){
     const keys=memberKinds(d.groupAll||d.groupNone,categoryCounts(data.filter(visible),filtered));
     for(const key of keys)if(d.groupAll)filters.show.add(key);else filters.show.delete(key);
+    if(keys.includes('gang'))setGangs(filters,!!d.groupAll);
     changeVisibility();return;
   }
+  if(d.toggleGangs!==undefined){gangsOpen=!gangsOpen;renderPanel();return;}
   if(d.toggleGroup){if(openGroups.has(d.toggleGroup))openGroups.delete(d.toggleGroup);else openGroups.add(d.toggleGroup);renderPanel();return;}
   switch(d.action) {
     case 'home':openPanel('map');map.home();break;
@@ -490,9 +532,9 @@ function handleClick(event) {
     case 'cancel-place':placement(false);break;
     case 'list-more':listLimit+=50;renderPanel();break;
     case 'close-detail':deselect();break;
-    case 'layers-all':filters.show=new Set(allKinds());filters.favoritePins=true;changeVisibility();break;
-    case 'layers-none':filters.show=new Set();filters.favoritePins=false;changeVisibility();break;
-    case 'enable-kind':{const point=lookup.get(selected);if(point){filters.show.add(point.kind);temporary=new Set();changeVisibility();}break;}
+    case 'layers-all':filters.show=new Set(allKinds());filters.gangs=new Set();filters.favoritePins=true;changeVisibility();break;
+    case 'layers-none':filters.show=new Set();filters.gangs=new Set();filters.favoritePins=false;changeVisibility();break;
+    case 'enable-kind':{const point=lookup.get(selected);if(point){revealCategory(filters,point,gangKeys);temporary=new Set();changeVisibility();}break;}
     case 'clear-filters':Object.assign(filters,freshFilters());$('query').value='';listLimit=50;refresh();break;
     case 'done':if(selected){if(progress.completed[selected])delete progress.completed[selected];else progress.completed[selected]=new Date().toISOString();commit();}break;
     case 'favorite':if(selected){progress.favorites=progress.favorites.includes(selected)?progress.favorites.filter(id=>id!==selected):[...progress.favorites,selected];commit();}break;
@@ -565,6 +607,7 @@ async function loadData() {
   }
   catch {toast('O progresso salvo não pôde ser lido.');}
   staticPoints=applyGuides(catalog);
+  gangRows=gangGroups(staticPoints);gangKeys=gangRows.map(g=>g.key);
   mark('guides:applied');
   map.setLabels(catalog.labels);
   setReady(true);
@@ -612,16 +655,21 @@ async function init() {
   });
   document.addEventListener('change',e=>{
     if(!ready)return;
-    const {group,kind,series}=e.target.dataset;
+    const {group,kind,series,gang}=e.target.dataset;
     if(e.target.id==='category-query')return;
     if(e.target.id==='availability-filter'){filters.availability=e.target.value;listLimit=50;refresh();return;}
     if(group){
       const keys=memberKinds(group,categoryCounts(data.filter(visible),filtered));
       for(const key of keys)if(e.target.checked)filters.show.add(key);else filters.show.delete(key);
+      if(keys.includes('gang'))setGangs(filters,e.target.checked);
       if(e.target.checked)openGroups.add(group);
       changeVisibility();
     } else if(e.target.dataset.favorites!==undefined) {
       filters.favoritePins=e.target.checked;changeVisibility();
+    } else if(kind==='gang') {
+      setGangs(filters,e.target.checked);changeVisibility();
+    } else if(gang) {
+      toggleGang(filters,gang,e.target.checked,gangKeys);changeVisibility();
     } else if(kind) {
       if(e.target.checked)filters.show.add(kind);else filters.show.delete(kind);
       changeVisibility();

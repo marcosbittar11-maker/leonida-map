@@ -313,3 +313,13 @@ dialog.settings-dialog .check small{color:var(--soft);font-size:11px;line-height
   #search-tools .chips .chip{flex:none}
   .sidebar,.panel-collapsed .sidebar{height:min(640px,78%);max-height:78%}
 }
+/* Subfiltros por gangue em Operações ilegais. Alvo de toque ≥ 40 px no celular. */
+.subgroup-head{display:flex;align-items:center}
+.subgroup-head .category-row{flex:1;min-width:0}
+.subgroup-toggle{flex:none;width:36px;min-height:37px;display:grid;place-items:center;color:var(--soft);border-radius:7px}
+.subgroup-toggle:hover,.subgroup-toggle:focus-visible{background:#24243b;color:var(--fg)}
+.subgroup-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.subgroup-list{padding:0 0 6px 15px;border-left:1px solid #34394f;margin-left:10px}
+.subgroup-list .category-row{padding-left:6px}
+.subgroup-note{padding:4px 6px 2px}
+@media(max-width:760px){.subgroup-toggle{width:44px;min-height:41px}}
