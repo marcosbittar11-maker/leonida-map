@@ -17,7 +17,12 @@ async function ready(page) {
   await expect(map(page)).toHaveAttribute('data-points',/^\d+$/);
 }
 async function filters(page) {
-  if(!await query(page).isVisible()) await tap(page,'Abrir filtros').click();
+  // Decide pelo estado do app, não pela visibilidade: durante a animação do painel no celular, isVisible respondia
+  // "visível" num painel que fechava (ou "oculto" num que abria) e o botão, que alterna, ficava no estado errado.
+  const open=await page.evaluate(()=>{const w=document.getElementById('workspace');
+    return matchMedia('(max-width: 760px)').matches?w.classList.contains('panel-open'):!w.classList.contains('panel-collapsed');});
+  if(!open) await tap(page,'Abrir filtros').click();
+  await expect(query(page)).toBeVisible();
 }
 async function enableLayer(page,name) {
   await filters(page);
