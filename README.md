@@ -30,7 +30,7 @@ Abra o endereço no Safari. Use **Compartilhar → Adicionar à Tela de Início*
 
 ## Consultar
 
-- Na primeira visita o mapa abre **limpo**, sem nenhuma categoria ativa. Recarregar a página ou voltar ao app em até 12 horas retoma de onde parou (posição, zoom, busca, filtros, painel, ponto aberto e Car Finder); depois disso o mapa volta limpo. Use **Mostrar tudo**, **Ocultar tudo**, a busca por categoria ou os oito grupos expansíveis (caixa de seleção com estado parcial e contador visíveis/total) para escolher o que aparece. A busca por pontos funciona com tudo oculto: o resultado selecionado ganha um pino temporário e a ficha oferece **Mostrar categoria**. Em **Configurações** há **Memorizar filtros ao reabrir o mapa** (desativado por padrão; mantém as categorias ativas também depois das 12 horas) e o tamanho dos pinos (Pequeno, Normal, Grande). Os símbolos podem ser conferidos em `icons.html`.
+- Na primeira visita o mapa abre **limpo**, sem nenhuma categoria ativa. Recarregar a página ou voltar ao app em até 12 horas retoma de onde parou (posição, zoom, busca, filtros, painel, ponto aberto e Car Finder); depois disso o mapa volta limpo. Use **Mostrar tudo**, **Ocultar tudo**, a busca por categoria ou os oito grupos expansíveis (caixa de seleção com estado parcial e contador visíveis/total) para escolher o que aparece. Em **Operações > Operações ilegais**, a lista de gangues (Kingfishers, Kolts, M7, San4San e as demais, mais "Sem gangue publicada") filtra por gangue: com todas desligadas, marcar uma mostra só ela; a seleção é múltipla e entra na sessão e em "Memorizar filtros". A busca por pontos funciona com tudo oculto: o resultado selecionado ganha um pino temporário e a ficha oferece **Mostrar categoria**. Em **Configurações** há **Memorizar filtros ao reabrir o mapa** (desativado por padrão; mantém as categorias ativas também depois das 12 horas) e o tamanho dos pinos (Pequeno, Normal, Grande). Os símbolos podem ser conferidos em `icons.html`.
 - Abra a aba **Veículos** para buscar um modelo ou fabricante, alternar entre lista e galeria, selecionar filtros e abrir uma ficha. A ordem por revenda usa a maior estimativa WAiNK conhecida da faixa. Valores observados por comprador aparecem separados.
 - Na ficha, **Mostrar no mapa** centraliza um ponto fixo documentado. **Ver locais conhecidos no mapa** também inclui pontos comunitários com coordenadas. Essa visualização temporária é encerrada ao sair dela. Regiões e pontos de história sem local fixo comprovado ficam na ficha.
 - A camada do mapa **Veículos variantes**, em **Mapa → Filtros → Veículos**, continua disponível. Em **Coleções de variantes**, escolha famílias como Street Racer, Ultra-Luxe ou Girlypop.
@@ -64,6 +64,8 @@ Abra o endereço no Safari. Use **Compartilhar → Adicionar à Tela de Início*
 | `scripts/audit.mjs`, `audit/`, `data/reference/` | Auditoria de cobertura, linha de base e listas externas de referência |
 | `src/model.js` | Filtros, progresso versionado, validação e consolidação |
 | `scripts/import.mjs`, `scripts/normalize.mjs` | Aquisição e deduplicação |
+| `scripts/reconcile.mjs`, `data/reconciliation-reviewed.json`, `src/data/reconciliation.js` | Reconciliação do snapshot com os complementos já publicados (o ID antigo fica e o novo vira alias) |
+| `scripts/locations-delta.mjs`, `scripts/compare-gtadb.mjs`, `scripts/compare-gta6help.mjs` | Delta auditável entre versões e comparações só de relatório |
 | `scripts/update-vehicles.mjs`, `scripts/vehicles-normalize.mjs` | Atualização incremental dos veículos |
 | `scripts/vehicle-overrides.json` | Aliases, correções e fontes verificadas manualmente |
 | `src/tiles.js`, `scripts/import-tiles.mjs`, `public/tiles/game/` | Cartografia base GTADB (revisão fixa, sparse checkout); detalhes em CARTOGRAPHY.md |
@@ -71,7 +73,10 @@ Abra o endereço no Safari. Use **Compartilhar → Adicionar à Tela de Início*
 | `scripts/perf/`, `src/perf.js`, `PERFORMANCE.md`, `docs/performance/` | Harness de desempenho (Chrome e WebKit, rede moldada), método, resultados e dados brutos |
 
 ~~~sh
-npm run data:sync -- SHA_COMPLETO_DA_REVISAO
+npm run data:sync -- SHA_COMPLETO_DA_REVISAO --stage   # staging em data/staging/, sem tocar no catálogo publicado
+node scripts/reconcile.mjs data/staging/catalog.json      # conferir aliases e revisão
+npm run data:sync -- SHA_COMPLETO_DA_REVISAO             # depois de validar
+node scripts/reconcile.mjs
 npm run tiles:sync
 npm run data:vehicles
 node scripts/import-safe-codes.mjs
@@ -83,7 +88,7 @@ npx playwright install webkit
 npm run test:e2e
 ~~~
 
-O sincronizador mantém IDs e aliases observados. Para corrigir um veículo, edite `scripts/vehicle-overrides.json` e mantenha o ID que já foi publicado. As observações anteriores são preservadas se uma fonte complementar falhar. O JSON do Leonida Lab é necessário para executar a atualização. Os catálogos ficam no repositório e permitem executar o app sem rodar a importação. Os dados importados (`public/data/catalog.json`) e as correções manuais (`src/curation.js`) ficam separados. Uma nova importação não sobrescreve correções verificadas. A auditoria grava `audit/AUDIT.md` e `audit/latest.json` sem alterar dados. Consulte [FONTES.md](FONTES.md) para atribuições, [COVERAGE.md](COVERAGE.md) para a cobertura e [PROGRESS.md](PROGRESS.md) para testes.
+`npm run data:sync` sem argumento usa a última revisão validada (`defaultRevision` em `scripts/import.mjs`), nunca a mais recente da fonte. O sincronizador mantém IDs e aliases observados. Para corrigir um veículo, edite `scripts/vehicle-overrides.json` e mantenha o ID que já foi publicado. As observações anteriores são preservadas se uma fonte complementar falhar. O JSON do Leonida Lab é necessário para executar a atualização. Os catálogos ficam no repositório e permitem executar o app sem rodar a importação. Os dados importados (`public/data/catalog.json`) e as correções manuais (`src/curation.js`) ficam separados. Uma nova importação não sobrescreve correções verificadas. A auditoria grava `audit/AUDIT.md` e `audit/latest.json` sem alterar dados. Consulte [FONTES.md](FONTES.md) para atribuições, [COVERAGE.md](COVERAGE.md) para a cobertura e [PROGRESS.md](PROGRESS.md) para testes.
 
 Projeto comunitário independente. Cartografia: GTA VI Map Tiles (CC BY 4.0), de [GTADB.ORG e contribuidores](https://map.gtadb.org), servidos sem alteração (a arte do mapa é da Rockstar Games; veja [CARTOGRAPHY.md](CARTOGRAPHY.md)). Locais e coordenadas adaptados de [Open GTA 6 Map](https://github.com/fbritoferreira/gta6) sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Os ícones são do [Lucide](https://lucide.dev/license). A legenda segue a associação de categorias do Open GTA 6 Map, com ajustes para os serviços do Leonida Map.
 

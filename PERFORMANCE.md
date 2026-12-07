@@ -1,5 +1,29 @@
 # Desempenho, carregamento e fluidez
 
+## Versão 1.12.0 · 07/12/2026 · catálogo 55% maior
+
+O catálogo foi de 5.685 para 8.846 pinos: 1,44 → 2,42 MB, ou 191 → 353 KB em gzip. Medição focada, com 3 execuções por lado (medianas), Chrome desktop e rede lenta (150 ms, 1,6 Mbps) no servidor local. "Antes" é a 1.11.0 (`310f6e2`) e "depois", a 1.12.0. Os mesmos scripts (`scripts/perf/measure.mjs`) mediram os dois lados. **Não medido em WebKit** neste ambiente, onde o WebKit não pôde ser baixado.
+
+| Medida | 1.11.0 | 1.12.0 (pinos 3D) | 1.12.0 (entregue) |
+|---|--:|--:|--:|
+| Primeira visita: interativo | 3.040 ms | 3.970 ms | 3.951 ms |
+| Primeira visita: bytes até o mapa pronto | 476 KB | 641 KB | 641 KB |
+| Recarga quente: interativo | 250 ms | 337 ms | 340 ms |
+| Offline: interativo | 249 ms | 369 ms | 387 ms |
+| "Mostrar tudo" até o 1º quadro (harness) | 309 ms | 470 ms | 493 ms |
+| "Mostrar tudo" até o quadro apresentado (2 rAF) | 1.678 ms | 3.792 ms (1 execução) | 625 ms |
+| Busca "bank" depois de Mostrar/Ocultar tudo | 1.186 ms | 2.667 ms | 119 ms |
+| Pan com todos os pinos, zoom 1,25 / 3 | 39 / 17 ms | 69 / 17 ms | 64 / 17 ms |
+| Subfiltro M7, San4San e pai (clique → 2º quadro) | — | — | 33–36 ms |
+
+**Leitura.**
+- O custo de abrir cresce com o catálogo. Na rede lenta, o +0,9 s da primeira visita vem quase todo da transferência de +162 KB em gzip, e o `applyGuides` passou de 235 para 320 ms. Não houve prefetch novo: o service worker e o precache seguem as regras da 1.9.0.
+- **Gargalo novo encontrado e corrigido.** O Leaflet posiciona cada marcador com `translate3d`, o que promove cada pino a uma camada de composição própria. Com 8,8 mil pinos, o quadro de "Mostrar tudo" levava 3,8 s até ser apresentado. O harness não via isso, porque media até o primeiro `requestAnimationFrame`. Também por isso, a "busca percebida" da 1.11.0 (1,2 s) era quase toda o resto desse quadro pendente; a busca em si leva cerca de 90 ms. `Pin._setPos` agora usa `translate` 2D (`src/map.js`). As capturas com todos os pinos, em 4 vistas, diferem só por anti-aliasing (de 0 a 0,07% dos pixels; o mesmo build contra si mesmo dá 0%).
+- Cartografia intacta: os 31.022 tiles têm o mesmo hash de blob da 1.11.0.
+- Limitações: Chrome headless com rasterização por software, 3 execuções por lado. Em GPU real os números absolutos mudam. Não foi feito teste em iPhone físico.
+
+## Versão 1.9.0
+
 Versão 1.9.0 · 24/11/2026. Método, ferramentas e limitações em [docs/performance/METODO.md](docs/performance/METODO.md). Dados brutos em [docs/performance/raw/](docs/performance/raw/).
 
 **Resumo.** O mapa agora abre antes do catálogo, o service worker só se instala depois do primeiro mapa útil e a camada de pinos deixou de ter custo quadrático. Cartografia, tiles, resolução, coordenadas e dados ficaram intactos (31.022 tiles com hash idêntico, mesmas URLs de tile e mesmas capturas em DPR 1, 2 e 3). Os ganhos são grandes onde a espera era de rede ou de ordem de carregamento. Em rede rápida e cache frio quase não há mudança. Há duas trocas, descritas abaixo: o catálogo fica interativo um pouco depois quando a rede é lenta no Chrome, e o "offline pronto" chega mais tarde.

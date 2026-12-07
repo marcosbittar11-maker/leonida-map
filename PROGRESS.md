@@ -1,5 +1,22 @@
 # Progresso da entrega
 
+## Versão 1.12.0 · 07/12/2026 · subfiltros por gangue e atualização de localizações
+
+**Mudanças**
+- **Subfiltros por gangue** em Operações > Operações ilegais. A linha de cada gangue mostra o símbolo da operação e o contador visíveis/total. O pai mostra estado parcial e recolhe ou expande a lista. Com todas desligadas, marcar a M7 mostra só a M7, e a seleção é múltipla. Mostrar/Ocultar tudo, global e por grupo, inclui as gangues e limpa as exclusões. A busca de categoria encontra a gangue com a lista recolhida, e "Mostrar categoria" na ficha ("Mostrar gangue", quando a categoria já está ligada) liga a gangue do ponto. A lista separa 39 do checklist, 1 da Ultimate Edition e 3 extras, e operações sem gangue ficam em "Sem gangue publicada". O estado entra na sessão de 12 horas e em "Memorizar filtros". Preferência antiga com a categoria ligada vale como todas as gangues; desligada, como nenhuma. Uma gangue nova aparece para quem via todas. Favoritos, busca global, pino temporário, rankings e progresso não dependem da gangue.
+- **Open GTA 6 Map `670dc19`** (antes `d8609016`). São +3.146 pontos consultáveis e +3.161 com pino (5.704 → 8.850; 5.685 → 8.846). Dos 3.518 IDs novos da fonte, 117 foram fundidos a pontos já publicados e 252 aparecimentos de veículos comuns e pedidos de veículo ficam fora do mapa pela regra existente. Detalhes em [audit/LOCATIONS-2026-12-07.md](audit/LOCATIONS-2026-12-07.md).
+- **Categorias novas** (divisão de "Outros" e tipos novos da fonte): caixas de loot amarelas, contêineres SCOOP, pacotes escondidos, dobrões, roupas para coletar, peças do Wyman e encontros de carros. São 5 símbolos originais novos, 100 no total.
+- **Reconciliação** (`scripts/reconcile.mjs`): 97 equivalências automáticas contra complementos já publicados e 21 revisadas à mão. O ID antigo fica e o novo vira alias, então conclusões, favoritos e links migram. As 50 duplicatas prováveis dentro da própria fonte ficaram só no relatório.
+- **Importação por SHA fixo com staging** (`npm run data:sync -- <sha> --stage`). Sem argumento, usa a última revisão validada, nunca a mais recente da fonte.
+- **Pinos com translate 2D.** O "Mostrar tudo" com 8,8 mil pinos ficou mais rápido que o da 1.11.0 com 5,7 mil (ver PERFORMANCE.md).
+- Comparações só de relatório com o GTADB (`7c64dae`) e o GTA6Help, sem importar nada. Tiles e CRS intactos.
+
+**Testes**
+- `npm test`: 48 de 48 (6 novos de gangues, contagens de modelo calculadas dos dados).
+- E2E Chrome desktop: 32 aprovados e 1 ignorado (só celular, como antes). Novo: subfiltro de gangue (M7, San4San, pai parcial, busca de categoria recolhida, Mostrar/Ocultar tudo, ficha e recarga).
+- E2E perfil iPhone 15 **emulado no Chromium**: 33 de 33, duas vezes. O WebKit do Playwright não pôde ser baixado neste ambiente, então **não houve teste em WebKit nem em iPhone físico**. O helper de filtros dos testes passou a decidir pelo estado do painel. Isso corrigiu uma falha intermitente e a falha antiga de "busca com categorias ocultas" nessa emulação.
+- Cartografia: os 31.022 tiles têm o mesmo hash de blob da 1.11.0; `src/tiles.js` e o CRS não mudaram.
+
 ## Versão 1.10.0 · 28/11/2026 · sessão temporária e classes vendáveis
 
 **Mudanças**

@@ -1,4 +1,25 @@
-# Cobertura do Leonida Map · versão 1.3.0, com complementos da 1.5.0, 1.6.0 e 1.8.0
+# Cobertura do Leonida Map · atual: versão 1.12.0 (07/12/2026)
+
+## Atualização de localizações · versão 1.12.0 (07/12/2026)
+
+Seção atual. As seções abaixo descrevem versões anteriores e seus números valiam na data de cada uma.
+
+Snapshot do Open GTA 6 Map `d8609016` → `670dc19`, integrado por SHA fixo depois de staging e reconciliação. Relatório completo, com a tabela por categoria: [audit/LOCATIONS-2026-12-07.md](audit/LOCATIONS-2026-12-07.md). Delta auditável: [audit/locations-delta-2026-12-07.json](audit/locations-delta-2026-12-07.json).
+
+| | 1.11.0 | 1.12.0 | Delta líquido |
+|---|--:|--:|--:|
+| Pontos consultáveis | 5.704 | 8.850 | +3.146 |
+| Pontos com pino | 5.685 | 8.846 | +3.161 |
+
+- 3.518 IDs novos na fonte. 117 foram fundidos a pontos já publicados (o ID antigo fica e o novo vira alias), 252 aparecimentos de veículos comuns e pedidos de veículo ficam fora do mapa pela regra existente, e 3 IDs antigos saíram da fonte como duplicatas, com alias.
+- Categorias novas, tiradas de "Outros" e da fonte: caixas de loot amarelas (794), contêineres SCOOP (342), pacotes escondidos (212), dobrões (92), roupas para coletar (17), peças do Wyman (15) e encontros de carros (6). "Outros" ficou vazia.
+- Maiores ganhos: eventos +483, meteoritos +243, cofres +220, easter eggs +178, cartas +154, armas e coletes no chão +126 e flamingos +66.
+- 15 itens que eram pista ou ficha sem posição ganharam pino a partir de um registro com o mesmo lugar: 13 laboratórios de Kitty Litter, Nuestra Señora del Ocio e Übermacht.
+- Operações ilegais continuam com 43 pontos (39 do checklist + 1 da Ultimate Edition + 3 extras) e agora têm subfiltro por gangue.
+- 50 duplicatas prováveis ficaram em revisão, sem fusão: [audit/reconciliation-latest.json](audit/reconciliation-latest.json).
+- Referências de cobertura, que não são metas de 100%: o conjunto GTAVIMap espelhado pelo GTA6Help lista 99 dobrões, 342 cofres, 123 flamingos, 304 meteoritos e 33 descobertas subaquáticas. As contagens do MapGenie citadas abaixo são de 24/11/2026 e não foram reconferidas: o acesso estava bloqueado nesta sessão.
+
+## Versões anteriores
 
 ## Complemento de colecionáveis e pontos ausentes · versão 1.8.0 (24/11/2026)
 

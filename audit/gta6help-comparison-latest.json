@@ -1,0 +1,7105 @@
+{
+ "source": "https://github.com/clientswebynite-blip/gta6-leonida-data",
+ "documentation": "https://gta6help.com/map/data/",
+ "updated": "2026-11-30",
+ "total": 10247,
+ "categories": 97,
+ "perSource": [
+  {
+   "id": "gtavimap",
+   "count": 5112
+  },
+  {
+   "id": "gtadb",
+   "count": 5044
+  },
+  {
+   "id": "gta6help",
+   "count": 91
+  }
+ ],
+ "sha256": "04ce2aed422ba57ea67ffab2b508a01630d66034c006c8583af2fca4f93b5884",
+ "validation": {
+  "pairs": 607,
+  "heldOut": 303,
+  "median": 0.241,
+  "p90": 1.287,
+  "within1": 272,
+  "over5": 11
+ },
+ "coverage": {
+  "ahol-street-art": {
+   "source": "gtavimap",
+   "local": "streetart",
+   "rows": 112,
+   "matched": 111,
+   "unmatched": 1,
+   "localTotal": 114
+  },
+  "arcade": {
+   "source": "gtavimap",
+   "local": "arcade",
+   "rows": 31,
+   "matched": 14,
+   "unmatched": 17,
+   "localTotal": 51
+  },
+  "atms": {
+   "source": "gtavimap",
+   "local": "atm",
+   "rows": 210,
+   "matched": 202,
+   "unmatched": 8,
+   "localTotal": 213
+  },
+  "banks": {
+   "source": "gtavimap",
+   "local": "bank+bigbank",
+   "rows": 21,
+   "matched": 20,
+   "unmatched": 1,
+   "localTotal": 22
+  },
+  "barbers": {
+   "source": "gtavimap",
+   "local": "style",
+   "rows": 18,
+   "matched": 18,
+   "unmatched": 0,
+   "localTotal": 46
+  },
+  "bars-clubs": {
+   "source": "gtavimap",
+   "local": "bar",
+   "rows": 144,
+   "matched": 125,
+   "unmatched": 19,
+   "localTotal": 145
+  },
+  "base-jumps": {
+   "source": "gtavimap",
+   "local": "basejump",
+   "rows": 25,
+   "matched": 25,
+   "unmatched": 0,
+   "localTotal": 25
+  },
+  "basketball": {
+   "source": "gtavimap",
+   "local": "hoop",
+   "rows": 100,
+   "matched": 100,
+   "unmatched": 0,
+   "localTotal": 100
+  },
+  "book-swaps": {
+   "source": "gtavimap",
+   "local": "bookswap",
+   "rows": 7,
+   "matched": 7,
+   "unmatched": 0,
+   "localTotal": 7
+  },
+  "bus-stops": {
+   "source": "gtavimap",
+   "local": "transport",
+   "rows": 408,
+   "matched": 396,
+   "unmatched": 12,
+   "localTotal": 614
+  },
+  "cafes": {
+   "source": "gtavimap",
+   "local": "food",
+   "rows": 103,
+   "matched": 91,
+   "unmatched": 12,
+   "localTotal": 323
+  },
+  "car-meets": {
+   "source": "gta6help",
+   "local": "carmeet",
+   "rows": 7,
+   "matched": 2,
+   "unmatched": 5,
+   "localTotal": 6
+  },
+  "car-washes": {
+   "source": "gtavimap",
+   "local": "carservice",
+   "rows": 6,
+   "matched": 6,
+   "unmatched": 0,
+   "localTotal": 14
+  },
+  "cards-amhero": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 37,
+   "matched": 33,
+   "unmatched": 4,
+   "localTotal": 601
+  },
+  "cards-bywrestling": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 12,
+   "matched": 11,
+   "unmatched": 1,
+   "localTotal": 601
+  },
+  "cards-clubfutbol": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 30,
+   "matched": 30,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "cards-corkers": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 21,
+   "unmatched": 3,
+   "localTotal": 601
+  },
+  "cards-delights": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 18,
+   "matched": 18,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "cards-eduni": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 36,
+   "matched": 34,
+   "unmatched": 2,
+   "localTotal": 601
+  },
+  "cards-flamingos": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 24,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "cards-hooker": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 22,
+   "unmatched": 2,
+   "localTotal": 601
+  },
+  "cards-jack-of-hearts": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 36,
+   "matched": 36,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "cards-manatees": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 23,
+   "unmatched": 1,
+   "localTotal": 601
+  },
+  "cards-narcos": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 24,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "cards-nine1nine": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 36,
+   "matched": 36,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "cards-panic": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 21,
+   "unmatched": 3,
+   "localTotal": 601
+  },
+  "cards-penetrators": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 23,
+   "unmatched": 1,
+   "localTotal": 601
+  },
+  "cards-pounders": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 21,
+   "unmatched": 3,
+   "localTotal": 601
+  },
+  "cards-ratface": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 36,
+   "matched": 34,
+   "unmatched": 2,
+   "localTotal": 601
+  },
+  "cards-swingers": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 22,
+   "unmatched": 2,
+   "localTotal": 601
+  },
+  "cards-wrath": {
+   "source": "gtavimap",
+   "local": "card",
+   "rows": 24,
+   "matched": 24,
+   "unmatched": 0,
+   "localTotal": 601
+  },
+  "casual-street": {
+   "source": "gta6help",
+   "local": "clothes",
+   "rows": 17,
+   "matched": 5,
+   "unmatched": 12,
+   "localTotal": 80
+  },
+  "cocaine-flamingos": {
+   "source": "gtavimap",
+   "local": "flamingo",
+   "rows": 123,
+   "matched": 117,
+   "unmatched": 6,
+   "localTotal": 121
+  },
+  "contact-cars": {
+   "source": "gtavimap",
+   "local": "vehicle",
+   "rows": 17,
+   "matched": 4,
+   "unmatched": 13,
+   "localTotal": 279
+  },
+  "contacts": {
+   "source": "gtavimap",
+   "local": "contact",
+   "rows": 10,
+   "matched": 10,
+   "unmatched": 0,
+   "localTotal": 10
+  },
+  "convenience-stores": {
+   "source": "gtavimap",
+   "local": "store",
+   "rows": 78,
+   "matched": 74,
+   "unmatched": 4,
+   "localTotal": 107
+  },
+  "criminal-compounds": {
+   "source": "gtavimap",
+   "local": "gang",
+   "rows": 13,
+   "matched": 13,
+   "unmatched": 0,
+   "localTotal": 43
+  },
+  "doubloons": {
+   "source": "gtavimap",
+   "local": "doubloon",
+   "rows": 99,
+   "matched": 96,
+   "unmatched": 3,
+   "localTotal": 92
+  },
+  "drone-races": {
+   "source": "gtavimap",
+   "local": "drone",
+   "rows": 41,
+   "matched": 2,
+   "unmatched": 39,
+   "localTotal": 42
+  },
+  "easter-eggs": {
+   "source": "gtavimap",
+   "local": "easter+mystery",
+   "rows": 30,
+   "matched": 20,
+   "unmatched": 10,
+   "localTotal": 223
+  },
+  "electronics": {
+   "source": "gtavimap",
+   "local": "electronics",
+   "rows": 18,
+   "matched": 17,
+   "unmatched": 1,
+   "localTotal": 18
+  },
+  "ev-chargers": {
+   "source": "gtavimap",
+   "local": "ev",
+   "rows": 126,
+   "matched": 126,
+   "unmatched": 0,
+   "localTotal": 125
+  },
+  "fast-food": {
+   "source": "gtavimap",
+   "local": "store+food",
+   "rows": 23,
+   "matched": 21,
+   "unmatched": 2,
+   "localTotal": 430
+  },
+  "ferry-terminals": {
+   "source": "gtavimap",
+   "local": "transport",
+   "rows": 2,
+   "matched": 2,
+   "unmatched": 0,
+   "localTotal": 614
+  },
+  "fishing": {
+   "source": "gtavimap",
+   "local": "fishing",
+   "rows": 34,
+   "matched": 34,
+   "unmatched": 0,
+   "localTotal": 38
+  },
+  "footwear": {
+   "source": "gta6help",
+   "local": "clothes+style",
+   "rows": 17,
+   "matched": 3,
+   "unmatched": 14,
+   "localTotal": 126
+  },
+  "formal": {
+   "source": "gta6help",
+   "local": "clothes",
+   "rows": 10,
+   "matched": 4,
+   "unmatched": 6,
+   "localTotal": 80
+  },
+  "garages": {
+   "source": "gtavimap",
+   "local": "safehouse",
+   "rows": 21,
+   "matched": 19,
+   "unmatched": 2,
+   "localTotal": 28
+  },
+  "gas-stations": {
+   "source": "gtavimap",
+   "local": "gas",
+   "rows": 57,
+   "matched": 57,
+   "unmatched": 0,
+   "localTotal": 57
+  },
+  "golf": {
+   "source": "gtavimap",
+   "local": "leisure+arcade",
+   "rows": 2,
+   "matched": 1,
+   "unmatched": 1,
+   "localTotal": 106
+  },
+  "gun-stores": {
+   "source": "gtavimap",
+   "local": "ammushop",
+   "rows": 25,
+   "matched": 23,
+   "unmatched": 2,
+   "localTotal": 24
+  },
+  "gyms": {
+   "source": "gtavimap",
+   "local": "gym",
+   "rows": 10,
+   "matched": 8,
+   "unmatched": 2,
+   "localTotal": 9
+  },
+  "illegal-operations": {
+   "source": "gtavimap",
+   "local": "gang",
+   "rows": 27,
+   "matched": 26,
+   "unmatched": 1,
+   "localTotal": 43
+  },
+  "jewelry-stores": {
+   "source": "gtavimap",
+   "local": "jewelry",
+   "rows": 20,
+   "matched": 20,
+   "unmatched": 0,
+   "localTotal": 20
+  },
+  "kenton-treasures": {
+   "source": "gtavimap",
+   "local": "treasure+underwater",
+   "rows": 7,
+   "matched": 5,
+   "unmatched": 2,
+   "localTotal": 33
+  },
+  "knife-flights": {
+   "source": "gtavimap",
+   "local": "knife",
+   "rows": 40,
+   "matched": 8,
+   "unmatched": 32,
+   "localTotal": 40
+  },
+  "liquor-stores": {
+   "source": "gtavimap",
+   "local": "store+bar",
+   "rows": 14,
+   "matched": 13,
+   "unmatched": 1,
+   "localTotal": 252
+  },
+  "luxury-watches": {
+   "source": "gtavimap",
+   "local": "watch",
+   "rows": 12,
+   "matched": 11,
+   "unmatched": 1,
+   "localTotal": 42
+  },
+  "meditations": {
+   "source": "gtavimap",
+   "local": "meditation",
+   "rows": 11,
+   "matched": 9,
+   "unmatched": 2,
+   "localTotal": 11
+  },
+  "meteorites": {
+   "source": "gtavimap",
+   "local": "meteorite",
+   "rows": 304,
+   "matched": 273,
+   "unmatched": 31,
+   "localTotal": 321
+  },
+  "mini-golf": {
+   "source": "gtavimap",
+   "local": "arcade",
+   "rows": 3,
+   "matched": 3,
+   "unmatched": 0,
+   "localTotal": 51
+  },
+  "mod-shops": {
+   "source": "gtavimap",
+   "local": "workshop",
+   "rows": 14,
+   "matched": 14,
+   "unmatched": 0,
+   "localTotal": 14
+  },
+  "murals": {
+   "source": "gtavimap",
+   "local": "mural",
+   "rows": 5,
+   "matched": 5,
+   "unmatched": 0,
+   "localTotal": 5
+  },
+  "pawn-shops": {
+   "source": "gtavimap",
+   "local": "pawn+fence",
+   "rows": 21,
+   "matched": 15,
+   "unmatched": 6,
+   "localTotal": 31
+  },
+  "pay-n-spray": {
+   "source": "gtavimap",
+   "local": "spray",
+   "rows": 19,
+   "matched": 19,
+   "unmatched": 0,
+   "localTotal": 20
+  },
+  "payday-loans": {
+   "source": "gtavimap",
+   "local": "payday",
+   "rows": 7,
+   "matched": 7,
+   "unmatched": 0,
+   "localTotal": 7
+  },
+  "playlists": {
+   "source": "gtavimap",
+   "local": "playlist",
+   "rows": 7,
+   "matched": 7,
+   "unmatched": 0,
+   "localTotal": 7
+  },
+  "pool": {
+   "source": "gtavimap",
+   "local": "arcade+leisure+bar",
+   "rows": 36,
+   "matched": 21,
+   "unmatched": 15,
+   "localTotal": 251
+  },
+  "race-challenges": {
+   "source": "gtavimap",
+   "local": "race",
+   "rows": 13,
+   "matched": 13,
+   "unmatched": 0,
+   "localTotal": 54
+  },
+  "races": {
+   "source": "gtavimap",
+   "local": "race",
+   "rows": 32,
+   "matched": 2,
+   "unmatched": 30,
+   "localTotal": 54
+  },
+  "random-events": {
+   "source": "gtavimap",
+   "local": "event+mystery",
+   "rows": 501,
+   "matched": 269,
+   "unmatched": 232,
+   "localTotal": 782
+  },
+  "reading": {
+   "source": "gtavimap",
+   "local": "magazine",
+   "rows": 92,
+   "matched": 83,
+   "unmatched": 9,
+   "localTotal": 179
+  },
+  "safes": {
+   "source": "gtavimap",
+   "local": "safe",
+   "rows": 342,
+   "matched": 335,
+   "unmatched": 7,
+   "localTotal": 316
+  },
+  "scoop-containers": {
+   "source": "gtavimap",
+   "local": "scoop",
+   "rows": 304,
+   "matched": 285,
+   "unmatched": 19,
+   "localTotal": 342
+  },
+  "shooting-ranges": {
+   "source": "gtavimap",
+   "local": "range",
+   "rows": 15,
+   "matched": 15,
+   "unmatched": 0,
+   "localTotal": 15
+  },
+  "souvenir-swimwear": {
+   "source": "gta6help",
+   "local": "clothes",
+   "rows": 24,
+   "matched": 9,
+   "unmatched": 15,
+   "localTotal": 80
+  },
+  "sportswear": {
+   "source": "gta6help",
+   "local": "clothes",
+   "rows": 11,
+   "matched": 6,
+   "unmatched": 5,
+   "localTotal": 80
+  },
+  "standout-vehicles": {
+   "source": "gtavimap",
+   "local": "vehicle",
+   "rows": 67,
+   "matched": 60,
+   "unmatched": 7,
+   "localTotal": 279
+  },
+  "street-food": {
+   "source": "gtavimap",
+   "local": "food",
+   "rows": 122,
+   "matched": 104,
+   "unmatched": 18,
+   "localTotal": 323
+  },
+  "stunt-jumps": {
+   "source": "gtavimap",
+   "local": "stunt",
+   "rows": 130,
+   "matched": 103,
+   "unmatched": 27,
+   "localTotal": 130
+  },
+  "style-magazines": {
+   "source": "gtavimap",
+   "local": "magazine",
+   "rows": 28,
+   "matched": 27,
+   "unmatched": 1,
+   "localTotal": 179
+  },
+  "tattoo-magazines": {
+   "source": "gtavimap",
+   "local": "magazine",
+   "rows": 17,
+   "matched": 16,
+   "unmatched": 1,
+   "localTotal": 179
+  },
+  "tattoos": {
+   "source": "gtavimap",
+   "local": "style",
+   "rows": 11,
+   "matched": 11,
+   "unmatched": 0,
+   "localTotal": 46
+  },
+  "thrift": {
+   "source": "gta6help",
+   "local": "clothes",
+   "rows": 5,
+   "matched": 0,
+   "unmatched": 5,
+   "localTotal": 80
+  },
+  "towable-atms": {
+   "source": "gtavimap",
+   "local": "towatm",
+   "rows": 128,
+   "matched": 128,
+   "unmatched": 0,
+   "localTotal": 123
+  },
+  "train-stations": {
+   "source": "gtavimap",
+   "local": "transport",
+   "rows": 25,
+   "matched": 22,
+   "unmatched": 3,
+   "localTotal": 614
+  },
+  "under-the-bridge": {
+   "source": "gtavimap",
+   "local": "bridge",
+   "rows": 202,
+   "matched": 104,
+   "unmatched": 98,
+   "localTotal": 202
+  },
+  "underwater": {
+   "source": "gtavimap",
+   "local": "underwater+treasure",
+   "rows": 33,
+   "matched": 24,
+   "unmatched": 9,
+   "localTotal": 33
+  },
+  "waink-scans": {
+   "source": "gtavimap",
+   "local": "waink",
+   "rows": 108,
+   "matched": 99,
+   "unmatched": 9,
+   "localTotal": 131
+  }
+ },
+ "unmatched": [
+  {
+   "slug": "ahol-street-art",
+   "source": "gtavimap",
+   "key": "game:ahol-street-art-2740d3fd",
+   "name": "Geographies of Trash - Armchairs",
+   "nearest": "ahol-street-art-051",
+   "distance": 2.4
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-6fbc9ba4",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-b1cfa4a5",
+   "name": "Arcade machines",
+   "nearest": "arcade-015",
+   "distance": 3.51
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-48245729",
+   "name": "Arcade machines",
+   "nearest": "mini-golf-003",
+   "distance": 5.64
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-e8305859",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-e36e239b",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-dafa02db",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-c1338555",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-fa76911a",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-4c78cb31",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-672945b2",
+   "name": "Arcade machines",
+   "nearest": "pool-005",
+   "distance": 4.5
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-f8a1426b",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-3513bf9a",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-bea59016",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-813e26dd",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-5b4a7232",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-71619ad6",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "arcade",
+   "source": "gtavimap",
+   "key": "game:arcade-6276e209",
+   "name": "Arcade machines",
+   "distance": null
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-fc41f669",
+   "name": "ATMs",
+   "nearest": "atm-221",
+   "distance": 1.04
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-d5378cfb",
+   "name": "ATMs",
+   "nearest": "atm-225",
+   "distance": 1.84
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-a1d47d0c",
+   "name": "ATMs",
+   "nearest": "atm-225",
+   "distance": 1.97
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-068f6f0a",
+   "name": "ATMs",
+   "nearest": "atm-225",
+   "distance": 1.53
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-87bedc01",
+   "name": "ATMs",
+   "nearest": "atm-225",
+   "distance": 1.75
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-9aabf0d0",
+   "name": "ATMs",
+   "nearest": "atm-055",
+   "distance": 7.84
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-0a663802",
+   "name": "ATMs",
+   "nearest": "atm-055",
+   "distance": 7.99
+  },
+  {
+   "slug": "atms",
+   "source": "gtavimap",
+   "key": "game:atms-0bf168eb",
+   "name": "ATMs",
+   "nearest": "atm-093",
+   "distance": 1.13
+  },
+  {
+   "slug": "banks",
+   "source": "gtavimap",
+   "key": "game:banks-237b1b31",
+   "name": "Sinfrontera National Bank",
+   "nearest": "bank-020",
+   "distance": 4.44
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-21738688",
+   "name": "Hotel Bello Champagne Bar",
+   "distance": null
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-afbe5f5b",
+   "name": "Capri Country Club Champagne Bar",
+   "nearest": "bar-028",
+   "distance": 5.5
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-23ca5aac",
+   "name": "La Costa Poolside Bar",
+   "nearest": "bar-028",
+   "distance": 2.68
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-68891c7a",
+   "name": "The Pier Hotel Poolside Bar",
+   "nearest": "bar-028",
+   "distance": 1
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-dc471352",
+   "name": "Dalton Island Club Champagne Bar",
+   "nearest": "bar-096",
+   "distance": 1.26
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-1b187824",
+   "name": "The Sumerian Lobby Bar",
+   "nearest": "bar-063",
+   "distance": 1.09
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-108d1d4a",
+   "name": "Leonida Point Champagne Bar",
+   "nearest": "bar-082",
+   "distance": 1.17
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-cc9cb5b4",
+   "name": "Leaf Links Champagne Bar",
+   "distance": null
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-a2ec550a",
+   "name": "VYB Bar",
+   "nearest": "bar-051",
+   "distance": 2.12
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-a18926c1",
+   "name": "Doigt d'Or Champagne Bar",
+   "nearest": "bar-102",
+   "distance": 1.12
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-8d9dd869",
+   "name": "Beach Rose Apartments Poolside Bar",
+   "nearest": "bar-064",
+   "distance": 2.35
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-8fda5b8f",
+   "name": "Haymarket Champagne Bar",
+   "nearest": "bar-069",
+   "distance": 1.75
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-cbde1e12",
+   "name": "The Fitz-Gerald",
+   "nearest": "bar-126",
+   "distance": 2.29
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-4316e012",
+   "name": "Annabelle Hotel Champagne Bar",
+   "nearest": "bar-076",
+   "distance": 5.7
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-9f4e9812",
+   "name": "Positano Towers Champagne Bar",
+   "nearest": "bar-076",
+   "distance": 4.83
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-8bbee33b",
+   "name": "Aurum Condos Champagne Bar",
+   "nearest": "bar-089",
+   "distance": 5.96
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-ec821694",
+   "name": "Grand Majestic Champagne Bar",
+   "nearest": "bar-094",
+   "distance": 2.83
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-1e5b4b4e",
+   "name": "Crimson Palms Champagne Bar",
+   "nearest": "bar-100",
+   "distance": 2
+  },
+  {
+   "slug": "bars-clubs",
+   "source": "gtavimap",
+   "key": "game:bars-clubs-891f1f59",
+   "name": "Maison Estaque Champagne Bar",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-077120e7",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-e7a4d40e",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-daca72de",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-abff94da",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-97ca6105",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-fe345963",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-0f5606ea",
+   "name": "Bus stops",
+   "nearest": "bus-stop-271",
+   "distance": 5.89
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-095b4d74",
+   "name": "Bus stops",
+   "nearest": "bus-stop-271",
+   "distance": 6.06
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-0d71ef92",
+   "name": "Bus stops",
+   "distance": null
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-3d053cc8",
+   "name": "Bus stops",
+   "nearest": "bus-stop-272",
+   "distance": 4.92
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-7cb1b707",
+   "name": "Bus stops",
+   "nearest": "bus-stop-272",
+   "distance": 3.62
+  },
+  {
+   "slug": "bus-stops",
+   "source": "gtavimap",
+   "key": "game:bus-stops-f3455c5b",
+   "name": "Bus stops",
+   "nearest": "bus-stop-219",
+   "distance": 3.71
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-2309b654",
+   "name": "Xero Deli - Buckskin Swamp",
+   "distance": null
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-cad8becc",
+   "name": "Mamma Cita's Cafe - Downtown",
+   "nearest": "food-and-drink-012",
+   "distance": 1.04
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-4a6328de",
+   "name": "Xero Deli - Hamlet",
+   "distance": null
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-975bf66d",
+   "name": "Ramon's Groceries Deli",
+   "nearest": "cafe-takeout-005",
+   "distance": 3.29
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-cd59b7a2",
+   "name": "Tucker's Citrus Farms Cafe",
+   "nearest": "cafe-takeout-079",
+   "distance": 2.83
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-721c779d",
+   "name": "Vetiver Minimarket Deli",
+   "nearest": "cafe-takeout-012",
+   "distance": 2
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-67238a3e",
+   "name": "Xero Deli - Big Pine",
+   "nearest": "cafe-takeout-103",
+   "distance": 3.92
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-48724915",
+   "name": "Xero Deli - Rockridge",
+   "nearest": "L195",
+   "distance": 2.43
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-64b5e4c6",
+   "name": "RON Stop'N'Snack - Bayside",
+   "nearest": "street-food-126",
+   "distance": 5.82
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-a3072138",
+   "name": "Ajax Gym Poolside Bar",
+   "nearest": "food-and-drink-016",
+   "distance": 2.05
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-d3953026",
+   "name": "Ajax Gym Deli/Cafe",
+   "nearest": "food-and-drink-016",
+   "distance": 2.7
+  },
+  {
+   "slug": "cafes",
+   "source": "gtavimap",
+   "key": "game:cafes-246869f3",
+   "name": "Zenith at the Y Hotel",
+   "distance": null
+  },
+  {
+   "slug": "car-meets",
+   "source": "gta6help",
+   "key": "car-meet:capri",
+   "name": "Car meet: Capri",
+   "x": 305.75,
+   "y": 516.688,
+   "distance": null
+  },
+  {
+   "slug": "car-meets",
+   "source": "gta6help",
+   "key": "car-meet:gloriana-key",
+   "name": "Hit 'n' Run meet: Gloriana Key",
+   "x": 530.719,
+   "y": 569.375,
+   "distance": null
+  },
+  {
+   "slug": "car-meets",
+   "source": "gta6help",
+   "key": "car-meet:la-perle-hit-n-run",
+   "name": "Hit 'n' Run meet: La Perle",
+   "x": 491.75,
+   "y": 452.188,
+   "distance": null
+  },
+  {
+   "slug": "car-meets",
+   "source": "gta6help",
+   "key": "car-meet:ocean-beach",
+   "name": "Hit 'n' Run meet: Ocean Beach",
+   "x": 557.406,
+   "y": 473.75,
+   "distance": null
+  },
+  {
+   "slug": "car-meets",
+   "source": "gta6help",
+   "key": "car-meet:salton",
+   "name": "Hit 'n' Run meet: Salton",
+   "x": 465.125,
+   "y": 507.313,
+   "distance": null
+  },
+  {
+   "slug": "cards-amhero",
+   "source": "gtavimap",
+   "key": "game:cards-amhero-3347e36b",
+   "name": "Immigrantasma - Red",
+   "nearest": "card-right-wing-002",
+   "distance": 1.13
+  },
+  {
+   "slug": "cards-amhero",
+   "source": "gtavimap",
+   "key": "game:cards-amhero-200ce389",
+   "name": "Right Wing - Blue",
+   "nearest": "card-right-wing-001",
+   "distance": 2.19
+  },
+  {
+   "slug": "cards-amhero",
+   "source": "gtavimap",
+   "key": "game:cards-amhero-61d28d3e",
+   "name": "President Quinn - Blue",
+   "nearest": "card-right-wing-024",
+   "distance": 2.66
+  },
+  {
+   "slug": "cards-amhero",
+   "source": "gtavimap",
+   "key": "game:cards-amhero-bbe3cf2d",
+   "name": "President Blunt - Red",
+   "nearest": "card-right-wing-023",
+   "distance": 1.51
+  },
+  {
+   "slug": "cards-bywrestling",
+   "source": "gtavimap",
+   "key": "game:cards-bywrestling-e1882692",
+   "name": "J.D. Wild - Standard",
+   "nearest": "collectible-card-094",
+   "distance": 1.13
+  },
+  {
+   "slug": "cards-corkers",
+   "source": "gtavimap",
+   "key": "game:cards-corkers-7b2e857f",
+   "name": "Xavier Gomez - Standard",
+   "nearest": "card-los-santos-corkers-008",
+   "distance": 2.71
+  },
+  {
+   "slug": "cards-corkers",
+   "source": "gtavimap",
+   "key": "game:cards-corkers-e354d417",
+   "name": "Jesus De Fuente - Standard",
+   "nearest": "card-americas-next-top-hooker-001",
+   "distance": 3.39
+  },
+  {
+   "slug": "cards-corkers",
+   "source": "gtavimap",
+   "key": "game:cards-corkers-b32f96af",
+   "name": "Anthony Herndon - Bronze",
+   "nearest": "collectible-card-093",
+   "distance": 1.04
+  },
+  {
+   "slug": "cards-eduni",
+   "source": "gtavimap",
+   "key": "game:cards-eduni-6a8c29a1",
+   "name": "Femi-Nemesis - Bronze",
+   "nearest": "collectible-card-100",
+   "distance": 1.48
+  },
+  {
+   "slug": "cards-eduni",
+   "source": "gtavimap",
+   "key": "game:cards-eduni-83d05319",
+   "name": "Funny Bones - Orange",
+   "nearest": "card-ed-comics-001",
+   "distance": 1.1
+  },
+  {
+   "slug": "cards-hooker",
+   "source": "gtavimap",
+   "key": "game:cards-hooker-0f7b3f64",
+   "name": "Bambi - Standard",
+   "nearest": "card-vice-city-flamingos-026",
+   "distance": 3.57
+  },
+  {
+   "slug": "cards-hooker",
+   "source": "gtavimap",
+   "key": "game:cards-hooker-74bc1c59",
+   "name": "Chastity - Standard",
+   "nearest": "card-vice-city-narcos-007",
+   "distance": 2.12
+  },
+  {
+   "slug": "cards-manatees",
+   "source": "gtavimap",
+   "key": "game:cards-manatees-368eacf9",
+   "name": "Georgie Macklerath - Bronze",
+   "nearest": "card-vice-city-manatees-003",
+   "distance": 1.4
+  },
+  {
+   "slug": "cards-panic",
+   "source": "gtavimap",
+   "key": "game:cards-panic-ef92396e",
+   "name": "Jackson Belton - Standard",
+   "nearest": "card-liberty-city-penetrators-019",
+   "distance": 3.02
+  },
+  {
+   "slug": "cards-panic",
+   "source": "gtavimap",
+   "key": "game:cards-panic-238fbb4c",
+   "name": "Lloyd Robinson - Standard",
+   "nearest": "card-vice-city-club-de-futbol-019",
+   "distance": 1.95
+  },
+  {
+   "slug": "cards-panic",
+   "source": "gtavimap",
+   "key": "game:cards-panic-8b3d5cad",
+   "name": "Terrance Ericks - Silver",
+   "nearest": "card-backyard-wrestling-025",
+   "distance": 1.11
+  },
+  {
+   "slug": "cards-penetrators",
+   "source": "gtavimap",
+   "key": "game:cards-penetrators-025f1bf3",
+   "name": "Noah Marcus - Gold",
+   "nearest": "collectible-card-106",
+   "distance": 1.09
+  },
+  {
+   "slug": "cards-pounders",
+   "source": "gtavimap",
+   "key": "game:cards-pounders-d8685e27",
+   "name": "Laki Maivia - Silver",
+   "nearest": "card-americas-next-top-hooker-024",
+   "distance": 2.1
+  },
+  {
+   "slug": "cards-pounders",
+   "source": "gtavimap",
+   "key": "game:cards-pounders-bd6ee6c2",
+   "name": "Maximus Goldbart - Yellow",
+   "nearest": "card-los-santos-pounders-011",
+   "distance": 2.18
+  },
+  {
+   "slug": "cards-pounders",
+   "source": "gtavimap",
+   "key": "game:cards-pounders-d31a7882",
+   "name": "Granian Beach - Standard",
+   "nearest": "collectible-card-110",
+   "distance": 1.24
+  },
+  {
+   "slug": "cards-ratface",
+   "source": "gtavimap",
+   "key": "game:cards-ratface-813c946a",
+   "name": "Captain Kreuks - Blue",
+   "nearest": "card-legends-of-ratface-009",
+   "distance": 2.25
+  },
+  {
+   "slug": "cards-ratface",
+   "source": "gtavimap",
+   "key": "game:cards-ratface-8c3cfbc5",
+   "name": "Captain Kreuks - Maroon",
+   "nearest": "card-legends-of-ratface-001",
+   "distance": 1.46
+  },
+  {
+   "slug": "cards-swingers",
+   "source": "gtavimap",
+   "key": "game:cards-swingers-88a7fb5d",
+   "name": "Seo-Jun Kim - Standard",
+   "nearest": "card-los-santos-corkers-030",
+   "distance": 1.92
+  },
+  {
+   "slug": "cards-swingers",
+   "source": "gtavimap",
+   "key": "game:cards-swingers-7601cf21",
+   "name": "Steven Kendricks - Standard",
+   "nearest": "card-liberty-city-swingers-025",
+   "distance": 5.73
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:This / That, Decor District",
+   "name": "This / That",
+   "x": 501.344,
+   "y": 437.656,
+   "nearest": "clothing-014",
+   "distance": 3.96
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Slinger, Decor District",
+   "name": "Slinger",
+   "x": 498.125,
+   "y": 444.5,
+   "nearest": "clothing-013",
+   "distance": 3.87
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Slinger, Downtown",
+   "name": "Slinger",
+   "x": 484.813,
+   "y": 519,
+   "nearest": "clothing-009",
+   "distance": 3.92
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:This / That, Ocean Beach 1",
+   "name": "This / That",
+   "x": 562.969,
+   "y": 492.031,
+   "nearest": "clothing-sportswear-001",
+   "distance": 3.53
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:This / That, Ocean Beach 2",
+   "name": "This / That",
+   "x": 562.188,
+   "y": 515,
+   "nearest": "clothing-019",
+   "distance": 3.55
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Slinger, Peacock Bay",
+   "name": "Slinger",
+   "x": 468.313,
+   "y": 561.313,
+   "nearest": "clothing-035",
+   "distance": 3.48
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Slinger, Tequesta",
+   "name": "Slinger",
+   "x": 480.781,
+   "y": 542.375,
+   "nearest": "clothing-008",
+   "distance": 4.01
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Drip Drops",
+   "name": "Drip Drops",
+   "x": 477.188,
+   "y": 463.438,
+   "nearest": "clothing-012",
+   "distance": 3.89
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Urban Legendz",
+   "name": "Urban Legendz",
+   "x": 488.875,
+   "y": 473.5,
+   "nearest": "clothing-011",
+   "distance": 3.69
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Suburban",
+   "name": "Suburban",
+   "x": 491.688,
+   "y": 511.375,
+   "nearest": "clothing-010",
+   "distance": 3.92
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:Mid, Waning Sands",
+   "name": "Mid",
+   "x": 503.75,
+   "y": 384.094,
+   "nearest": "clothing-042",
+   "distance": 3.04
+  },
+  {
+   "slug": "casual-street",
+   "source": "gta6help",
+   "key": "casual-street:This / That, Waning Sands",
+   "name": "This / That",
+   "x": 501.344,
+   "y": 386.5,
+   "nearest": "clothing-020",
+   "distance": 3.81
+  },
+  {
+   "slug": "cocaine-flamingos",
+   "source": "gtavimap",
+   "key": "game:cocaine-flamingos-cc42a238",
+   "name": "Cocaine Flamingo",
+   "nearest": "cocaine-flamingo-009",
+   "distance": 1.13
+  },
+  {
+   "slug": "cocaine-flamingos",
+   "source": "gtavimap",
+   "key": "game:cocaine-flamingos-0bfb003b",
+   "name": "Cocaine Flamingo",
+   "nearest": "hidden-package-044",
+   "distance": 1.5
+  },
+  {
+   "slug": "cocaine-flamingos",
+   "source": "gtavimap",
+   "key": "game:cocaine-flamingos-aeb4e9d6",
+   "name": "Cocaine Flamingo",
+   "nearest": "hidden-package-142",
+   "distance": 1.74
+  },
+  {
+   "slug": "cocaine-flamingos",
+   "source": "gtavimap",
+   "key": "game:cocaine-flamingos-ef4fb093",
+   "name": "Cocaine Flamingo",
+   "nearest": "hidden-package-157",
+   "distance": 1.25
+  },
+  {
+   "slug": "cocaine-flamingos",
+   "source": "gtavimap",
+   "key": "game:cocaine-flamingos-18d44b30",
+   "name": "Cocaine Flamingo",
+   "nearest": "cocaine-flamingo-030",
+   "distance": 1.72
+  },
+  {
+   "slug": "cocaine-flamingos",
+   "source": "gtavimap",
+   "key": "game:cocaine-flamingos-70d850e8",
+   "name": "Cocaine Flamingo",
+   "nearest": "hidden-package-071",
+   "distance": 1.01
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-28c5b496",
+   "name": "Moses Vehicle: Western Nightblade",
+   "nearest": "standout-vehicle-185",
+   "distance": 2.75
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-c3ea0266",
+   "name": "Randy Vehicle: '96 Pegassi Infernus",
+   "nearest": "standout-vehicle-236",
+   "distance": 2.91
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-431a269a",
+   "name": "Randy Vehicle: Ascot Paragon",
+   "distance": null
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-2b522061",
+   "name": "Moses Vehicle: '74 Declasse Vamos",
+   "distance": null
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-c64a3f35",
+   "name": "Randy Vehicle: Pegassi Tempesta",
+   "nearest": "standout-vehicle-306",
+   "distance": 2.6
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-63e8a84f",
+   "name": "Randy Vehicle: Granforma Zorrusso",
+   "distance": null
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-aebfada1",
+   "name": "Moses Vehicle: '85 Karin Futo",
+   "distance": null
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-45c085df",
+   "name": "Moses Vehicle: '82 Canis Crawler",
+   "nearest": "standout-vehicle-146",
+   "distance": 1.64
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-1b996c5b",
+   "name": "Moses Vehicle: Declasse Yosemite 1500",
+   "nearest": "standout-vehicle-099",
+   "distance": 2.36
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-5753f26a",
+   "name": "Moses Vehicle: Annis Hellion",
+   "nearest": "standout-vehicle-118",
+   "distance": 1.8
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-7c474b15",
+   "name": "Randy Vehicle: Bravado Banshee",
+   "nearest": "standout-vehicle-064",
+   "distance": 2.02
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-e4a55625",
+   "name": "Randy Vehicle: Piccia Furia",
+   "nearest": "standout-vehicle-068",
+   "distance": 3.64
+  },
+  {
+   "slug": "contact-cars",
+   "source": "gtavimap",
+   "key": "game:contact-cars-7cb0aec1",
+   "name": "Moses Vehicle: '77 BF Bandito",
+   "distance": null
+  },
+  {
+   "slug": "convenience-stores",
+   "source": "gtavimap",
+   "key": "game:convenience-stores-a685ec57",
+   "name": "Big Shots",
+   "nearest": "food-and-drink-017",
+   "distance": 4.44
+  },
+  {
+   "slug": "convenience-stores",
+   "source": "gtavimap",
+   "key": "game:convenience-stores-16d4616d",
+   "name": "Islanddreams Boatcharter",
+   "distance": null
+  },
+  {
+   "slug": "convenience-stores",
+   "source": "gtavimap",
+   "key": "game:convenience-stores-7e6496f6",
+   "name": "Tropik Haze",
+   "nearest": "convenience-store-033",
+   "distance": 6.55
+  },
+  {
+   "slug": "convenience-stores",
+   "source": "gtavimap",
+   "key": "game:convenience-stores-5c77b784",
+   "name": "Eris",
+   "distance": null
+  },
+  {
+   "slug": "doubloons",
+   "source": "gtavimap",
+   "key": "game:doubloons-e05c227f",
+   "name": "Doubloons",
+   "nearest": "doubloon-092",
+   "distance": 1.15
+  },
+  {
+   "slug": "doubloons",
+   "source": "gtavimap",
+   "key": "game:doubloons-ec64191e",
+   "name": "Doubloons",
+   "nearest": "doubloon-008",
+   "distance": 1.03
+  },
+  {
+   "slug": "doubloons",
+   "source": "gtavimap",
+   "key": "game:doubloons-a09c1a81",
+   "name": "Doubloons",
+   "nearest": "treasure-059",
+   "distance": 1.01
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-801fb96e",
+   "name": "Allied Crystal",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-c2c962e1",
+   "name": "Captain O'Malley Marina",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-4e705398",
+   "name": "Waste Transfer Services",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-c4c9163a",
+   "name": "Apollo Aggregates",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-8463f915",
+   "name": "Navitrak",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-5beb8551",
+   "name": "Future Leonida Art Museum",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-51b3ed09",
+   "name": "Deep Roots",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-995d1d7a",
+   "name": "Kowaachobee Village",
+   "nearest": "drone-race-022",
+   "distance": 3.07
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-a371bf5f",
+   "name": "Capri Train Station",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-6170cda8",
+   "name": "Capri Lake",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-0c329081",
+   "name": "Ravella Drive",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-525d26c7",
+   "name": "Avarice Petroleum",
+   "nearest": "drone-race-036",
+   "distance": 3.49
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-88a2102b",
+   "name": "Ivory Towers",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-b7758cf7",
+   "name": "The Jamaica",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-df5d9357",
+   "name": "Camp Moonflower",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-8f50966f",
+   "name": "Swampy Sal's Safari Park",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-46cc57a3",
+   "name": "Red Apple Orchard",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-85f3d863",
+   "name": "Manifest Canyon",
+   "nearest": "drone-race-012",
+   "distance": 4.25
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-c076b0a7",
+   "name": "Leaf Links",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-fbe8faf0",
+   "name": "Abandoned Mining Pit",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-73930f97",
+   "name": "Tallaloko Lakeside Resort",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-8a9f5ee7",
+   "name": "Leonida RC Raceway",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-649bf62a",
+   "name": "Millport",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-80bca74a",
+   "name": "Rushwood Logging",
+   "nearest": "drone-race-006",
+   "distance": 6.04
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-014f3a0e",
+   "name": "Power Station North",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-4626f1a9",
+   "name": "Power Station South",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-dc03e0fb",
+   "name": "Draper Island Terminal",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-8854b406",
+   "name": "Power Station South",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-5512c89a",
+   "name": "Port Gellhorn",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-b75ce974",
+   "name": "Shoreline Market",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-28f22476",
+   "name": "Tisha-Wocka Flea Market",
+   "nearest": "drone-race-026",
+   "distance": 3.93
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-1a6983ec",
+   "name": "St. Vitus Medical Center",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-80384e7a",
+   "name": "Wildland Zoo",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-9a960857",
+   "name": "Thundergolf",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-8ec09c09",
+   "name": "Evergreen Mall",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-55cb8001",
+   "name": "Hot Skidz",
+   "nearest": "drone-race-013",
+   "distance": 3.38
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-15ec6253",
+   "name": "Vice Regal Hotel",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-2bff75a9",
+   "name": "Watson Bay",
+   "distance": null
+  },
+  {
+   "slug": "drone-races",
+   "source": "gtavimap",
+   "key": "game:drone-races-c48cd297",
+   "name": "Draper Refinery West",
+   "distance": null
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-386b93c2",
+   "name": "Presidential Bunkers: Friends of Freedom Memorial",
+   "distance": null
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-18e5d2cb",
+   "name": "UFO Abduction: Abandoned Car (South Gellhorn)",
+   "distance": null
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-f0ba7263",
+   "name": "Grayson Ghost Cat: Ghost Cat - Marlin's Bait Shop",
+   "nearest": "easter-egg-048",
+   "distance": 2.59
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-dc3f6f73",
+   "name": "UFO Abduction: Abandoned Car",
+   "nearest": "easter-egg-099",
+   "distance": 8.36
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-a4d76ae3",
+   "name": "Freddie's Bunker: Freddie’s Compound",
+   "distance": null
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-6b48bbb5",
+   "name": "Grayson Ghost Cat: Ghost Cat - Ledford Motorcycles",
+   "nearest": "easter-egg-135",
+   "distance": 1.82
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-9382bdcb",
+   "name": "Presidential Bunkers: Big Pine Bunker",
+   "distance": null
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-77798138",
+   "name": "Skunk Ape: Cottonmouth Lake Trail",
+   "distance": null
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-231d61bb",
+   "name": "Giant Crab: Boathouse",
+   "nearest": "hidden-package-128",
+   "distance": 1.53
+  },
+  {
+   "slug": "easter-eggs",
+   "source": "gtavimap",
+   "key": "game:easter-eggs-d1c90069",
+   "name": "Arthur Morgan's Hat: Orchard Avenue Yard Sale",
+   "nearest": "easter-egg-040",
+   "distance": 1.08
+  },
+  {
+   "slug": "electronics",
+   "source": "gtavimap",
+   "key": "game:electronics-48fd2117",
+   "name": "Gadget Jim's Wholesale Electronics",
+   "nearest": "electronics-016",
+   "distance": 2.26
+  },
+  {
+   "slug": "fast-food",
+   "source": "gtavimap",
+   "key": "game:fast-food-36882ecc",
+   "name": "Chacey's - Ocean Beach",
+   "nearest": "cafe-takeout-091",
+   "distance": 1.33
+  },
+  {
+   "slug": "fast-food",
+   "source": "gtavimap",
+   "key": "game:fast-food-dbc65fa6",
+   "name": "Burger Shot - Ocean Beach",
+   "nearest": "cafe-takeout-091",
+   "distance": 1.24
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Callus, Capri",
+   "name": "Callus",
+   "x": 292.281,
+   "y": 500.063,
+   "nearest": "clothing-034",
+   "distance": 3.04
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:WHS, Downtown 2",
+   "name": "WHS",
+   "x": 498.938,
+   "y": 502.5,
+   "nearest": "footwear-005",
+   "distance": 3.86
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Podium Sports, Downtown",
+   "name": "Podium Sports",
+   "x": 498.938,
+   "y": 506.531,
+   "nearest": "clothing-050",
+   "distance": 3.41
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:WHS, Downtown 1",
+   "name": "WHS",
+   "x": 491.281,
+   "y": 512.188,
+   "nearest": "footwear-003",
+   "distance": 3.88
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:WHS, Little Cuba",
+   "name": "WHS",
+   "x": 471.938,
+   "y": 508.156,
+   "nearest": "footwear-015",
+   "distance": 3.8
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Flip Flop House",
+   "name": "Flip Flop House",
+   "x": 432.875,
+   "y": 694.219,
+   "nearest": "footwear-001",
+   "distance": 4
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Callus, Ocean Beach 1",
+   "name": "Callus",
+   "x": 553.719,
+   "y": 469.875,
+   "nearest": "footwear-007",
+   "distance": 3.84
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Podium Sports, Ocean Beach 1",
+   "name": "Podium Sports",
+   "x": 554.094,
+   "y": 469.875,
+   "nearest": "footwear-007",
+   "distance": 3.52
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Callus, Ocean Beach 2",
+   "name": "Callus",
+   "x": 563.781,
+   "y": 490.438,
+   "nearest": "clothing-sportswear-001",
+   "distance": 3.81
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:WHS, Port Gellhorn",
+   "name": "WHS",
+   "x": 310.438,
+   "y": 388.531,
+   "nearest": "footwear-014",
+   "distance": 3.25
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Podium Sports, Southside",
+   "name": "Podium Sports",
+   "x": 454.625,
+   "y": 585.875,
+   "nearest": "clothing-006",
+   "distance": 3.14
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Podium Sports, Tequesta",
+   "name": "Podium Sports",
+   "x": 480.406,
+   "y": 541.156,
+   "nearest": "footwear-016",
+   "distance": 3.79
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Callus, Waning Sands",
+   "name": "Callus",
+   "x": 501.344,
+   "y": 384.094,
+   "nearest": "footwear-013",
+   "distance": 3.85
+  },
+  {
+   "slug": "footwear",
+   "source": "gta6help",
+   "key": "footwear:Podium Sports, Waning Sands",
+   "name": "Podium Sports",
+   "x": 500.156,
+   "y": 386.094,
+   "nearest": "footwear-012",
+   "distance": 3.81
+  },
+  {
+   "slug": "formal",
+   "source": "gta6help",
+   "key": "formal:Ferruccio Tucci, Decor District",
+   "name": "Ferruccio Tucci",
+   "x": 500.938,
+   "y": 440.875,
+   "nearest": "clothing-041",
+   "distance": 3.96
+  },
+  {
+   "slug": "formal",
+   "source": "gta6help",
+   "key": "formal:Nola, Decor District",
+   "name": "Nola",
+   "x": 501.344,
+   "y": 442.094,
+   "nearest": "clothing-041",
+   "distance": 3.14
+  },
+  {
+   "slug": "formal",
+   "source": "gta6help",
+   "key": "formal:Ferruccio Tucci, Ocean Beach 2",
+   "name": "Ferruccio Tucci",
+   "x": 558.125,
+   "y": 469.063,
+   "nearest": "clothing-065",
+   "distance": 3.91
+  },
+  {
+   "slug": "formal",
+   "source": "gta6help",
+   "key": "formal:Ferruccio Tucci, Ocean Beach 1",
+   "name": "Ferruccio Tucci",
+   "x": 566.594,
+   "y": 488.813,
+   "nearest": "clothing-037",
+   "distance": 4.03
+  },
+  {
+   "slug": "formal",
+   "source": "gta6help",
+   "key": "formal:Nola, Peacock Bay",
+   "name": "Nola",
+   "x": 467.938,
+   "y": 561.313,
+   "nearest": "clothing-035",
+   "distance": 3.81
+  },
+  {
+   "slug": "formal",
+   "source": "gta6help",
+   "key": "formal:Ferruccio Tucci, Waning Sands",
+   "name": "Ferruccio Tucci",
+   "x": 502.563,
+   "y": 383.688,
+   "nearest": "clothing-042",
+   "distance": 4.29
+  },
+  {
+   "slug": "garages",
+   "source": "gtavimap",
+   "key": "game:garages-074a5056",
+   "name": "Scuttlebutt Drive Garage",
+   "nearest": "garage-015",
+   "distance": 4.46
+  },
+  {
+   "slug": "garages",
+   "source": "gtavimap",
+   "key": "game:garages-e55f2cbd",
+   "name": "Paradise Garage",
+   "distance": null
+  },
+  {
+   "slug": "golf",
+   "source": "gtavimap",
+   "key": "game:golf-5bc633f2",
+   "name": "Leaf Links Golf Course",
+   "distance": null
+  },
+  {
+   "slug": "gun-stores",
+   "source": "gtavimap",
+   "key": "game:gun-stores-5afe9a29",
+   "name": "Griffin Range",
+   "distance": null
+  },
+  {
+   "slug": "gun-stores",
+   "source": "gtavimap",
+   "key": "game:gun-stores-20a6fd11",
+   "name": "Rodgers Ranch",
+   "distance": null
+  },
+  {
+   "slug": "gyms",
+   "source": "gtavimap",
+   "key": "game:gyms-944667a1",
+   "name": "Penthouse Gym",
+   "distance": null
+  },
+  {
+   "slug": "gyms",
+   "source": "gtavimap",
+   "key": "game:gyms-50d812df",
+   "name": "Aichi Condominiums Outdoor Gym",
+   "nearest": "gym-004",
+   "distance": 1.01
+  },
+  {
+   "slug": "illegal-operations",
+   "source": "gtavimap",
+   "key": "game:illegal-operations-383fe84e",
+   "name": "M7: Weed Grow",
+   "nearest": "gang-operation-010",
+   "distance": 1.01
+  },
+  {
+   "slug": "kenton-treasures",
+   "source": "gtavimap",
+   "key": "game:kenton-treasures-ca10bb69",
+   "name": "Belpoint Strait",
+   "nearest": "shipwreck-007",
+   "distance": 1.56
+  },
+  {
+   "slug": "kenton-treasures",
+   "source": "gtavimap",
+   "key": "game:kenton-treasures-2991c620",
+   "name": "Bobcat Dive Site",
+   "nearest": "shipwreck-003",
+   "distance": 2.25
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-d606a6ec",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-007",
+   "distance": 1.25
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-93a04243",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-008",
+   "distance": 2.21
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-3bbc2fe2",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-010",
+   "distance": 1.86
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-01683e49",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-011",
+   "distance": 1.73
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-9fd72518",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-012",
+   "distance": 1.7
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-3d70a4ac",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-013",
+   "distance": 1.5
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-6f6d1629",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-015",
+   "distance": 1.18
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-82ee9b09",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-016",
+   "distance": 1.28
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-efb9b9dc",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-018",
+   "distance": 1.14
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-a65a894a",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-019",
+   "distance": 1.63
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-089be1b7",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-021",
+   "distance": 1.15
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-42434512",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-026",
+   "distance": 1.15
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-f3df025f",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-009",
+   "distance": 2.13
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-30538a68",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-014",
+   "distance": 1.65
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-ebc75254",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-017",
+   "distance": 1.77
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-988d364a",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-037",
+   "distance": 1.44
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-7f8729cf",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-035",
+   "distance": 1.37
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-755b7f1e",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-036",
+   "distance": 1.32
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-37c0208e",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-038",
+   "distance": 1.68
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-07bb147b",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-039",
+   "distance": 1.34
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-5c4d1364",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-040",
+   "distance": 1.4
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-827b6f73",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-027",
+   "distance": 1.17
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-83cd896c",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-031",
+   "distance": 1.14
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-4a195558",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-032",
+   "distance": 1.59
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-c25c4a99",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-033",
+   "distance": 1.76
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-9813744d",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-034",
+   "distance": 1.89
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-cc4f48c6",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-001",
+   "distance": 2.28
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-453d925f",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-002",
+   "distance": 1.76
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-4e6752e6",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-003",
+   "distance": 1.77
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-294d2644",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-004",
+   "distance": 2.05
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-5cfed699",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-005",
+   "distance": 1.84
+  },
+  {
+   "slug": "knife-flights",
+   "source": "gtavimap",
+   "key": "game:knife-flights-7663ee3b",
+   "name": "Knife Flight",
+   "nearest": "knife-flight-006",
+   "distance": 1.17
+  },
+  {
+   "slug": "liquor-stores",
+   "source": "gtavimap",
+   "key": "game:liquor-stores-e2cbd819",
+   "name": "Three Sheets Liquor",
+   "distance": null
+  },
+  {
+   "slug": "luxury-watches",
+   "source": "gtavimap",
+   "key": "game:luxury-watches-cb280e24",
+   "name": "Crowex Octane 'Midas' - Leonida Carrier Warehouse",
+   "nearest": "luxury-watch-019",
+   "distance": 1.43
+  },
+  {
+   "slug": "meditations",
+   "source": "gtavimap",
+   "key": "game:meditations-1259c203",
+   "name": "Worn Stone Meditation",
+   "nearest": "meditation-004",
+   "distance": 3.05
+  },
+  {
+   "slug": "meditations",
+   "source": "gtavimap",
+   "key": "game:meditations-15ad2f7b",
+   "name": "Seaside Meditation",
+   "nearest": "meditation-009",
+   "distance": 4.33
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-c70f399a",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-138",
+   "distance": 1.2
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-b8cf4be1",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-125",
+   "distance": 1.54
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-63e3d290",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-085",
+   "distance": 1.03
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-6e8c5ab2",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-083",
+   "distance": 1.11
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-24b65dbb",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-064",
+   "distance": 1.8
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-c3c4e23c",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-139",
+   "distance": 1.01
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-8c15b85d",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-123",
+   "distance": 1.52
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-cda7ae20",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-317",
+   "distance": 1.52
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-6836f944",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-068",
+   "distance": 1.24
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-32dc07a7",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-142",
+   "distance": 2.64
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-0e2313ef",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-157",
+   "distance": 1.03
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-98bc9df3",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-303",
+   "distance": 3.79
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-50cbd6b0",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-152",
+   "distance": 2.24
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-138af9fd",
+   "name": "Meteorite Fragment - Mountain Campsite",
+   "nearest": "meteorite-006",
+   "distance": 1.77
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-fde1f38e",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-010",
+   "distance": 1.19
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-65b5c4c3",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-101",
+   "distance": 2.33
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-74369d27",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-112",
+   "distance": 1.67
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-c9e4259c",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-061",
+   "distance": 2.13
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-e8203ec9",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-078",
+   "distance": 1.21
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-289fdaa9",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-169",
+   "distance": 1.01
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-64bf07ce",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-116",
+   "distance": 1.04
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-b93a8240",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-314",
+   "distance": 1.17
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-58881b99",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-314",
+   "distance": 1.46
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-2b2f2e27",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-049",
+   "distance": 1.68
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-6167ba00",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-099",
+   "distance": 1.38
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-91ebefdf",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-319",
+   "distance": 3.02
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-5bcc1afc",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-092",
+   "distance": 1.46
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-a9dc3b7d",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-092",
+   "distance": 1.32
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-62952c49",
+   "name": "Meteorite - Underwater Research",
+   "nearest": "meteorite-092",
+   "distance": 1.35
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-32bcaedb",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-154",
+   "distance": 1.13
+  },
+  {
+   "slug": "meteorites",
+   "source": "gtavimap",
+   "key": "game:meteorites-fc9516a8",
+   "name": "Meteorite Fragment",
+   "nearest": "meteorite-117",
+   "distance": 1.28
+  },
+  {
+   "slug": "pawn-shops",
+   "source": "gtavimap",
+   "key": "game:pawn-shops-3f043bad",
+   "name": "Pawn & Gun - Crosstown",
+   "distance": null
+  },
+  {
+   "slug": "pawn-shops",
+   "source": "gtavimap",
+   "key": "game:pawn-shops-75ab5e7a",
+   "name": "Hamlet Traders",
+   "distance": null
+  },
+  {
+   "slug": "pawn-shops",
+   "source": "gtavimap",
+   "key": "game:pawn-shops-c17eea24",
+   "name": "Zenon's Pawn Shop",
+   "distance": null
+  },
+  {
+   "slug": "pawn-shops",
+   "source": "gtavimap",
+   "key": "game:pawn-shops-0f827167",
+   "name": "Martez Empeños",
+   "nearest": "fence-013",
+   "distance": 1.42
+  },
+  {
+   "slug": "pawn-shops",
+   "source": "gtavimap",
+   "key": "game:pawn-shops-c7384cc4",
+   "name": "Pawn & Gun - Port Gellhorn",
+   "nearest": "fence-007",
+   "distance": 3.98
+  },
+  {
+   "slug": "pawn-shops",
+   "source": "gtavimap",
+   "key": "game:pawn-shops-0803d056",
+   "name": "Vice City Gun & Pawn",
+   "nearest": "smash-n-grab-017",
+   "distance": 2.85
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-3ebf04f4",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-156c9635",
+   "name": "Pool tables",
+   "nearest": "bar-028",
+   "distance": 2.15
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-0075637c",
+   "name": "Pool tables",
+   "nearest": "L1064",
+   "distance": 8.64
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-4ca287bd",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-5132b98a",
+   "name": "Pool tables",
+   "nearest": "bar-141",
+   "distance": 3.92
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-e81f5138",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-7e078875",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-389f51e0",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-b2420617",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-898a67c7",
+   "name": "Pool tables",
+   "nearest": "bar-090",
+   "distance": 3.78
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-69e799eb",
+   "name": "Pool tables",
+   "nearest": "bar-090",
+   "distance": 3.9
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-df069635",
+   "name": "Pool tables",
+   "nearest": "bar-088",
+   "distance": 3.65
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-7bae8ace",
+   "name": "Pool tables",
+   "nearest": "pool-009",
+   "distance": 1.11
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-adbc7b05",
+   "name": "Pool tables",
+   "distance": null
+  },
+  {
+   "slug": "pool",
+   "source": "gtavimap",
+   "key": "game:pool-8c4ea30e",
+   "name": "Pool tables",
+   "nearest": "bar-100",
+   "distance": 2.29
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-7f21716c",
+   "name": "Ambrosia Raceway Park",
+   "nearest": "race-024",
+   "distance": 1.79
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-858cee9c",
+   "name": "Ambrosia Raceway Park: Figure 8",
+   "nearest": "race-024",
+   "distance": 1.71
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-ef4d5360",
+   "name": "Ambrosia Raceway Park: Oval",
+   "nearest": "race-024",
+   "distance": 1.32
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-53a9de07",
+   "name": "Hit 'n' Run VC: Freeway Run",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-3f10e8bc",
+   "name": "Hit 'n' Run VC: The Tunnel",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-3960770b",
+   "name": "Hit 'n' Run VC: Mural Tour",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-8d555691",
+   "name": "Gellhorn Raceway",
+   "nearest": "race-036",
+   "distance": 1.07
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-b449a9a2",
+   "name": "Gellhorn Raceway: Rallycross Loop",
+   "nearest": "race-038",
+   "distance": 4.77
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-911c258d",
+   "name": "Gellhorn Raceway",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-d03322af",
+   "name": "Hit 'n' Run VC: Port Cruise",
+   "nearest": "race-047",
+   "distance": 2.68
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-00a57a5d",
+   "name": "Boone Speedway",
+   "nearest": "race-051",
+   "distance": 1.14
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-c5615cab",
+   "name": "Thrillbilly Mud Club: Skid Loop",
+   "nearest": "race-011",
+   "distance": 1.29
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-ec2cca37",
+   "name": "Thrillbilly Mud Club: Figure 8 Blitz",
+   "nearest": "race-009",
+   "distance": 1.84
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-fc2ed017",
+   "name": "Thrillbilly Mud Club",
+   "nearest": "race-021",
+   "distance": 3.43
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-67caa523",
+   "name": "Thrillbilly Mud Club: Hog Hustle",
+   "nearest": "race-025",
+   "distance": 5.86
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-93bf4ab8",
+   "name": "Thrillbilly Mud Club",
+   "nearest": "race-025",
+   "distance": 5.33
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-18677387",
+   "name": "Thrillbilly Mud Club: Trash Dash",
+   "nearest": "race-025",
+   "distance": 4.48
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-8927534c",
+   "name": "Thrillbilly Mud Club: Muck Scramble",
+   "nearest": "race-025",
+   "distance": 4.01
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-577fe3fb",
+   "name": "Animal Crackers: Farm Tour",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-f1e372eb",
+   "name": "Hit 'n' Run VC: Little Cuba Run",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-f8913dbf",
+   "name": "Animal Crackers: Log Jam",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-ad7530ff",
+   "name": "Animal Crackers: Mountainside",
+   "nearest": "race-003",
+   "distance": 1.29
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-3bc8a979",
+   "name": "Animal Crackers: Wetlands Circuit",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-11fc713b",
+   "name": "Animal Crackers: Strip Mine",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-807f26df",
+   "name": "Hit 'n' Run VC: Beach Blast",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-56d52242",
+   "name": "Animal Crackers: Red Canyon Run",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-689dbb7d",
+   "name": "Animal Crackers: Golf Tour",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-3c67f69b",
+   "name": "Hit 'n' Run VC: Airport Run",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-de445960",
+   "name": "Animal Crackers: Landfill",
+   "distance": null
+  },
+  {
+   "slug": "races",
+   "source": "gtavimap",
+   "key": "game:races-987401f7",
+   "name": "Hit 'n' Run VC: Rialto Run",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-f4cce2af",
+   "name": "Bridge Jumpers",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0aed01f4",
+   "name": "VR Gamer",
+   "nearest": "random-event-513",
+   "distance": 1.36
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-613213c7",
+   "name": "Van Cargo Robbery",
+   "nearest": "random-event-732",
+   "distance": 1.69
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-667c8435",
+   "name": "Police Raid",
+   "nearest": "random-event-046",
+   "distance": 1.45
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-166df3c6",
+   "name": "Gang Execution",
+   "nearest": "random-event-390",
+   "distance": 1.19
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-44b3b6df",
+   "name": "Gang Execution",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4354f145",
+   "name": "Gang Execution",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b5f92395",
+   "name": "Gang Execution",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-75b98126",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-623",
+   "distance": 3.51
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-39df10ed",
+   "name": "Gang Execution",
+   "nearest": "random-event-550",
+   "distance": 1.18
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4ff12c0f",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-623",
+   "distance": 1.21
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-eb872d18",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-160",
+   "distance": 1.01
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-392e182c",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-249",
+   "distance": 1.84
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-51662abc",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-449cc991",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-422ac7cc",
+   "name": "Van Cargo Robbery",
+   "nearest": "random-event-541",
+   "distance": 1.45
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e07c8e16",
+   "name": "Hunting Accident",
+   "nearest": "random-event-419",
+   "distance": 2.09
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4f91720e",
+   "name": "Informal Target Practice",
+   "nearest": "random-event-370",
+   "distance": 1.45
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-16730166",
+   "name": "Bridge Jumpers",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-edc2a1ba",
+   "name": "Hunting Accident",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2c99ede4",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-412",
+   "distance": 2.59
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-84981219",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-195",
+   "distance": 3.71
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b5117371",
+   "name": "VR Gamer",
+   "nearest": "random-event-610",
+   "distance": 3.7
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-1d13df8c",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-173",
+   "distance": 2
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c590d7be",
+   "name": "Couch Trap",
+   "nearest": "random-event-656",
+   "distance": 2.66
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-1e5058b8",
+   "name": "Drive-By Shooting",
+   "nearest": "random-event-656",
+   "distance": 1.13
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a07b0121",
+   "name": "Drive-By Shooting",
+   "nearest": "random-event-348",
+   "distance": 7.05
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0214cbf1",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-249",
+   "distance": 4.91
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-143f95d0",
+   "name": "Polar Bear Protest",
+   "nearest": "random-event-348",
+   "distance": 1.02
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5d7bd50a",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-575",
+   "distance": 2.04
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-95153072",
+   "name": "Police Pursuit of the Fox",
+   "nearest": "random-event-304",
+   "distance": 3.33
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-be0a0926",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-517",
+   "distance": 5.5
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-720729d5",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-430",
+   "distance": 1.31
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7db8aff4",
+   "name": "Haunted Road",
+   "nearest": "random-event-406",
+   "distance": 2.28
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5e94d37a",
+   "name": "Bud the Alien Hunter",
+   "nearest": "random-event-291",
+   "distance": 1.81
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-84ddf350",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-073",
+   "distance": 3.37
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-8f247416",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-073",
+   "distance": 5.96
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5a503680",
+   "name": "Jet Ski Dog Destination",
+   "nearest": "random-event-765",
+   "distance": 1.42
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2b4b8a69",
+   "name": "Kolt & Associates Ambush",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-be40fa4b",
+   "name": "Kolt & Associates Ambush",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-dcaadbd5",
+   "name": "Suspicious Abandoned Car",
+   "nearest": "random-event-589",
+   "distance": 4.24
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-25e9b44d",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b4677e8e",
+   "name": "Bear Encounter",
+   "nearest": "random-event-270",
+   "distance": 1.64
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9a41aaa0",
+   "name": "Bud the Alien Hunter",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a6e05169",
+   "name": "Skunk Ape Traces",
+   "nearest": "random-event-001",
+   "distance": 1.04
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2e7df2a0",
+   "name": "Couch Trap",
+   "nearest": "random-event-007",
+   "distance": 1.88
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7d48e4ae",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-379",
+   "distance": 1.17
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b0653f2e",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-543",
+   "distance": 1.65
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-bb06c771",
+   "name": "Roadside Police Search",
+   "nearest": "random-event-379",
+   "distance": 1.28
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-627d05e0",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-216",
+   "distance": 1.03
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-89135c0c",
+   "name": "Skunk Ape Traces",
+   "nearest": "random-event-382",
+   "distance": 7.57
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3c1568f0",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-332",
+   "distance": 3.25
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-be24600b",
+   "name": "Late-Night Unloading",
+   "nearest": "random-event-332",
+   "distance": 1.36
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a5e3d8f2",
+   "name": "Roadside Police Search",
+   "nearest": "random-event-625",
+   "distance": 1.29
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-6efe0054",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-426",
+   "distance": 1.16
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-bc3f6e74",
+   "name": "Hunting Accident",
+   "nearest": "mystery-skunk-ape",
+   "distance": 1.6
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d7a0ade8",
+   "name": "Bud the Alien Hunter",
+   "nearest": "random-event-451",
+   "distance": 1.17
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d8eb03c7",
+   "name": "Smuggling Plane Crash",
+   "nearest": "random-event-295",
+   "distance": 1.38
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-6a2d6967",
+   "name": "Bear Encounter",
+   "nearest": "random-event-192",
+   "distance": 1.83
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0c2c21d4",
+   "name": "Informal Target Practice",
+   "nearest": "random-event-638",
+   "distance": 1.2
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-73e1aa13",
+   "name": "Suspicious Abandoned Car",
+   "nearest": "random-event-405",
+   "distance": 2.98
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c546ba96",
+   "name": "Broken-Down Car",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-958cfbd7",
+   "name": "Bear Encounter",
+   "nearest": "random-event-372",
+   "distance": 1.22
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-86469bbe",
+   "name": "Bridge Jumpers",
+   "nearest": "random-event-437",
+   "distance": 2.7
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-82e4dee5",
+   "name": "Hunting Accident",
+   "nearest": "random-event-437",
+   "distance": 3.88
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-8a2c069c",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-450",
+   "distance": 3
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3a3204e9",
+   "name": "Bud the Alien Hunter",
+   "nearest": "random-event-450",
+   "distance": 2.52
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-619e9e81",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-204",
+   "distance": 2.32
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c39b20b1",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-238",
+   "distance": 1.13
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3a5a6acc",
+   "name": "Kolt & Associates Ambush",
+   "nearest": "random-event-121",
+   "distance": 2.96
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-58e0dd3c",
+   "name": "Jet Ski Dog Destination",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a448dc20",
+   "name": "Kolt & Associates Ambush",
+   "nearest": "random-event-006",
+   "distance": 3.04
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c77e3937",
+   "name": "Suspicious Abandoned Car",
+   "nearest": "random-event-006",
+   "distance": 1.64
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d402d826",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-006",
+   "distance": 1.29
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-8e01975f",
+   "name": "Van Stuck in the Mud",
+   "nearest": "random-event-018",
+   "distance": 1.38
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-977c45d9",
+   "name": "Broken-Down Car",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7a81c0d8",
+   "name": "Banana Holdup",
+   "nearest": "random-event-191",
+   "distance": 2.16
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-1f401979",
+   "name": "Bridge Jumpers",
+   "nearest": "random-event-707",
+   "distance": 3.97
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-130bb90b",
+   "name": "Bridge Jumpers",
+   "nearest": "random-event-507",
+   "distance": 1.34
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d5fe4145",
+   "name": "Bear Encounter",
+   "nearest": "random-event-308",
+   "distance": 2.47
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-6d3071c6",
+   "name": "Informal Target Practice",
+   "nearest": "random-event-281",
+   "distance": 3.27
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7f4856df",
+   "name": "Van Stuck in the Mud",
+   "nearest": "random-event-527",
+   "distance": 1.02
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2b6a5aca",
+   "name": "Overpass Vandals",
+   "nearest": "random-event-143",
+   "distance": 1.01
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b3c0aa7f",
+   "name": "Sobriety Test",
+   "nearest": "random-event-627",
+   "distance": 1.33
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e355dc7b",
+   "name": "Sobriety Test",
+   "nearest": "random-event-019",
+   "distance": 4.89
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c0034882",
+   "name": "Sobriety Test",
+   "nearest": "random-event-013",
+   "distance": 1.11
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2383e341",
+   "name": "Drive-By Shooting",
+   "nearest": "random-event-694",
+   "distance": 6.96
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-28c0e5a4",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-694",
+   "distance": 5.75
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-cc1d2ed3",
+   "name": "Banana Holdup",
+   "nearest": "random-event-694",
+   "distance": 5.91
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e9aeabfa",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-694",
+   "distance": 5.49
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d78799d0",
+   "name": "Street Ambush",
+   "nearest": "random-event-519",
+   "distance": 1.62
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4ce5e1bb",
+   "name": "Street Ambush",
+   "nearest": "random-event-725",
+   "distance": 1.34
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ee92c0bf",
+   "name": "Couch Trap",
+   "nearest": "random-event-727",
+   "distance": 3.92
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-818c65dc",
+   "name": "Police Drug Bust",
+   "nearest": "random-event-356",
+   "distance": 1.38
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-6e29415c",
+   "name": "Street Ambush",
+   "nearest": "random-event-737",
+   "distance": 1.07
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9cceb5d6",
+   "name": "Jet Ski Dog Destination",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-db758bab",
+   "name": "Suspicious Abandoned Car",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b5cda747",
+   "name": "Couch Trap",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-823f3dee",
+   "name": "Bridge Jumpers",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b52868a9",
+   "name": "Banana Holdup",
+   "nearest": "random-event-647",
+   "distance": 1.13
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-cb1174f4",
+   "name": "Hunting Accident",
+   "nearest": "random-event-523",
+   "distance": 2.3
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-62add1f2",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9d2a6e6e",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-680b9131",
+   "name": "Gang Execution",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-061eb541",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-df6320eb",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-671",
+   "distance": 1.31
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c6832e3e",
+   "name": "Informal Target Practice",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5b80444c",
+   "name": "Haunted Road",
+   "nearest": "random-event-092",
+   "distance": 3.08
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ab841d43",
+   "name": "Haunted Road",
+   "nearest": "random-event-157",
+   "distance": 1.76
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-aaaa27ff",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-687",
+   "distance": 4
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ee9d5fa2",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-687",
+   "distance": 4.83
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-854278dc",
+   "name": "Bear Encounter",
+   "nearest": "random-event-485",
+   "distance": 3.14
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7a5e161a",
+   "name": "Bear Encounter",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-f423a235",
+   "name": "Bear Encounter",
+   "nearest": "random-event-274",
+   "distance": 1
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b73e0439",
+   "name": "Bear Encounter",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-359f94db",
+   "name": "Haunted Road",
+   "nearest": "random-event-261",
+   "distance": 3.89
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a603218c",
+   "name": "Kolt & Associates Ambush",
+   "nearest": "random-event-261",
+   "distance": 2.52
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3e14ef2d",
+   "name": "Informal Target Practice",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-f0f9835f",
+   "name": "Informal Target Practice",
+   "nearest": "random-event-261",
+   "distance": 3.41
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-95808016",
+   "name": "Bear Encounter",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e781d1bb",
+   "name": "Hunting Accident",
+   "nearest": "random-event-023",
+   "distance": 2.54
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-eed02553",
+   "name": "Jet Ski Dog Destination",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c4de3e65",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-66d4f46e",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-f01de082",
+   "name": "Skunk Ape Traces",
+   "nearest": "random-event-017",
+   "distance": 7.5
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-fd56626d",
+   "name": "Jet Ski Dog Destination",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5fafe464",
+   "name": "Swamp Witch",
+   "nearest": "random-event-022",
+   "distance": 1.46
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9be5a473",
+   "name": "Banana Holdup",
+   "nearest": "random-event-280",
+   "distance": 1.21
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9fdbf0e2",
+   "name": "Bud the Alien Hunter",
+   "nearest": "random-event-232",
+   "distance": 5.15
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ef67af38",
+   "name": "Sobriety Test",
+   "nearest": "random-event-717",
+   "distance": 2.65
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ea0044a9",
+   "name": "Roadside Arrest",
+   "nearest": "random-event-717",
+   "distance": 3.78
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-61c2843f",
+   "name": "Sobriety Test",
+   "nearest": "random-event-650",
+   "distance": 1.79
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e79f9ae1",
+   "name": "Sobriety Test",
+   "nearest": "random-event-615",
+   "distance": 2.64
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0789c341",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-740",
+   "distance": 1.55
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-97aa73f4",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-242",
+   "distance": 1.19
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a0030515",
+   "name": "Roadside Arrest",
+   "nearest": "random-event-466",
+   "distance": 3.4
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0adbfc7e",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-418",
+   "distance": 3.62
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-570467f0",
+   "name": "Police Pursuit of the Fox",
+   "nearest": "random-event-246",
+   "distance": 2.52
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d8c933be",
+   "name": "Escape from a Police Stop",
+   "nearest": "random-event-246",
+   "distance": 1.66
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-420d5771",
+   "name": "Sobriety Test",
+   "nearest": "random-event-418",
+   "distance": 2.47
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-cb8b5c6f",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-226",
+   "distance": 2.56
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a59172c1",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-514",
+   "distance": 2.4
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-88342787",
+   "name": "Mobility Scooter Race",
+   "nearest": "random-event-226",
+   "distance": 2.91
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9ebf484e",
+   "name": "Smash and Grab",
+   "nearest": "random-event-514",
+   "distance": 6
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c82c8396",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-392",
+   "distance": 6.64
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b7fed1a1",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-693",
+   "distance": 2.3
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d9250418",
+   "name": "Banana Holdup",
+   "nearest": "random-event-576",
+   "distance": 2.22
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-53dc7c00",
+   "name": "Roadside Arrest",
+   "nearest": "random-event-576",
+   "distance": 4.44
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-37c7c560",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-256",
+   "distance": 5.63
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b10a7ba2",
+   "name": "Sobriety Test",
+   "nearest": "random-event-289",
+   "distance": 3.86
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c7a6becb",
+   "name": "Sobriety Test",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3abd35fd",
+   "name": "Kolt & Associates Ambush",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ec3f593b",
+   "name": "Kolt & Associates Ambush",
+   "nearest": "random-event-072",
+   "distance": 2.43
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-75da3d60",
+   "name": "Kolt & Associates Ambush",
+   "nearest": "random-event-072",
+   "distance": 3.97
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-aea55abc",
+   "name": "Informal Target Practice",
+   "nearest": "random-event-062",
+   "distance": 2.8
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d2b1e335",
+   "name": "Kolt & Associates Ambush",
+   "nearest": "random-event-121",
+   "distance": 1.73
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2edc08a2",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-321",
+   "distance": 2.13
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-65abe3d6",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-277",
+   "distance": 1.86
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-68233424",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-154",
+   "distance": 1.78
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2c3f056e",
+   "name": "Police Drug Bust",
+   "nearest": "random-event-411",
+   "distance": 1.09
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c5ea419f",
+   "name": "Police Pursuit of the Fox",
+   "nearest": "random-event-745",
+   "distance": 1.77
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a5c5dfef",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-712",
+   "distance": 2.09
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-49d2b367",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-640",
+   "distance": 1.43
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-147af09d",
+   "name": "Street Ambush",
+   "nearest": "random-event-354",
+   "distance": 1.93
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-f84fefb2",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-354",
+   "distance": 1.47
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-8a131647",
+   "name": "Drive-By Shooting",
+   "nearest": "random-event-354",
+   "distance": 2.36
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ed3f0b36",
+   "name": "Street Ambush",
+   "nearest": "random-event-569",
+   "distance": 2.38
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e1b46fbd",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-569",
+   "distance": 1.66
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-28d3743a",
+   "name": "Street Ambush",
+   "nearest": "random-event-569",
+   "distance": 1.33
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b94b37f9",
+   "name": "Street Ambush",
+   "nearest": "random-event-569",
+   "distance": 1.96
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ed689016",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-569",
+   "distance": 1.96
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c7e2be54",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-401",
+   "distance": 1.31
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-18ff7a66",
+   "name": "Couch Trap",
+   "nearest": "random-event-268",
+   "distance": 3.65
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ff9e77ee",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-268",
+   "distance": 4.08
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-979577c7",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-268",
+   "distance": 4.99
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9ccb4385",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-587",
+   "distance": 4.61
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9c01eb19",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-389",
+   "distance": 2.38
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ad3631c6",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-389",
+   "distance": 1.85
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7301da77",
+   "name": "Couch Trap",
+   "nearest": "random-event-389",
+   "distance": 1.91
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-9db21aea",
+   "name": "Botched Robbery",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-10ccf2df",
+   "name": "Couch Trap",
+   "nearest": "random-event-681",
+   "distance": 3.31
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-dd7c9dc5",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-227",
+   "distance": 6.47
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-eeabc785",
+   "name": "Drunk on a Police Car",
+   "nearest": "random-event-448",
+   "distance": 2.48
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-904db60b",
+   "name": "Mobility Scooter Robber",
+   "nearest": "random-event-223",
+   "distance": 1.97
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-57bbb4cb",
+   "name": "Police Pursuit of the Fox",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c874cf18",
+   "name": "Attempted Carjacking",
+   "nearest": "random-event-690",
+   "distance": 3.1
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e416342e",
+   "name": "Drive-By Shooting",
+   "nearest": "random-event-298",
+   "distance": 1.4
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2b7d5b58",
+   "name": "Gang Execution",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-71d1f94c",
+   "name": "Sobriety Test",
+   "nearest": "random-event-439",
+   "distance": 1
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ccc9a87d",
+   "name": "Street Ambush",
+   "nearest": "random-event-734",
+   "distance": 4.15
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-162cc16a",
+   "name": "Street Ambush",
+   "nearest": "random-event-349",
+   "distance": 1.19
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-56269681",
+   "name": "Tow Truck Scuffle",
+   "nearest": "random-event-580",
+   "distance": 3.83
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-26e9d9c9",
+   "name": "Sobriety Test",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4fee750b",
+   "name": "Police Pursuit of the Fox",
+   "nearest": "random-event-620",
+   "distance": 3.99
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-08fb1b0f",
+   "name": "Burning Car Crash",
+   "nearest": "random-event-240",
+   "distance": 2.1
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7c5ae055",
+   "name": "Overpass Vandals",
+   "nearest": "random-event-755",
+   "distance": 1.08
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ee0863c1",
+   "name": "Overpass Vandals",
+   "nearest": "random-event-755",
+   "distance": 1.13
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-98993be9",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-400",
+   "distance": 3.49
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0231e749",
+   "name": "Banana Holdup",
+   "nearest": "random-event-736",
+   "distance": 2.97
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-81607524",
+   "name": "Sobriety Test",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5abf6172",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-547",
+   "distance": 4.58
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-92acd381",
+   "name": "Corrupt Police Shakedown",
+   "nearest": "random-event-525",
+   "distance": 1.64
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2254d2e5",
+   "name": "Influencer on the Bridge",
+   "nearest": "random-event-068",
+   "distance": 1
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b45226b6",
+   "name": "Polar Bear Protest",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4813e8c4",
+   "name": "Polar Bear Protest",
+   "nearest": "vice-city-portal-003",
+   "distance": 3.62
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0634ffe9",
+   "name": "Polar Bear Protest",
+   "nearest": "vice-city-portal-003",
+   "distance": 1.94
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-8c76e6c6",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-425",
+   "distance": 2.07
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-c0011fd0",
+   "name": "Overpass Vandals",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-16be8692",
+   "name": "Drive-Thru Argument",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7f006767",
+   "name": "Polar Bear Protest",
+   "nearest": "random-event-166",
+   "distance": 1.85
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5a459657",
+   "name": "Polar Bear Protest",
+   "nearest": "random-event-166",
+   "distance": 1.2
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-15818ffd",
+   "name": "Broken-Down Car",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-7d6b53ea",
+   "name": "Couch Trap",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-fce8f040",
+   "name": "Burning Car Crash",
+   "nearest": "random-event-682",
+   "distance": 1.64
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-5e1d3722",
+   "name": "Sobriety Test",
+   "nearest": "random-event-736",
+   "distance": 5.03
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-d6915ed5",
+   "name": "Escape from a Police Stop",
+   "nearest": "random-event-736",
+   "distance": 2.09
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3ce347ef",
+   "name": "Sobriety Test",
+   "nearest": "random-event-738",
+   "distance": 5.4
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a2e5747a",
+   "name": "Roadside Arrest",
+   "nearest": "random-event-570",
+   "distance": 2.03
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-a21fe122",
+   "name": "Attempted Carjacking",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-b211cb29",
+   "name": "Van Stuck in the Mud",
+   "nearest": "random-event-409",
+   "distance": 2.14
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-63366b0c",
+   "name": "Skunk Ape Traces",
+   "nearest": "random-event-377",
+   "distance": 4.22
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-cf05affe",
+   "name": "Hunting Accident",
+   "nearest": "random-event-377",
+   "distance": 1.62
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-bc8c5396",
+   "name": "Informal Target Practice",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-8058d7c0",
+   "name": "Jet Ski Dog Destination",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-3b4bdb17",
+   "name": "Broken-Down Car",
+   "nearest": "random-event-597",
+   "distance": 1.01
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-2a8599dd",
+   "name": "Hunting Accident",
+   "nearest": "random-event-078",
+   "distance": 4.45
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-e1fd7385",
+   "name": "Polar Bear Protest",
+   "nearest": "random-event-104",
+   "distance": 3.56
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-ad4f2769",
+   "name": "Polar Bear Protest",
+   "nearest": "random-event-104",
+   "distance": 1.97
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-4404a1ed",
+   "name": "Overpass Vandals",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-da9070b9",
+   "name": "Jet Ski Dog Destination",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-1e16c2ee",
+   "name": "Hunting Accident",
+   "distance": null
+  },
+  {
+   "slug": "random-events",
+   "source": "gtavimap",
+   "key": "game:random-events-0caa977c",
+   "name": "Gang Execution",
+   "nearest": "random-event-366",
+   "distance": 1.04
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-a045c1b0",
+   "name": "Help Me Help You Help Me",
+   "distance": null
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-d3b7ec3d",
+   "name": "Lethal By Design",
+   "distance": null
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-53927fe1",
+   "name": "Orca: A Whole Different Animal",
+   "distance": null
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-342faab9",
+   "name": "Help Me Help You Help Me",
+   "nearest": "magazine-083",
+   "distance": 1.74
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-7c9ad966",
+   "name": "Children of Wizard Wang",
+   "nearest": "magazine-100",
+   "distance": 7.78
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-7ce438e4",
+   "name": "Help Me Help You Help Me",
+   "nearest": "magazine-145",
+   "distance": 4.11
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-cd76afa6",
+   "name": "Help Me Help You Help Me",
+   "nearest": "magazine-125",
+   "distance": 4.17
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-9ccbf68f",
+   "name": "Law & Litigation In Leonida",
+   "nearest": "style-magazine-004",
+   "distance": 4.07
+  },
+  {
+   "slug": "reading",
+   "source": "gtavimap",
+   "key": "game:reading-afeba8da",
+   "name": "Help Me Help You Help Me",
+   "nearest": "style-magazine-001",
+   "distance": 1.79
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-e5a93a44",
+   "name": "Safe",
+   "nearest": "safe-081",
+   "distance": 1.33
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-c3504f8c",
+   "name": "Safe",
+   "nearest": "safe-050",
+   "distance": 1.15
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-89e4341c",
+   "name": "Safe",
+   "distance": null
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-84107254",
+   "name": "Safe",
+   "nearest": "safe-065",
+   "distance": 1.53
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-e4ede9a2",
+   "name": "Safe",
+   "nearest": "safe-065",
+   "distance": 1.44
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-649a3ae9",
+   "name": "Safe",
+   "nearest": "safe-057",
+   "distance": 1.05
+  },
+  {
+   "slug": "safes",
+   "source": "gtavimap",
+   "key": "game:safes-458c08b6",
+   "name": "Safe",
+   "distance": null
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-3ed734aa",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-085",
+   "distance": 2.63
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-c3a25a29",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-337",
+   "distance": 2.02
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-9c4de014",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-129",
+   "distance": 1.44
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-37f11d87",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-047",
+   "distance": 1.78
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-7ef7ad9f",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-049",
+   "distance": 1.77
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-f6a96243",
+   "name": "Scoop Containers",
+   "distance": null
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-d662049b",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-174",
+   "distance": 3.34
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-e70da613",
+   "name": "Scoop Containers",
+   "nearest": "scoop-container-068",
+   "distance": 1.51
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-edce87a7",
+   "name": "Scoop Crate",
+   "distance": null
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-584ea3ca",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-033",
+   "distance": 2.74
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-23b2444c",
+   "name": "Scoop Crate",
+   "distance": null
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-fd719b29",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-069",
+   "distance": 2.4
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-b4400c01",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-142",
+   "distance": 2.71
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-3874504c",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-116",
+   "distance": 1.13
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-a930d0b9",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-339",
+   "distance": 3
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-3064c678",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-066",
+   "distance": 2.87
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-1fca9c3f",
+   "name": "Scoop Crate",
+   "nearest": "scoop-container-200",
+   "distance": 2.38
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-be8b8715",
+   "name": "Scoop Crate",
+   "distance": null
+  },
+  {
+   "slug": "scoop-containers",
+   "source": "gtavimap",
+   "key": "game:scoop-containers-3ca12739",
+   "name": "Scoop Containers",
+   "nearest": "scoop-container-061",
+   "distance": 1.06
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Lost Mines Souvenirs",
+   "name": "Lost Mines Souvenirs",
+   "x": 313.656,
+   "y": 531.906,
+   "nearest": "clothing-005",
+   "distance": 3.4
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Key Lento Kahuna",
+   "name": "Key Lento Kahuna",
+   "x": 440.906,
+   "y": 690.594,
+   "nearest": "clothing-046",
+   "distance": 3.8
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Billie's Key Lento Gift Shop",
+   "name": "Billie's Key Lento Gift Shop",
+   "x": 434.094,
+   "y": 693.438,
+   "nearest": "clothing-045",
+   "distance": 3.92
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:The Wonder Whale",
+   "name": "The Wonder Whale",
+   "x": 417.156,
+   "y": 710.344,
+   "nearest": "clothing-044",
+   "distance": 3.7
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Beach Please",
+   "name": "Beach Please",
+   "x": 557.75,
+   "y": 469.5,
+   "nearest": "clothing-065",
+   "distance": 4.03
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:De'luge Swimwear",
+   "name": "De'luge Swimwear",
+   "x": 567.406,
+   "y": 483.563,
+   "nearest": "clothing-061",
+   "distance": 3.86
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Souvenir Shop",
+   "name": "Souvenir Shop",
+   "x": 422,
+   "y": 485.594,
+   "nearest": "clothing-047",
+   "distance": 3.72
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Dollar Domain",
+   "name": "Dollar Domain",
+   "x": 422,
+   "y": 487.219,
+   "nearest": "clothing-047",
+   "distance": 3.21
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Telegraphe",
+   "name": "Telegraphe",
+   "x": 498.938,
+   "y": 505.313,
+   "nearest": "clothing-050",
+   "distance": 3.81
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Sea Swell Gifts",
+   "name": "Sea Swell Gifts",
+   "x": 499.344,
+   "y": 508.938,
+   "nearest": "clothing-050",
+   "distance": 3.48
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Little Cuba Souvenir Store",
+   "name": "Little Cuba Souvenir Store",
+   "x": 471.156,
+   "y": 509.375,
+   "nearest": "clothing-049",
+   "distance": 3.74
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Starboard Souvenirs",
+   "name": "Starboard Souvenirs",
+   "x": 498.938,
+   "y": 510.156,
+   "nearest": "clothing-051",
+   "distance": 3.66
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Sunshine Sally's",
+   "name": "Sunshine Sally's",
+   "x": 499.344,
+   "y": 510.156,
+   "nearest": "clothing-051",
+   "distance": 3.27
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Vice Style",
+   "name": "Vice Style",
+   "x": 499.344,
+   "y": 510.156,
+   "nearest": "clothing-051",
+   "distance": 3.27
+  },
+  {
+   "slug": "souvenir-swimwear",
+   "source": "gta6help",
+   "key": "souvenir-swimwear:Dock Ring Souvenirs",
+   "name": "Dock Ring Souvenirs",
+   "x": 499.344,
+   "y": 510.563,
+   "nearest": "clothing-051",
+   "distance": 3.19
+  },
+  {
+   "slug": "sportswear",
+   "source": "gta6help",
+   "key": "sportswear:Endzone, Ocean Beach 2",
+   "name": "Endzone",
+   "x": 562.969,
+   "y": 496.469,
+   "nearest": "clothing-028",
+   "distance": 4.02
+  },
+  {
+   "slug": "sportswear",
+   "source": "gta6help",
+   "key": "sportswear:Alpha Sports, Ocean Beach 2",
+   "name": "Alpha Sports",
+   "x": 558.531,
+   "y": 502.5,
+   "nearest": "clothing-027",
+   "distance": 3.92
+  },
+  {
+   "slug": "sportswear",
+   "source": "gta6help",
+   "key": "sportswear:Endzone, Ocean Beach 1",
+   "name": "Endzone",
+   "x": 558.125,
+   "y": 503.313,
+   "nearest": "clothing-026",
+   "distance": 3.87
+  },
+  {
+   "slug": "sportswear",
+   "source": "gta6help",
+   "key": "sportswear:Alpha Sports, Ocean Beach 1",
+   "name": "Alpha Sports",
+   "x": 562.563,
+   "y": 515,
+   "nearest": "clothing-019",
+   "distance": 3.22
+  },
+  {
+   "slug": "sportswear",
+   "source": "gta6help",
+   "key": "sportswear:Eris",
+   "name": "Eris",
+   "x": 502.156,
+   "y": 497.688,
+   "nearest": "clothing-024",
+   "distance": 4.51
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-3a367ca9",
+   "name": "Freddie's Dubsta",
+   "nearest": "standout-vehicle-165",
+   "distance": 3.03
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-926701ab",
+   "name": "Thrillbilly Mud Club Rentals",
+   "nearest": "standout-vehicle-020",
+   "distance": 5.98
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-2b24ec74",
+   "name": "Citrus Ganado",
+   "distance": null
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-516e5948",
+   "name": "Ocelot Jugular",
+   "nearest": "standout-vehicle-228",
+   "distance": 3.52
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-6a7d3360",
+   "name": "Shining Sea Squalo",
+   "nearest": "standout-vehicle-025",
+   "distance": 2.57
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-7600d735",
+   "name": "Stockyard Speedshop Rentals",
+   "nearest": "standout-vehicle-210",
+   "distance": 1.68
+  },
+  {
+   "slug": "standout-vehicles",
+   "source": "gtavimap",
+   "key": "game:standout-vehicles-ffb363ec",
+   "name": "Ocelot Jugular",
+   "nearest": "standout-vehicle-195",
+   "distance": 6.84
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-0f77174e",
+   "name": "Rib It Up",
+   "nearest": "street-food-093",
+   "distance": 2.84
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-5585a294",
+   "name": "Mamma B's Homemade Wine",
+   "nearest": "street-food-097",
+   "distance": 3.34
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-847722e8",
+   "name": "Cody's Famous Fresh Road Grill - Ambrosia",
+   "nearest": "street-food-097",
+   "distance": 2.88
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-5b07bba3",
+   "name": "Mezzasega Coffee",
+   "nearest": "street-food-097",
+   "distance": 2.58
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-c32790a5",
+   "name": "The Salty Nut Shack",
+   "nearest": "street-food-097",
+   "distance": 2.58
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-395ffa6f",
+   "name": "Better Bread",
+   "nearest": "street-food-016",
+   "distance": 3.25
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-b1542bcf",
+   "name": "The Toss Spot - Capri",
+   "nearest": "street-food-017",
+   "distance": 2.64
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-ef99957d",
+   "name": "A-Roamer Wild Coffee",
+   "nearest": "street-food-016",
+   "distance": 2.65
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-4ce6f23f",
+   "name": "Hollow Earth Stall",
+   "distance": null
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-ba7b0d04",
+   "name": "The Salty Nut Shack",
+   "nearest": "cafe-takeout-045",
+   "distance": 1.46
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-8f8027ef",
+   "name": "Tropical Juice Stand",
+   "nearest": "street-food-091",
+   "distance": 2.49
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-ffac7325",
+   "name": "Boiled Peanuts Stand",
+   "distance": null
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-0dc80ccb",
+   "name": "Cup & Squeeze",
+   "nearest": "cafe-takeout-082",
+   "distance": 2.07
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-999aed10",
+   "name": "Slushsquatch",
+   "nearest": "street-food-095",
+   "distance": 2.57
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-733af6c7",
+   "name": "Brodies Snack Bar - Waning Sands",
+   "nearest": "street-food-094",
+   "distance": 1.97
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-de2918b4",
+   "name": "Big City Coconuts - Waning Sands",
+   "nearest": "cafe-takeout-083",
+   "distance": 1.29
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-0c38f7eb",
+   "name": "Cash's Crawfish",
+   "nearest": "street-food-005",
+   "distance": 3.03
+  },
+  {
+   "slug": "street-food",
+   "source": "gtavimap",
+   "key": "game:street-food-3673edaa",
+   "name": "Boiled Peanuts Stand",
+   "nearest": "street-food-110",
+   "distance": 2.66
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-09d79765",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-077",
+   "distance": 1.08
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-eada44d9",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-110",
+   "distance": 2.26
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-21fdd66f",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-069",
+   "distance": 1.18
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-cb858cd9",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-028",
+   "distance": 2.45
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-4b3554e1",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-031",
+   "distance": 1.17
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-5f91510f",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-033",
+   "distance": 2.08
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-1d97e1cf",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-042",
+   "distance": 1.38
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-9e3ca03d",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-045",
+   "distance": 1.77
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-56f2cd87",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-049",
+   "distance": 1.81
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-22513c30",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-052",
+   "distance": 1.34
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-07cb53bb",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-017",
+   "distance": 2.36
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-21251ff6",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-057",
+   "distance": 1.69
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-aa5225fd",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-012",
+   "distance": 1.86
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-bcf29338",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-015",
+   "distance": 1.64
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-448d41c2",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-020",
+   "distance": 1.37
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-1dadf9e5",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-105",
+   "distance": 1.6
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-f39a5af3",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-001",
+   "distance": 1.56
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-8062f6df",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-127",
+   "distance": 1.11
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-2cfe548b",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-118",
+   "distance": 1.14
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-1fddf928",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-039",
+   "distance": 1.42
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-ca66d598",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-050",
+   "distance": 1.72
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-c1128986",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-062",
+   "distance": 1.31
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-59d9c517",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-085",
+   "distance": 1.77
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-048319cc",
+   "name": "VCIA North Central Gate",
+   "nearest": "stunt-jump-086",
+   "distance": 3.16
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-56f80f01",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-060",
+   "distance": 1.31
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-6ab60f6c",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-034",
+   "distance": 1.53
+  },
+  {
+   "slug": "stunt-jumps",
+   "source": "gtavimap",
+   "key": "game:stunt-jumps-c36bbd79",
+   "name": "Stunt jump",
+   "nearest": "stunt-jump-044",
+   "distance": 1.6
+  },
+  {
+   "slug": "style-magazines",
+   "source": "gtavimap",
+   "key": "game:style-magazines-853f9343",
+   "name": "Magazine 11 (Lucia)",
+   "nearest": "style-magazine-002",
+   "distance": 1.54
+  },
+  {
+   "slug": "tattoo-magazines",
+   "source": "gtavimap",
+   "key": "game:tattoo-magazines-020f7a6e",
+   "name": "Tattoo Magazine - Gellhorn",
+   "nearest": "magazine-031",
+   "distance": 2.28
+  },
+  {
+   "slug": "thrift",
+   "source": "gta6help",
+   "key": "thrift:Nifty Threads Island Wear",
+   "name": "Nifty Threads Island Wear",
+   "x": 425.219,
+   "y": 701.469,
+   "nearest": "clothing-077",
+   "distance": 3.07
+  },
+  {
+   "slug": "thrift",
+   "source": "gta6help",
+   "key": "thrift:Bargain World, Port Gellhorn",
+   "name": "Bargain World",
+   "x": 310.438,
+   "y": 423.563,
+   "nearest": "clothing-070",
+   "distance": 3.25
+  },
+  {
+   "slug": "thrift",
+   "source": "gta6help",
+   "key": "thrift:Dr Froogal",
+   "name": "Dr Froogal",
+   "x": 496.906,
+   "y": 453.781,
+   "nearest": "clothing-069",
+   "distance": 3.76
+  },
+  {
+   "slug": "thrift",
+   "source": "gta6help",
+   "key": "thrift:Aline's Thrift Store",
+   "name": "Aline's Thrift Store",
+   "x": 477.188,
+   "y": 465.438,
+   "nearest": "clothing-012",
+   "distance": 3.42
+  },
+  {
+   "slug": "thrift",
+   "source": "gta6help",
+   "key": "thrift:Hamlet Thrift",
+   "name": "Hamlet Thrift",
+   "x": 427.625,
+   "y": 622.531,
+   "nearest": "clothing-067",
+   "distance": 3.55
+  },
+  {
+   "slug": "train-stations",
+   "source": "gtavimap",
+   "key": "game:train-stations-4c98eb16",
+   "name": "Capri",
+   "nearest": "public-transport-020",
+   "distance": 1.19
+  },
+  {
+   "slug": "train-stations",
+   "source": "gtavimap",
+   "key": "game:train-stations-05da8daf",
+   "name": "Vice City Central",
+   "nearest": "bus-stop-184",
+   "distance": 1.67
+  },
+  {
+   "slug": "train-stations",
+   "source": "gtavimap",
+   "key": "game:train-stations-09fd5b2c",
+   "name": "Waning Sands",
+   "nearest": "public-transport-021",
+   "distance": 1.59
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-c0366eee",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-040",
+   "distance": 1.5
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-eeb6b861",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-120",
+   "distance": 1.07
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-9032be77",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-132",
+   "distance": 1.14
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-acbb835d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-137",
+   "distance": 1.83
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-10c03e9b",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-142",
+   "distance": 1.06
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-9d72752e",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-139",
+   "distance": 3.96
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-aab9520b",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-079",
+   "distance": 1.45
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-d6a11c19",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-081",
+   "distance": 1.11
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-fd50802f",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-198",
+   "distance": 1.13
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-24a08b7a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-183",
+   "distance": 1.67
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-5798bff3",
+   "name": "Under the Bridge",
+   "distance": null
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-c14c0e94",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-188",
+   "distance": 1.28
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-a0443c2d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-193",
+   "distance": 1.91
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-51803858",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-029",
+   "distance": 1.18
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-b5a2f140",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-031",
+   "distance": 1.7
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-49b9d2f0",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-036",
+   "distance": 3.56
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-003e4486",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-047",
+   "distance": 1.42
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-46c859c3",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-077",
+   "distance": 2.24
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-86ebd1c7",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-075",
+   "distance": 1.66
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-b9ea1b7b",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-124",
+   "distance": 1.67
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-7824d52c",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-131",
+   "distance": 3.42
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-5e3307d7",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-133",
+   "distance": 1.06
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-8c50212a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-197",
+   "distance": 2.9
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-66ac724b",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-018",
+   "distance": 1.75
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-94bd1040",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-033",
+   "distance": 1.01
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-7d1e381e",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-042",
+   "distance": 1.24
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-0014d636",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-086",
+   "distance": 1.45
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-e78322c2",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-088",
+   "distance": 1.21
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-735d2d46",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-093",
+   "distance": 1.01
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-ccf06f52",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-115",
+   "distance": 1.71
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-06f9eaf8",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-118",
+   "distance": 1.26
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-b776e883",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-117",
+   "distance": 1.68
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-41141fc3",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-005",
+   "distance": 1.13
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-d783fa9d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-105",
+   "distance": 1.13
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-586bbfe3",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-108",
+   "distance": 1.11
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-0c7329fc",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-155",
+   "distance": 1.84
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-f7e22095",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-174",
+   "distance": 2.49
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-9aec6328",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-184",
+   "distance": 1.03
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-231f4edd",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-136",
+   "distance": 1.02
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-0900df94",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-001",
+   "distance": 1.59
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-be83f1fc",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-002",
+   "distance": 1.29
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-92268568",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-006",
+   "distance": 2.39
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-1f94355c",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-007",
+   "distance": 1.8
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-94598b9e",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-004",
+   "distance": 1.06
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-ae99a711",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-003",
+   "distance": 1.84
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-651d4f15",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-008",
+   "distance": 1.01
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-9c93a626",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-014",
+   "distance": 1.35
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-306845c5",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-140",
+   "distance": 1.21
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-71bf6027",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-176",
+   "distance": 1.01
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-57edfb2a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-175",
+   "distance": 1.11
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-771a271d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-178",
+   "distance": 1.27
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-73eb664c",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-190",
+   "distance": 1.8
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-e841d620",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-191",
+   "distance": 1.25
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-c96b5ae7",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-195",
+   "distance": 1.25
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-6f2519dc",
+   "name": "Under the Bridge",
+   "distance": null
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-ba81f70d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-201",
+   "distance": 1
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-96ec81d2",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-202",
+   "distance": 3.03
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-442c47d2",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-025",
+   "distance": 2.46
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-30b9d5e3",
+   "name": "Under the Bridge",
+   "distance": null
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-df8947af",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-035",
+   "distance": 3.62
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-a7707606",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-038",
+   "distance": 1.15
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-ffa62ab6",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-037",
+   "distance": 1.58
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-036130e7",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-039",
+   "distance": 1.93
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-834e83a9",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-046",
+   "distance": 1.7
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-bcca6150",
+   "name": "Under the Bridge",
+   "distance": null
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-1a5e8e05",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-113",
+   "distance": 1.74
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-c9d333b4",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-119",
+   "distance": 1.66
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-d7bd2fb7",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-061",
+   "distance": 1.12
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-ebab3860",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-161",
+   "distance": 1.15
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-5767fa2a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-125",
+   "distance": 1.54
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-9fcde073",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-129",
+   "distance": 1.12
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-8a503b18",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-128",
+   "distance": 3.65
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-60d14f29",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-083",
+   "distance": 1.3
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-06e1df87",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-100",
+   "distance": 1.56
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-d1e4ecc2",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-102",
+   "distance": 1.07
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-b9be3c13",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-103",
+   "distance": 1.05
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-2f51c519",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-150",
+   "distance": 1.27
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-8c46ed00",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-153",
+   "distance": 1.48
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-1de823f7",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-156",
+   "distance": 1.32
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-26ba31ab",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-157",
+   "distance": 1.49
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-0ed12cb9",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-144",
+   "distance": 1.2
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-b05f267b",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-084",
+   "distance": 1.43
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-d9a6b22d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-087",
+   "distance": 1.04
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-fed34852",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-062",
+   "distance": 1.34
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-74bdfc9c",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-066",
+   "distance": 1.49
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-e6a77b7a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-076",
+   "distance": 1.68
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-9b5bc1e2",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-080",
+   "distance": 1.92
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-edd91af0",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-098",
+   "distance": 1.5
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-0bfe915d",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-121",
+   "distance": 1.09
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-65de105c",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-135",
+   "distance": 2.86
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-3b2c8e4c",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-145",
+   "distance": 1.05
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-ade6c23a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-147",
+   "distance": 1.39
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-734da633",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-164",
+   "distance": 1.24
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-27c9f150",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-167",
+   "distance": 3.09
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-fa8aa29f",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-051",
+   "distance": 3.75
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-3611a28e",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-059",
+   "distance": 1.2
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-d2908649",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-060",
+   "distance": 1.01
+  },
+  {
+   "slug": "under-the-bridge",
+   "source": "gtavimap",
+   "key": "game:under-the-bridge-0864f20a",
+   "name": "Under the Bridge",
+   "nearest": "under-the-bridge-064",
+   "distance": 1.2
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-d6e70adc",
+   "name": "Burg Facility 2",
+   "nearest": "treasure-009",
+   "distance": 2.94
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-b832c2ef",
+   "name": "Burg Facility 3",
+   "distance": null
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-7c8e1952",
+   "name": "Aquatic Bones",
+   "distance": null
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-78b066c8",
+   "name": "Burg Facility 4",
+   "distance": null
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-4585daa1",
+   "name": "Freighter Wreck",
+   "distance": null
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-dd2bcab6",
+   "name": "Submerged Fishing Boat",
+   "nearest": "underwater-005",
+   "distance": 1.49
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-d948f83e",
+   "name": "Burg Facility 1",
+   "distance": null
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-c1b7c718",
+   "name": "Burg Facility 5",
+   "distance": null
+  },
+  {
+   "slug": "underwater",
+   "source": "gtavimap",
+   "key": "game:underwater-d9077006",
+   "name": "Wrecked Submarine",
+   "distance": null
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-c4792a0f",
+   "name": "Sculptures: Catalan Blvd Garden",
+   "nearest": "waink-sculpture-010",
+   "distance": 5.7
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-c3c30405",
+   "name": "Curiosities: Halloween House",
+   "nearest": "waink-curiosity-021",
+   "distance": 1.68
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-45c92bc1",
+   "name": "Landmarks: Outlaw's Cabin",
+   "nearest": "waink-landmark-001",
+   "distance": 1.05
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-cd67110d",
+   "name": "Curiosities: Wreck of the Meerwunder",
+   "nearest": "waink-curiosity-001",
+   "distance": 3.17
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-d87f2bd5",
+   "name": "Landmarks: Bobcat Key Experimental Home",
+   "nearest": "waink-landmark-026",
+   "distance": 1.13
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-f4ea4f70",
+   "name": "Landmarks: Fleeca Field",
+   "nearest": "waink-landmark-017",
+   "distance": 4.11
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-130354c4",
+   "name": "Peewees Billboards: Peewees Billboard - Vice-Dale County",
+   "nearest": "waink-curiosity-062",
+   "distance": 2.45
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-165faa3e",
+   "name": "No Flusher Tags: No Flusher Tag - Washington Beach 1",
+   "nearest": "waink-noflusher-001",
+   "distance": 1.64
+  },
+  {
+   "slug": "waink-scans",
+   "source": "gtavimap",
+   "key": "game:waink-scans-cd18e35e",
+   "name": "Peewees Billboards: Peewees Billboard - Mariana County",
+   "nearest": "waink-curiosity-063",
+   "distance": 1.95
+  }
+ ]
+}

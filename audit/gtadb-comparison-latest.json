@@ -1,0 +1,703 @@
+{
+ "source": "https://github.com/rolux/gtadb.org",
+ "file": "map/data/6/landmarks.json",
+ "license": "CC BY 4.0 (LICENSE-DATA)",
+ "revisions": {
+  "old": "b6334a3e3386d028e8ffb4eab35b584bf588e59d",
+  "new": "7c64dae0f7ca1a7487b4ef0655b0efafbc2b98c1"
+ },
+ "sha256": {
+  "old": "b1c0bafb61033cfc34bec6a9d1e291a4ca075b7f8f91005800048ece7ea238e8",
+  "new": "7c43597876c36ff6a64d40ccbbd0d61bcf567e2ad616295568ec50be79e5fb53"
+ },
+ "upstream": {
+  "before": 4195,
+  "after": 5742,
+  "added": 1547,
+  "removed": 0,
+  "moved": 1381,
+  "renamed": 601
+ },
+ "catalog": {
+  "revision": "670dc19f8178ce6590ea9966b48f90c1c239465e",
+  "landmarks": 978,
+  "missingUpstream": 0,
+  "distanceToOld": {
+   "median": 0.034,
+   "p90": 0.059,
+   "max": 17.672
+  },
+  "distanceToNew": {
+   "median": 0.04,
+   "p90": 0.485,
+   "max": 27.343
+  },
+  "over1ToNew": 83
+ },
+ "review": [
+  {
+   "id": "L3440",
+   "name": "Tola Bay",
+   "upstreamName": "Tola Bay, Mariana County",
+   "distance": 27.343,
+   "x": 329.461,
+   "y": 575.221
+  },
+  {
+   "id": "L835",
+   "name": "Giant Fish Building",
+   "upstreamName": "Finns Diner, Lummox County",
+   "distance": 23.108,
+   "x": 473.35,
+   "y": 290.965
+  },
+  {
+   "id": "L3444",
+   "name": "Capri Sound",
+   "upstreamName": "Capri Sound, Leonida",
+   "distance": 21.446,
+   "x": 260.486,
+   "y": 484.173
+  },
+  {
+   "id": "L1068",
+   "name": "Bobcat Key",
+   "upstreamName": "?, Bobcat Key, Mariana County",
+   "distance": 19.03,
+   "x": 299.291,
+   "y": 543.576
+  },
+  {
+   "id": "L1553",
+   "name": "Emerald Springs",
+   "upstreamName": "Emerald River, Kelly County",
+   "distance": 17.672,
+   "x": 373.403,
+   "y": 450.527
+  },
+  {
+   "id": "L829",
+   "name": "Hangar",
+   "upstreamName": "Hangar, Mariana County",
+   "distance": 16.596,
+   "x": 288.705,
+   "y": 707.157
+  },
+  {
+   "id": "L164",
+   "name": "Water Tower",
+   "upstreamName": "Water Tower, Belville",
+   "distance": 13.859,
+   "x": 479.711,
+   "y": 425.395
+  },
+  {
+   "id": "L1947",
+   "name": "Railyard",
+   "upstreamName": "?, Lummox County",
+   "distance": 13.75,
+   "x": 416.966,
+   "y": 271.521
+  },
+  {
+   "id": "L1917",
+   "name": "Train Station",
+   "upstreamName": "?, Lummox County",
+   "distance": 12.742,
+   "x": 379.074,
+   "y": 287.932
+  },
+  {
+   "id": "L2498",
+   "name": "Train Bridge",
+   "upstreamName": "Bridge, Lummox County",
+   "distance": 11.785,
+   "x": 389.087,
+   "y": 277.943
+  },
+  {
+   "id": "L885",
+   "name": "Water Tower",
+   "upstreamName": "Water Tower, Balsero, Vice City",
+   "distance": 11.721,
+   "x": 441.702,
+   "y": 496.32
+  },
+  {
+   "id": "L827",
+   "name": "Control Tower",
+   "upstreamName": "Control Tower, Mariana County",
+   "distance": 10.189,
+   "x": 293.82,
+   "y": 718.058
+  },
+  {
+   "id": "L3445",
+   "name": "Borrachero Sound",
+   "upstreamName": "Borrachero Sound, Kelly County",
+   "distance": 8.733,
+   "x": 260.067,
+   "y": 426.544
+  },
+  {
+   "id": "L3149",
+   "name": "Train Station",
+   "upstreamName": "Train Station, Draper Island",
+   "distance": 8.541,
+   "x": 283.294,
+   "y": 360.529
+  },
+  {
+   "id": "L828",
+   "name": "Radar Tower",
+   "upstreamName": "Radar Tower, Mariana County",
+   "distance": 7.363,
+   "x": 304.81,
+   "y": 718.623
+  },
+  {
+   "id": "L381",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 7.053,
+   "x": 580.967,
+   "y": 473.796
+  },
+  {
+   "id": "L1920",
+   "name": "River",
+   "upstreamName": "Kalaga River, Lummox County",
+   "distance": 6.217,
+   "x": 435.863,
+   "y": 276.65
+  },
+  {
+   "id": "L1362",
+   "name": "Lighthouse",
+   "upstreamName": "?, Mariana County",
+   "distance": 6.183,
+   "x": 495.652,
+   "y": 605.94
+  },
+  {
+   "id": "L513",
+   "name": "Radio Mast",
+   "upstreamName": "Radio Mast, Kelly County",
+   "distance": 6.086,
+   "x": 347.749,
+   "y": 415.77
+  },
+  {
+   "id": "L1829",
+   "name": "Casino",
+   "upstreamName": "Kowaachobee Hotel & Casino, Omega Pkwy, Buckskin",
+   "distance": 5.826,
+   "x": 385.074,
+   "y": 490.651
+  },
+  {
+   "id": "L1531",
+   "name": "Train Tunnel",
+   "upstreamName": "Train Tunnel, Lummox County",
+   "distance": 5.647,
+   "x": 411.691,
+   "y": 287.701
+  },
+  {
+   "id": "L2104",
+   "name": "Train Station",
+   "upstreamName": "Grayson Train Station, Grayson, Lummox County",
+   "distance": 5.291,
+   "x": 340.329,
+   "y": 300.311
+  },
+  {
+   "id": "L3148",
+   "name": "Metro Mover Station",
+   "upstreamName": "Metro Mover Station, Salton, Vice City",
+   "distance": 4.997,
+   "x": 442.876,
+   "y": 507.595
+  },
+  {
+   "id": "L402",
+   "name": "Tucker's Tower",
+   "upstreamName": "Tucker's Tower, Kelly County",
+   "distance": 4.824,
+   "x": 389.722,
+   "y": 419.368
+  },
+  {
+   "id": "L380",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 4.416,
+   "x": 581.314,
+   "y": 480.084
+  },
+  {
+   "id": "L2852",
+   "name": "Crude Islands",
+   "upstreamName": "Crude Islands, Kelly County",
+   "distance": 4.243,
+   "x": 249.817,
+   "y": 440.36
+  },
+  {
+   "id": "L884",
+   "name": "Water Tower",
+   "upstreamName": "Water Tower, Leonard County",
+   "distance": 3.782,
+   "x": 428.145,
+   "y": 467.674
+  },
+  {
+   "id": "L373",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 3.606,
+   "x": 579.547,
+   "y": 517.697
+  },
+  {
+   "id": "L2031",
+   "name": "Broadcast Tower",
+   "upstreamName": "Broadcast Tower, Leonard County",
+   "distance": 3.01,
+   "x": 472.443,
+   "y": 390.184
+  },
+  {
+   "id": "L378",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 2.488,
+   "x": 580.235,
+   "y": 490.613
+  },
+  {
+   "id": "L445",
+   "name": "Presidential Bunker",
+   "upstreamName": "Presidential Bunker, Sharktooth Island",
+   "distance": 2.44,
+   "x": 516.119,
+   "y": 346.467
+  },
+  {
+   "id": "L379",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 2.436,
+   "x": 580.829,
+   "y": 485.968
+  },
+  {
+   "id": "L1916",
+   "name": "Train Station",
+   "upstreamName": "Train Station, Millport",
+   "distance": 2.432,
+   "x": 488.362,
+   "y": 318.37
+  },
+  {
+   "id": "L312",
+   "name": "Bridge",
+   "upstreamName": "Bridge, Port Gellhorn",
+   "distance": 2.411,
+   "x": 328.011,
+   "y": 359.645
+  },
+  {
+   "id": "L2032",
+   "name": "Crys",
+   "upstreamName": "Crys, Leonard County",
+   "distance": 2.349,
+   "x": 498.728,
+   "y": 416.535
+  },
+  {
+   "id": "L280",
+   "name": "Water Tower",
+   "upstreamName": "Water Tower, Kelly County",
+   "distance": 2.313,
+   "x": 354.735,
+   "y": 460.81
+  },
+  {
+   "id": "L301",
+   "name": "Radio Tower",
+   "upstreamName": "Radio Tower, Port Gellhorn",
+   "distance": 2.304,
+   "x": 308.918,
+   "y": 403.672
+  },
+  {
+   "id": "L996",
+   "name": "MacAlister Gold Mine",
+   "upstreamName": "Stone Hills Sawmill, Lummox County",
+   "distance": 2.194,
+   "x": 385.346,
+   "y": 296.015
+  },
+  {
+   "id": "L2431",
+   "name": "Hangars",
+   "upstreamName": "Hangars, Vice City International Airport",
+   "distance": 2.174,
+   "x": 421.49,
+   "y": 553.434
+  },
+  {
+   "id": "L419",
+   "name": "Simon's Tires",
+   "upstreamName": "Simon's Tires, La Perle, Vice City",
+   "distance": 2.072,
+   "x": 479.055,
+   "y": 475.571
+  },
+  {
+   "id": "L733",
+   "name": "Goliath",
+   "upstreamName": "Goliath, Mariana County",
+   "distance": 1.992,
+   "x": 395.335,
+   "y": 542.268
+  },
+  {
+   "id": "L3240",
+   "name": "August Hill Farm",
+   "upstreamName": "August Hill Farm, Leonard County",
+   "distance": 1.95,
+   "x": 501.146,
+   "y": 431.244
+  },
+  {
+   "id": "L477",
+   "name": "Allied Air Hangar",
+   "upstreamName": "Allied Air Hangar, Vice City International Airport",
+   "distance": 1.934,
+   "x": 444.907,
+   "y": 526.866
+  },
+  {
+   "id": "L377",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 1.873,
+   "x": 579.923,
+   "y": 495.231
+  },
+  {
+   "id": "L544",
+   "name": "Watson Bay Water Tower",
+   "upstreamName": "Watson Bay Water Tower, Watson Bay",
+   "distance": 1.86,
+   "x": 358.415,
+   "y": 613.293
+  },
+  {
+   "id": "L3411",
+   "name": "RES TRADE PAINT",
+   "upstreamName": "RES TRADE PAINT, La Perle, Vice City",
+   "distance": 1.777,
+   "x": 482.025,
+   "y": 473.972
+  },
+  {
+   "id": "L3399",
+   "name": "Reynold's Pharmacy",
+   "upstreamName": "Reynold's Pharmacy, Millport",
+   "distance": 1.679,
+   "x": 477.823,
+   "y": 309.386
+  },
+  {
+   "id": "L3397",
+   "name": "Trotman's Super Market",
+   "upstreamName": "Trotman's Super Market, Millport",
+   "distance": 1.607,
+   "x": 476.861,
+   "y": 309.66
+  },
+  {
+   "id": "L631",
+   "name": "Spaceship House",
+   "upstreamName": "Spaceship House, Leonida",
+   "distance": 1.6,
+   "x": 334.481,
+   "y": 297.699
+  },
+  {
+   "id": "L1559",
+   "name": "Dudz Island",
+   "upstreamName": "Lighthouse, Mariana County",
+   "distance": 1.586,
+   "x": 322.804,
+   "y": 665.442
+  },
+  {
+   "id": "L2263",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Washington Beach, Vice Beach",
+   "distance": 1.579,
+   "x": 559.67,
+   "y": 424.518
+  },
+  {
+   "id": "L2420",
+   "name": "Construction Site",
+   "upstreamName": "Construction Site, Ocean Beach, Vice Beach",
+   "distance": 1.563,
+   "x": 557.947,
+   "y": 502.371
+  },
+  {
+   "id": "L762",
+   "name": "Supermarket",
+   "upstreamName": "?, Key Lento",
+   "distance": 1.475,
+   "x": 424.311,
+   "y": 708.908
+  },
+  {
+   "id": "L881",
+   "name": "Fuzzard Power Station (2)",
+   "upstreamName": "Tortoise Head Power Plant (2), Peregrine Bay",
+   "distance": 1.469,
+   "x": 464.689,
+   "y": 629.885
+  },
+  {
+   "id": "L1523",
+   "name": "Tank",
+   "upstreamName": "Tank, Allied Crystal, Ambrosia",
+   "distance": 1.453,
+   "x": 421.605,
+   "y": 394.138
+  },
+  {
+   "id": "L657",
+   "name": "Water Tower",
+   "upstreamName": "Water Tower, Ambrosia",
+   "distance": 1.444,
+   "x": 418.557,
+   "y": 379.374
+  },
+  {
+   "id": "L3398",
+   "name": "Jacob's Tavern Bar",
+   "upstreamName": "Jacob's Tavern Bar, Millport",
+   "distance": 1.406,
+   "x": 477.518,
+   "y": 309.457
+  },
+  {
+   "id": "L3396",
+   "name": "The Old Mill Barber Shop",
+   "upstreamName": "The Old Mill Barber Shop, Millport",
+   "distance": 1.377,
+   "x": 476.6,
+   "y": 309.753
+  },
+  {
+   "id": "L880",
+   "name": "Fuzzard Power Station (1)",
+   "upstreamName": "Tortoise Head Power Plant (1), Peregrine Bay",
+   "distance": 1.373,
+   "x": 464.696,
+   "y": 628.613
+  },
+  {
+   "id": "L336",
+   "name": "Cell Tower",
+   "upstreamName": "Cell Tower, Key Lento",
+   "distance": 1.318,
+   "x": 446.906,
+   "y": 688.458
+  },
+  {
+   "id": "L269",
+   "name": "Cell Tower",
+   "upstreamName": "Cell Tower, Route 1, Key Lento",
+   "distance": 1.314,
+   "x": 406.906,
+   "y": 723.548
+  },
+  {
+   "id": "L882",
+   "name": "Fuzzard Power Station (3)",
+   "upstreamName": "Tortoise Head Power Plant (3), Peregrine Bay",
+   "distance": 1.314,
+   "x": 464.692,
+   "y": 631.207
+  },
+  {
+   "id": "L1042",
+   "name": "Cell Tower",
+   "upstreamName": "Cell Tower, Key Lento",
+   "distance": 1.303,
+   "x": 451.67,
+   "y": 675.129
+  },
+  {
+   "id": "L1522",
+   "name": "Tank",
+   "upstreamName": "Tank, Allied Crystal, Ambrosia",
+   "distance": 1.296,
+   "x": 420.365,
+   "y": 394.379
+  },
+  {
+   "id": "L314",
+   "name": "Water Tower",
+   "upstreamName": "Water Tower, Port Gellhorn",
+   "distance": 1.294,
+   "x": 313.952,
+   "y": 370.224
+  },
+  {
+   "id": "L160",
+   "name": "Construction Site",
+   "upstreamName": "Construction Site, Waning Sands",
+   "distance": 1.276,
+   "x": 509.385,
+   "y": 379.71
+  },
+  {
+   "id": "L879",
+   "name": "Fuzzard Power Station (S)",
+   "upstreamName": "Tortoise Head Power Plant (S), Peregrine Bay",
+   "distance": 1.269,
+   "x": 462.337,
+   "y": 623.781
+  },
+  {
+   "id": "L2517",
+   "name": "R",
+   "upstreamName": "Roval, Decor District, Vice City",
+   "distance": 1.262,
+   "x": 501.308,
+   "y": 441.638
+  },
+  {
+   "id": "L256",
+   "name": "Fuzzard Power Station (N)",
+   "upstreamName": "Tortoise Head Power Plant (N), Peregrine Bay",
+   "distance": 1.249,
+   "x": 462.337,
+   "y": 621.758
+  },
+  {
+   "id": "L305",
+   "name": "Radio Mast",
+   "upstreamName": "Radio Mast, Kelly County",
+   "distance": 1.245,
+   "x": 352.949,
+   "y": 407.105
+  },
+  {
+   "id": "L2036",
+   "name": "Palometa Seafood Restaurant",
+   "upstreamName": "Palometa Seafood Restaurant, Ocean Beach, Vice Beach",
+   "distance": 1.206,
+   "x": 562.834,
+   "y": 510.034
+  },
+  {
+   "id": "L2155",
+   "name": "Lombank",
+   "upstreamName": "Lombank, Ocean Beach, Vice Beach",
+   "distance": 1.167,
+   "x": 562.932,
+   "y": 510.85
+  },
+  {
+   "id": "L1984",
+   "name": "Port",
+   "upstreamName": "Port, Millport",
+   "distance": 1.16,
+   "x": 487.391,
+   "y": 294.831
+  },
+  {
+   "id": "L374",
+   "name": "Lifeguard Tower",
+   "upstreamName": "Lifeguard Tower, Ocean Beach, Vice Beach",
+   "distance": 1.152,
+   "x": 579.095,
+   "y": 512.335
+  },
+  {
+   "id": "L726",
+   "name": "Hair salon",
+   "upstreamName": "The Good Place, Watson Bay",
+   "distance": 1.149,
+   "x": 356.584,
+   "y": 615.83
+  },
+  {
+   "id": "L926",
+   "name": "Football Stadium",
+   "upstreamName": "Ambrosia Rodeo, Ambrosia",
+   "distance": 1.149,
+   "x": 413.372,
+   "y": 375.512
+  },
+  {
+   "id": "L883",
+   "name": "Sculpture",
+   "upstreamName": "Sculpture, Shoreline, Vice City",
+   "distance": 1.133,
+   "x": 501.603,
+   "y": 522.263
+  },
+  {
+   "id": "L401",
+   "name": "Tank",
+   "upstreamName": "Tank, Allied Crystal, Ambrosia",
+   "distance": 1.083,
+   "x": 419.875,
+   "y": 395.632
+  },
+  {
+   "id": "L273",
+   "name": "Air Force Radar Station",
+   "upstreamName": "Air Force Radar Station, Maroon Key",
+   "distance": 1.056,
+   "x": 378.348,
+   "y": 724.666
+  },
+  {
+   "id": "L1603",
+   "name": "Railyard",
+   "upstreamName": "Railyard, Balsero, Vice City",
+   "distance": 1.034,
+   "x": 443.05,
+   "y": 491.123
+  },
+  {
+   "id": "L1051",
+   "name": "Warehouse",
+   "upstreamName": "Warehouse, Allied Crystal, Ambrosia",
+   "distance": 1.031,
+   "x": 421.764,
+   "y": 404.421
+  },
+  {
+   "id": "L409",
+   "name": "Conch King",
+   "upstreamName": "Conch King, La Perle, Vice City",
+   "distance": 1.03,
+   "x": 482.242,
+   "y": 463.43
+  },
+  {
+   "id": "L408",
+   "name": "Jeudy's Food Depot",
+   "upstreamName": "Jeudy's Food Depot, La Perle, Vice City",
+   "distance": 1.013,
+   "x": 482.57,
+   "y": 463.719
+  }
+ ]
+}

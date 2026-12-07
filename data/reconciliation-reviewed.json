@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-07",
-  "note": "Equivalências revisadas à mão entre registros do Open GTA 6 Map e pontos já publicados. O ID mais antigo fica; o novo vira alias. Duplicatas prováveis SEM evidência suficiente ficam só no relatório (audit/locations-delta-2026-12-07.json).",
+  "note": "Equivalências revisadas à mão entre registros do Open GTA 6 Map e pontos já publicados. O ID mais antigo fica; o novo vira alias. Duplicatas prováveis SEM evidência suficiente ficam só no relatório (audit/reconciliation-latest.json, campo review).",
   "aliases": [
     {"from":"gang-compound-003","to":"gang-operation-042","reason":"\"Gang Compound\" sem nome a 0,17 unidade da Watson Bay Safehouse (La Polilla Negra): mesmo complexo, mesma função."},
     {"from":"car-dealership-001","to":"L702","reason":"Status Auto Imports: mesmo nome a 0,43 unidade do pino já curado em Concessionárias."},

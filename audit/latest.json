@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-24",
- "catalogRevision": "d8609016b8a883988d7abac4b6b1b1d98708ca70",
+ "generated": "2026-12-07",
+ "catalogRevision": "670dc19f8178ce6590ea9966b48f90c1c239465e",
  "totals": {
-  "imported": 5709,
-  "catalog": 5665,
-  "consultable": 5694,
+  "imported": 9225,
+  "catalog": 9174,
+  "consultable": 8850,
   "curatedAliases": 7,
   "reclassified": 66,
   "hiddenBeforeChapter3": {
@@ -102,7 +102,7 @@
    "expected": 21,
    "extra": 0,
    "localKind": "store",
-   "localTotal": 106,
+   "localTotal": 107,
    "matched": 21,
    "missing": [],
    "misclassified": []
@@ -112,7 +112,7 @@
    "expected": 14,
    "extra": 0,
    "localKind": "store",
-   "localTotal": 106,
+   "localTotal": 107,
    "matched": 13,
    "missing": [],
    "misclassified": [
@@ -128,14 +128,14 @@
   "clothes": {
    "name": "Lojas de roupas",
    "group": "Locais e serviços",
-   "total": 69,
+   "total": 80,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 69
+    "na": 80
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -158,14 +158,14 @@
   "safehouse": {
    "name": "Esconderijos",
    "group": "Pessoal",
-   "total": 22,
+   "total": 28,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 22
+    "na": 28
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -173,13 +173,13 @@
   "store": {
    "name": "Lojas assaltáveis (Stick Ups)",
    "group": "Operações",
-   "total": 106,
+   "total": 107,
    "withReward": 29,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
-    "unknown": 106,
+    "unknown": 107,
     "na": 0
    },
    "unknownSafeCode": 0,
@@ -188,14 +188,14 @@
   "building": {
    "name": "Edifícios e marcos",
    "group": "Locais e serviços",
-   "total": 521,
+   "total": 535,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 521
+    "na": 535
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -203,14 +203,14 @@
   "bar": {
    "name": "Bares e boates",
    "group": "Locais e serviços",
-   "total": 143,
+   "total": 145,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 143
+    "na": 145
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -218,14 +218,14 @@
   "food": {
    "name": "Restaurantes e cafés",
    "group": "Locais e serviços",
-   "total": 296,
+   "total": 323,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 296
+    "na": 323
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -263,14 +263,14 @@
   "transport": {
    "name": "Transporte",
    "group": "Locais e serviços",
-   "total": 520,
+   "total": 614,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 520
+    "na": 614
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -293,14 +293,14 @@
   "civic": {
    "name": "Serviços públicos",
    "group": "Locais e serviços",
-   "total": 123,
+   "total": 130,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 123
+    "na": 130
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -318,7 +318,7 @@
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 0
+   "linked": 6
   },
   "bigbank": {
    "name": "Grandes bancos · cofre",
@@ -333,19 +333,19 @@
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 0
+   "linked": 2
   },
   "electronics": {
    "name": "Eletrônicos",
    "group": "Locais e serviços",
-   "total": 15,
+   "total": 18,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 15
+    "na": 18
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -398,14 +398,14 @@
   "card": {
    "name": "Cartas colecionáveis",
    "group": "Colecionáveis",
-   "total": 447,
+   "total": 601,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 447
+    "na": 601
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -413,43 +413,43 @@
   "carservice": {
    "name": "Outros serviços automotivos",
    "group": "Veículos",
-   "total": 10,
+   "total": 14,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 10
+    "na": 14
    },
    "unknownSafeCode": 0,
    "linked": 0
   },
-  "other": {
-   "name": "Pontos de interesse especiais",
-   "group": "Exploração",
-   "total": 388,
+  "package": {
+   "name": "Pacotes escondidos",
+   "group": "Itens e recursos",
+   "total": 212,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
-    "unknown": 0,
-    "na": 388
+    "unknown": 212,
+    "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 0
+   "linked": 3
   },
   "event": {
    "name": "Eventos aleatórios",
    "group": "Exploração",
-   "total": 281,
+   "total": 759,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
-    "unknown": 281,
+    "unknown": 759,
     "na": 0
    },
    "unknownSafeCode": 0,
@@ -468,19 +468,19 @@
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 40
+   "linked": 42
   },
   "easter": {
    "name": "Easter eggs",
    "group": "Exploração",
-   "total": 23,
+   "total": 200,
    "withReward": 1,
-   "withGuide": 2,
+   "withGuide": 1,
    "states": {
-    "met": 2,
+    "met": 1,
     "unmet": 0,
     "unknown": 0,
-    "na": 21
+    "na": 199
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -513,7 +513,7 @@
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 0
+   "linked": 5
   },
   "jewelry": {
    "name": "Joalherias",
@@ -528,7 +528,7 @@
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 0
+   "linked": 6
   },
   "pawn": {
    "name": "Casas de penhores",
@@ -543,7 +543,7 @@
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 6
+   "linked": 9
   },
   "race": {
    "name": "Corridas",
@@ -576,19 +576,19 @@
    "linked": 0
   },
   "pickup": {
-   "name": "Armas no chão",
+   "name": "Armas e coletes no chão",
    "group": "Itens e recursos",
-   "total": 86,
+   "total": 212,
    "withReward": 0,
    "withGuide": 1,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 86
+    "na": 212
    },
    "unknownSafeCode": 0,
-   "linked": 13
+   "linked": 42
   },
   "stunt": {
    "name": "Saltos acrobáticos",
@@ -623,29 +623,29 @@
   "safe": {
    "name": "Cofres",
    "group": "Itens e recursos",
-   "total": 96,
+   "total": 316,
    "withReward": 0,
    "withGuide": 1,
    "states": {
     "met": 0,
     "unmet": 0,
-    "unknown": 96,
+    "unknown": 316,
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 42
+   "linked": 70
   },
   "meteorite": {
    "name": "Meteoritos",
    "group": "Colecionáveis",
-   "total": 78,
+   "total": 321,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 78
+    "na": 321
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -653,14 +653,14 @@
   "treasure": {
    "name": "Tesouros",
    "group": "Itens e recursos",
-   "total": 6,
+   "total": 8,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 6
+    "na": 8
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -668,14 +668,14 @@
   "atm": {
    "name": "Caixas eletrônicos (ATMs)",
    "group": "Locais e serviços",
-   "total": 181,
+   "total": 213,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 181
+    "na": 213
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -743,14 +743,14 @@
   "ev": {
    "name": "Carregadores elétricos",
    "group": "Locais e serviços",
-   "total": 124,
+   "total": 125,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 124
+    "na": 125
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -758,14 +758,14 @@
   "fishing": {
    "name": "Pesca",
    "group": "Atividades",
-   "total": 36,
+   "total": 38,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 36
+    "na": 38
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -788,14 +788,14 @@
   "magazine": {
    "name": "Livros e revistas",
    "group": "Colecionáveis",
-   "total": 93,
+   "total": 179,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 93
+    "na": 179
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -848,26 +848,26 @@
   "vehicle": {
    "name": "Veículos variantes",
    "group": "Veículos",
-   "total": 262,
+   "total": 279,
    "withReward": 0,
    "withGuide": 2,
    "states": {
     "met": 1,
     "unmet": 3,
-    "unknown": 258,
+    "unknown": 275,
     "na": 0
    },
    "unknownSafeCode": 0,
-   "linked": 24
+   "linked": 25
   },
   "towatm": {
    "name": "Caixas eletrônicos rebocáveis",
    "group": "Operações",
-   "total": 96,
+   "total": 123,
    "withReward": 0,
    "withGuide": 0,
    "states": {
-    "met": 96,
+    "met": 123,
     "unmet": 0,
     "unknown": 0,
     "na": 0
@@ -893,14 +893,14 @@
   "waink": {
    "name": "Escaneamentos WAiNK",
    "group": "Colecionáveis",
-   "total": 101,
+   "total": 131,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 101
+    "na": 131
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -908,14 +908,14 @@
   "flamingo": {
    "name": "Flamingos de cocaína",
    "group": "Colecionáveis",
-   "total": 55,
+   "total": 121,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 55
+    "na": 121
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -923,14 +923,14 @@
   "parachute": {
    "name": "Caixas de paraquedas",
    "group": "Itens e recursos",
-   "total": 7,
+   "total": 28,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 7
+    "na": 28
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -938,13 +938,13 @@
   "drug": {
    "name": "Drogas e contrabando",
    "group": "Itens e recursos",
-   "total": 16,
+   "total": 38,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
-    "unknown": 16,
+    "unknown": 38,
     "na": 0
    },
    "unknownSafeCode": 0,
@@ -953,14 +953,59 @@
   "hunting": {
    "name": "Caça",
    "group": "Atividades",
-   "total": 9,
+   "total": 51,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 9
+    "na": 51
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "mystery": {
+   "name": "Mistérios e Easter Eggs",
+   "group": "Exploração",
+   "total": 26,
+   "withReward": 0,
+   "withGuide": 12,
+   "states": {
+    "met": 1,
+    "unmet": 0,
+    "unknown": 11,
+    "na": 14
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "carmeet": {
+   "name": "Encontros de carros",
+   "group": "Veículos",
+   "total": 6,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 6
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "lootbox": {
+   "name": "Caixas de loot amarelas",
+   "group": "Itens e recursos",
+   "total": 794,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 794
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -968,14 +1013,14 @@
   "meditation": {
    "name": "Meditação",
    "group": "Atividades",
-   "total": 10,
+   "total": 11,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 10
+    "na": 11
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -983,14 +1028,29 @@
   "streetart": {
    "name": "Arte de rua",
    "group": "Colecionáveis",
-   "total": 62,
+   "total": 114,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 62
+    "na": 114
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "scoop": {
+   "name": "Contêineres SCOOP",
+   "group": "Itens e recursos",
+   "total": 342,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 342
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -998,44 +1058,119 @@
   "watch": {
    "name": "Relógios de luxo",
    "group": "Itens e recursos",
-   "total": 23,
+   "total": 42,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 23
+    "na": 42
    },
    "unknownSafeCode": 0,
-   "linked": 5
+   "linked": 8
   },
   "weapon": {
    "name": "Armas especiais",
    "group": "Itens e recursos",
-   "total": 87,
+   "total": 110,
    "withReward": 0,
    "withGuide": 1,
    "states": {
     "met": 0,
     "unmet": 0,
-    "unknown": 87,
+    "unknown": 110,
     "na": 0
    },
    "unknownSafeCode": 0,
    "linked": 28
   },
-  "shop": {
-   "name": "Lojas e serviços",
-   "group": "Locais e serviços",
-   "total": 118,
+  "doubloon": {
+   "name": "Dobrões",
+   "group": "Colecionáveis",
+   "total": 92,
    "withReward": 0,
    "withGuide": 0,
    "states": {
     "met": 0,
     "unmet": 0,
     "unknown": 0,
-    "na": 118
+    "na": 92
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "kitty": {
+   "name": "Laboratórios de Kitty Litter",
+   "group": "Operações",
+   "total": 20,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 20
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "wyman": {
+   "name": "Peças de carros do Wyman",
+   "group": "Colecionáveis",
+   "total": 15,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 15
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "outfit": {
+   "name": "Roupas para coletar",
+   "group": "Itens e recursos",
+   "total": 17,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 17
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "underwater": {
+   "name": "Descobertas subaquáticas",
+   "group": "Exploração",
+   "total": 25,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 25
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
+  "shop": {
+   "name": "Lojas e serviços",
+   "group": "Locais e serviços",
+   "total": 114,
+   "withReward": 0,
+   "withGuide": 0,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 0,
+    "na": 114
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -1070,6 +1205,21 @@
    "unknownSafeCode": 0,
    "linked": 0
   },
+  "dealership": {
+   "name": "Concessionárias",
+   "group": "Veículos",
+   "total": 8,
+   "withReward": 0,
+   "withGuide": 8,
+   "states": {
+    "met": 0,
+    "unmet": 0,
+    "unknown": 8,
+    "na": 0
+   },
+   "unknownSafeCode": 0,
+   "linked": 0
+  },
   "kenton": {
    "name": "Tesouros do Kenton",
    "group": "Colecionáveis",
@@ -1081,21 +1231,6 @@
     "unmet": 0,
     "unknown": 0,
     "na": 41
-   },
-   "unknownSafeCode": 0,
-   "linked": 0
-  },
-  "underwater": {
-   "name": "Descobertas subaquáticas",
-   "group": "Exploração",
-   "total": 6,
-   "withReward": 0,
-   "withGuide": 0,
-   "states": {
-    "met": 0,
-    "unmet": 0,
-    "unknown": 0,
-    "na": 6
    },
    "unknownSafeCode": 0,
    "linked": 0
@@ -1114,72 +1249,59 @@
    },
    "unknownSafeCode": 0,
    "linked": 0
-  },
-  "kitty": {
-   "name": "Laboratórios de Kitty Litter",
-   "group": "Operações",
-   "total": 13,
-   "withReward": 0,
-   "withGuide": 0,
-   "states": {
-    "met": 0,
-    "unmet": 0,
-    "unknown": 0,
-    "na": 13
-   },
-   "unknownSafeCode": 0,
-   "linked": 0
   }
  },
  "rawKinds": {
-  "clothes": 69,
-  "shop": 504,
-  "safehouse": 22,
-  "food": 462,
-  "building": 522,
+  "clothes": 79,
+  "shop": 544,
+  "safehouse": 29,
+  "food": 489,
+  "building": 541,
   "workshop": 33,
-  "gang": 43,
-  "transport": 488,
+  "transport": 505,
   "leisure": 55,
-  "civic": 123,
-  "bank": 24,
-  "store": 86,
-  "electronics": 15,
-  "fence": 20,
+  "civic": 130,
+  "bank": 56,
+  "store": 87,
+  "electronics": 18,
+  "fence": 17,
   "gym": 9,
-  "card": 447,
-  "package": 71,
-  "event": 281,
+  "card": 603,
+  "package": 212,
+  "event": 764,
+  "gang": 43,
   "payday": 7,
   "smash": 35,
   "race": 54,
   "arcade": 51,
-  "vehicle": 386,
-  "weapon": 173,
+  "vehicle": 650,
+  "weapon": 320,
   "stunt": 130,
   "bottle": 6,
-  "safe": 96,
-  "meteorite": 78,
-  "treasure": 6,
-  "basejump": 32,
+  "safe": 317,
+  "meteorite": 321,
+  "treasure": 59,
+  "basejump": 53,
   "hoop": 100,
   "bookswap": 8,
   "drone": 42,
-  "fishing": 36,
+  "fishing": 38,
   "knife": 40,
-  "magazine": 92,
+  "magazine": 178,
   "mural": 5,
   "playlist": 7,
   "range": 15,
-  "towatm": 94,
+  "towatm": 121,
   "bridge": 202,
-  "waink": 101,
-  "drug": 71,
-  "hunting": 9,
-  "other": 340,
-  "meditation": 10,
-  "streetart": 62,
-  "easter": 21,
+  "waink": 127,
+  "flamingo": 122,
+  "drug": 38,
+  "hunting": 51,
+  "other": 1432,
+  "meditation": 11,
+  "streetart": 114,
+  "easter": 199,
+  "underwater": 25,
   "hotel": 30,
   "nature": 52
  },
@@ -1621,16 +1743,16 @@
    "mesmoNoCapitulo5": 12
   },
   "card": {
-   "capitulo3": 447,
-   "mesmoNoCapitulo5": 447
+   "capitulo3": 443,
+   "mesmoNoCapitulo5": 443
   },
-  "other": {
-   "capitulo3": 388,
-   "mesmoNoCapitulo5": 388
+  "package": {
+   "capitulo3": 71,
+   "mesmoNoCapitulo5": 71
   },
   "event": {
-   "capitulo3": 281,
-   "mesmoNoCapitulo5": 281
+   "capitulo3": 276,
+   "mesmoNoCapitulo5": 276
   },
   "gang": {
    "capitulo3": 42,
@@ -1669,16 +1791,16 @@
    "mesmoNoCapitulo5": 6
   },
   "safe": {
-   "capitulo3": 94,
-   "mesmoNoCapitulo5": 94
+   "capitulo3": 93,
+   "mesmoNoCapitulo5": 93
   },
   "meteorite": {
    "capitulo3": 78,
    "mesmoNoCapitulo5": 78
   },
   "treasure": {
-   "capitulo3": 6,
-   "mesmoNoCapitulo5": 6
+   "capitulo3": 5,
+   "mesmoNoCapitulo5": 5
   },
   "basejump": {
    "capitulo3": 25,
@@ -1748,6 +1870,18 @@
    "capitulo3": 9,
    "mesmoNoCapitulo5": 9
   },
+  "mystery": {
+   "capitulo3": 5,
+   "mesmoNoCapitulo5": 5
+  },
+  "carmeet": {
+   "capitulo3": 1,
+   "mesmoNoCapitulo5": 1
+  },
+  "transport": {
+   "capitulo3": 13,
+   "mesmoNoCapitulo5": 13
+  },
   "meditation": {
    "capitulo3": 10,
    "mesmoNoCapitulo5": 10
@@ -1755,6 +1889,14 @@
   "streetart": {
    "capitulo3": 62,
    "mesmoNoCapitulo5": 62
+  },
+  "lootbox": {
+   "capitulo3": 252,
+   "mesmoNoCapitulo5": 252
+  },
+  "scoop": {
+   "capitulo3": 53,
+   "mesmoNoCapitulo5": 53
   },
   "watch": {
    "capitulo3": 23,
@@ -1776,6 +1918,10 @@
    "capitulo3": 1,
    "mesmoNoCapitulo5": 1
   },
+  "doubloon": {
+   "capitulo3": 1,
+   "mesmoNoCapitulo5": 1
+  },
   "spray": {
    "capitulo3": 1,
    "mesmoNoCapitulo5": 1
@@ -1783,11 +1929,11 @@
  },
  "duplicates": [
   {
-   "a": "card-americas-next-top-hooker-009",
-   "b": "card-americas-next-top-hooker-025",
-   "name": "America's Next Top Hooker card: Kalvyn (Standard)",
-   "kind": "card",
-   "distance": 0.47
+   "a": "treasure-006",
+   "b": "doubloon-037",
+   "name": "Gold Doubloon",
+   "kind": "doubloon",
+   "distance": 0.4
   },
   {
    "a": "L2718",
@@ -1813,74 +1959,24 @@
  ],
  "invalid": [
   {
-   "id": "clue-kitty-historia",
-   "name": "Kitty Litter · Laboratório da história",
-   "kind": "kitty"
+   "id": "mystery-silent-hill",
+   "name": "Hotel assombrado · Silent Hill",
+   "kind": "mystery"
   },
   {
-   "id": "clue-kitty-balsero-1",
-   "name": "Kitty Litter · Balsero 1",
-   "kind": "kitty"
+   "id": "mystery-backrooms",
+   "name": "The Backrooms",
+   "kind": "mystery"
   },
   {
-   "id": "clue-kitty-balsero-2",
-   "name": "Kitty Litter · Balsero 2",
-   "kind": "kitty"
+   "id": "mystery-kraken",
+   "name": "Kraken · criatura subaquática",
+   "kind": "mystery"
   },
   {
-   "id": "clue-kitty-balsero-3",
-   "name": "Kitty Litter · Balsero 3",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-central-rockridge-1",
-   "name": "Kitty Litter · Central Rockridge 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-crosstown-1",
-   "name": "Kitty Litter · Crosstown 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-crosstown-2",
-   "name": "Kitty Litter · Crosstown 2",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-crosstown-3",
-   "name": "Kitty Litter · Crosstown 3",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-decor-district-1",
-   "name": "Kitty Litter · Decor District 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-little-cuba-1",
-   "name": "Kitty Litter · Little Cuba 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-salton-1",
-   "name": "Kitty Litter · Salton 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-tequesta-1",
-   "name": "Kitty Litter · Tequesta 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-kitty-vice-dale-1",
-   "name": "Kitty Litter · Vice-Dale 1",
-   "kind": "kitty"
-  },
-  {
-   "id": "clue-wreck-ocio",
-   "name": "Nuestra Señora del Ocio",
-   "kind": "underwater"
+   "id": "dealer-karin",
+   "name": "Vice City Karin",
+   "kind": "dealership"
   }
  ],
  "suspicious": [
@@ -1915,7 +2011,7 @@
   {
    "id": "hidden-package-015",
    "name": "Jewellery Lockbox ($300)",
-   "kind": "other",
+   "kind": "package",
    "near": [],
    "verdict": "nome sugere, sem evidência de atividade; não contabilizado"
   },
@@ -1927,6 +2023,59 @@
     "payday-loan-007 (Cash Flow)"
    ],
    "verdict": "próximo de um alvo catalogado"
+  },
+  {
+   "id": "scoop-container-091",
+   "name": "SCOOP Crate (Pawn & Gun)",
+   "kind": "scoop",
+   "near": [],
+   "verdict": "nome sugere, sem evidência de atividade; não contabilizado"
+  },
+  {
+   "id": "hidden-package-222",
+   "name": "Ecstasy (pawn shop garage)",
+   "kind": "package",
+   "near": [
+    "smash-n-grab-009 (Pawn City)"
+   ],
+   "verdict": "próximo de um alvo catalogado"
+  },
+  {
+   "id": "waink-noflusher-003",
+   "name": "No Flusher Tag: Downtown Pawn",
+   "kind": "waink",
+   "near": [],
+   "verdict": "nome sugere, sem evidência de atividade; não contabilizado"
+  },
+  {
+   "id": "yellow-loot-box-576",
+   "name": "Yellow Loot Box (Payday Loans roof)",
+   "kind": "lootbox",
+   "near": [],
+   "verdict": "nome sugere, sem evidência de atividade; não contabilizado"
+  },
+  {
+   "id": "yellow-loot-box-601",
+   "name": "Yellow Loot Box (pawn shop strip roof)",
+   "kind": "lootbox",
+   "near": [],
+   "verdict": "nome sugere, sem evidência de atividade; não contabilizado"
+  },
+  {
+   "id": "random-event-631",
+   "name": "M7 Rob Hamlet Pawn",
+   "kind": "event",
+   "near": [
+    "smash-n-grab-004 (Hamlet Pawn)"
+   ],
+   "verdict": "próximo de um alvo catalogado"
+  },
+  {
+   "id": "yellow-loot-box-720",
+   "name": "Yellow Loot Box (garage behind Dorado Pawn Shop)",
+   "kind": "lootbox",
+   "near": [],
+   "verdict": "nome sugere, sem evidência de atividade; não contabilizado"
   },
   {
    "id": "L298",
@@ -2005,7 +2154,7 @@
    "requisitosConhecidos": 1
   },
   "safe": {
-   "total": 96,
+   "total": 316,
    "valor": 0,
    "senha": 26,
    "cofre": 1,
@@ -2025,7 +2174,7 @@
    "requisitosConhecidos": 4
   },
   "weapon": {
-   "total": 87,
+   "total": 110,
    "valor": 0,
    "senha": 0,
    "cofre": 0,
@@ -2035,7 +2184,7 @@
    "requisitosConhecidos": 0
   },
   "store": {
-   "total": 106,
+   "total": 107,
    "valor": 29,
    "senha": 0,
    "cofre": 0,
@@ -2045,17 +2194,17 @@
    "requisitosConhecidos": 0
   },
   "towatm": {
-   "total": 96,
+   "total": 123,
    "valor": 0,
    "senha": 0,
    "cofre": 0,
    "desbloqueio": 0,
    "alarme": 0,
    "guia": 0,
-   "requisitosConhecidos": 96
+   "requisitosConhecidos": 123
   },
   "drug": {
-   "total": 16,
+   "total": 38,
    "valor": 0,
    "senha": 0,
    "cofre": 0,
@@ -2065,7 +2214,7 @@
    "requisitosConhecidos": 0
   },
   "watch": {
-   "total": 23,
+   "total": 42,
    "valor": 0,
    "senha": 0,
    "cofre": 0,
@@ -2320,8 +2469,8 @@
   {
    "label": "Lojas assaltáveis",
    "mapgenie": 107,
-   "local": 106,
-   "diff": -1,
+   "local": 107,
+   "diff": 0,
    "categories": [
     "Convenience Store",
     "Fast Food",
@@ -2334,8 +2483,8 @@
   {
    "label": "Caixas eletrônicos rebocáveis",
    "mapgenie": 127,
-   "local": 96,
-   "diff": -31,
+   "local": 123,
+   "diff": -4,
    "categories": [
     "ATM (Towable)"
    ],
@@ -2366,8 +2515,8 @@
   {
    "label": "Cofres",
    "mapgenie": 40,
-   "local": 96,
-   "diff": 56,
+   "local": 316,
+   "diff": 276,
    "categories": [
     "Safe"
    ],
@@ -2388,8 +2537,8 @@
   {
    "label": "ATMs",
    "mapgenie": 223,
-   "local": 181,
-   "diff": -42,
+   "local": 213,
+   "diff": -10,
    "categories": [
     "ATM"
    ],
@@ -2472,8 +2621,8 @@
   {
    "label": "Lava-rápidos e aluguel",
    "mapgenie": 9,
-   "local": 10,
-   "diff": 1,
+   "local": 14,
+   "diff": 5,
    "categories": [
     "Car Wash",
     "Rental Vehicle"
@@ -2485,8 +2634,8 @@
   {
    "label": "Carregadores elétricos",
    "mapgenie": 126,
-   "local": 124,
-   "diff": -2,
+   "local": 125,
+   "diff": -1,
    "categories": [
     "Electric Charger"
    ],
@@ -2533,8 +2682,8 @@
   {
    "label": "Garagens",
    "mapgenie": 21,
-   "local": 14,
-   "diff": -7,
+   "local": 20,
+   "diff": -1,
    "categories": [
     "Purchasable Garage",
     "Garage"
@@ -2546,8 +2695,8 @@
   {
    "label": "Veículos variantes",
    "mapgenie": 85,
-   "local": 262,
-   "diff": 177,
+   "local": 279,
+   "diff": 194,
    "categories": [
     "Standout Vehicle"
    ],
@@ -2558,8 +2707,8 @@
   {
    "label": "Lojas de roupas",
    "mapgenie": 67,
-   "local": 69,
-   "diff": 2,
+   "local": 80,
+   "diff": 13,
    "categories": [
     "Casual & Street",
     "Sportswear",
@@ -2588,8 +2737,8 @@
   {
    "label": "Eletrônicos",
    "mapgenie": 15,
-   "local": 15,
-   "diff": 0,
+   "local": 18,
+   "diff": 3,
    "categories": [
     "Electronics"
    ],
@@ -2600,8 +2749,8 @@
   {
    "label": "Cafés e lanches",
    "mapgenie": 89,
-   "local": 103,
-   "diff": 14,
+   "local": 114,
+   "diff": 25,
    "categories": [
     "Cafes & Takeout"
    ],
@@ -2613,8 +2762,8 @@
   {
    "label": "Bares",
    "mapgenie": 122,
-   "local": 138,
-   "diff": 16,
+   "local": 140,
+   "diff": 18,
    "categories": [
     "Bar"
    ],
@@ -2625,8 +2774,8 @@
   {
    "label": "Comida de rua",
    "mapgenie": 119,
-   "local": 154,
-   "diff": 35,
+   "local": 166,
+   "diff": 47,
    "categories": [
     "Street Food"
    ],
@@ -2637,8 +2786,8 @@
   {
    "label": "WAiNK",
    "mapgenie": 89,
-   "local": 101,
-   "diff": 12,
+   "local": 131,
+   "diff": 42,
    "categories": [
     "Landmark",
     "Curiosity",
@@ -2663,8 +2812,8 @@
   {
    "label": "Livros e revistas",
    "mapgenie": 29,
-   "local": 93,
-   "diff": 64,
+   "local": 179,
+   "diff": 150,
    "categories": [
     "Magazine"
    ],
@@ -2807,8 +2956,8 @@
   {
    "label": "Pesca",
    "mapgenie": 35,
-   "local": 36,
-   "diff": 1,
+   "local": 38,
+   "diff": 3,
    "categories": [
     "Fishing Hotspot"
    ],
@@ -2899,14 +3048,13 @@
  "mapgenieSummary": {
   "rows": 51,
   "equal": 27,
-  "localMore": 18,
+  "localMore": 19,
   "mapgenieMore": [
-   "Lojas assaltáveis (-1)",
-   "Caixas eletrônicos rebocáveis (-31)",
+   "Caixas eletrônicos rebocáveis (-4)",
    "Contatos (-10)",
-   "ATMs (-42)",
-   "Carregadores elétricos (-2)",
-   "Garagens (-7)"
+   "ATMs (-10)",
+   "Carregadores elétricos (-1)",
+   "Garagens (-1)"
   ]
  }
 }
