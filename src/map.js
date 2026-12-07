@@ -46,6 +46,14 @@ const Pin = L.Marker.extend({
   onRemove() {
     this._removeIcon();
     this._removeShadow();
+  },
+  // translate 2D em vez do translate3d do Leaflet: o 3D promove cada pino a uma camada de composição própria,
+  // e com milhares de pinos o quadro de "Mostrar tudo" passava de segundos (medido em 07/12/2026, PERFORMANCE.md).
+  _setPos(pos) {
+    const icon = this._icon;
+    if (icon) { icon._leaflet_pos = pos; icon.style.transform = 'translate(' + pos.x + 'px,' + pos.y + 'px)'; }
+    this._zIndex = pos.y + this.options.zIndexOffset;
+    this._resetZIndex();
   }
 });
 
